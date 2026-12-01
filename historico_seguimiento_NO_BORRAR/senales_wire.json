@@ -7702,5 +7702,125 @@
 "tag": "SENT",
 "sym": "F&G",
 "dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "CLÍMAX",
+"sym": "EWZ",
+"dir": -1
+},
+{
+"date": "2026-11-30",
+"tag": "CLÍMAX",
+"sym": "KWEB",
+"dir": -1
+},
+{
+"date": "2026-11-30",
+"tag": "CLÍMAX",
+"sym": "LIT",
+"dir": -1
+},
+{
+"date": "2026-11-30",
+"tag": "NOCTURNO",
+"sym": "EWY",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "NOCTURNO",
+"sym": "EWZ",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "NOCTURNO",
+"sym": "EEM",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "NOCTURNO",
+"sym": "REMX",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "GRADUADO",
+"sym": "XLC",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "GRADUADO",
+"sym": "DRAM",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "GRADUADO",
+"sym": "EEM",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "GRADUADO",
+"sym": "JETS",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "GIRO",
+"sym": "SIL",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "GIRO",
+"sym": "AMAT",
+"dir": -1
+},
+{
+"date": "2026-11-30",
+"tag": "SUELO",
+"sym": "SOXX",
+"dir": 0
+},
+{
+"date": "2026-11-30",
+"tag": "SUELO",
+"sym": "QTUM",
+"dir": 0
+},
+{
+"date": "2026-11-30",
+"tag": "SUELO",
+"sym": "KWEB",
+"dir": 0
+},
+{
+"date": "2026-11-30",
+"tag": "SUELO",
+"sym": "XME",
+"dir": 0
+},
+{
+"date": "2026-11-30",
+"tag": "EARLY",
+"sym": "DRAM",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "EARLY",
+"sym": "EWY",
+"dir": 1
+},
+{
+"date": "2026-11-30",
+"tag": "EARLY",
+"sym": "QTUM",
+"dir": 1
 }
 ]

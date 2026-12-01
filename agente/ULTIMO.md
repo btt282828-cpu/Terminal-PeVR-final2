@@ -1,65 +1,51 @@
-# Informe del compañero — 2026-11-27 (viernes, modo SEMANAL; media sesión en EE. UU.)
+# Informe del compañero — 2026-11-30 (lunes, modo DIARIO)
 ## En una frase
-El pánico se ha ido por un pelo (cociente VIX/VIX3M 0,9996) y el mercado ha rebotado fuerte en la semana (SPY +5,6 %, QQQ +7,0 %). Hoy no toca ninguna compra del Plan de rebajas, pero el QQQ está a solo +1,4 % de la línea de «paso a normal» y la terminal no lo avisará, porque sigue sin calcular el Nasdaq.
+El mercado sigue rebotando (SPY 732,92 = −6,2 % desde el máximo; QQQ 658,15 = −13,7 %) y el pánico no ha vuelto. Hoy no toca ningún escalón del Plan de rebajas, pero el QQQ está a solo **+0,27 %** de la línea donde lo comprado en x3 pasaría a normal (659,92), y la terminal no lo avisará.
 
 ## 1. ¿Funciona todo? (vigilante)
-🟢 La terminal acabó bien anoche y todos los archivos llegan al 27-nov.
-- 🟠 Aviso nuevo (SNDK), pequeño: esta acción dividió 8 por 1 el 20-nov y, según mi consulta a Yahoo de hoy, le faltan las barras del 23 al 25-nov y el cierre del 27. El aviso sale de `rotacion.py` ~1704-1708 (`ffill(limit=1)`: tapa 1 semana el hueco de Yahoo; funciona como se diseñó). Ojo: `track_record.json` guarda para SNDK el 27-nov un precio de 94,39, que es el cierre del 19-nov (dato viejo). Afecta a una acción dentro del sintético «Almacén» y a su panel semanal; no toca el plan.
-- 🔴 **Sigue: el Plan de rebajas no calcula el Nasdaq** (8.º informe, desde el 20-nov). Causa: `rotacion.py` línea ~24898 (`d = (daily or {}).get(sym)`: el QQQ no está en `daily`, lo salta con `continue` sin avisar). Arreglo: leer `OPER_QQQ["d"]`, como ya hacen las líneas 23052 y 20779. `plan_rebajas_estado.json` solo tiene el S&P.
-- 🟠 **Cable de señales: 58 fechas de 60** (`rotacion.py` línea 3031, `[-60:]`). Se llena el mar 1-dic y el mié 2-dic empieza a borrar días: quedan dos ejecuciones.
-- `preparar.py`: la máquina restauró otra vez el fallo (11.º día); lo parcheé y repetí, el marcador de abajo ya lleva precios al día. El manual ya recoge el Plan de rebajas: lo de «¿qué plan manda?» queda resuelto.
+🟢 La terminal acabó bien y todos los archivos llegan al 30-nov (el fichero `track_record` va al 27-nov: es semanal, normal).
+- 🟠 Aviso nuevo, inocuo: el módulo de opciones se descargó a las 06:00 de Nueva York, con la sesión de EE. UU. sin cerrar. El volumen de opciones de hoy es parcial: fíate del dato de interés abierto (el de ayer).
+- 🔴 **Sigue (9.º informe, desde el 20-nov): el Plan de rebajas no calcula el Nasdaq.** `rotacion.py` ~24898 (`d = (daily or {}).get(sym)`: el QQQ no está en `daily` y se salta sin avisar). `plan_rebajas_estado.json` solo trae el SPY. Arreglo: leer `OPER_QQQ["d"]`, como ya hacen las líneas 23052 y 20779.
+- 🟠 **Cable de señales: 59 fechas de 60** (`rotacion.py` 3031, `[-60:]`). Mañana martes se llena y el miércoles 2-dic empieza a borrar días maduros. Si no se amplía, reconstruyo desde git antes de cualquier cálculo largo.
+- `preparar.py`: la máquina volvió a restaurar el fallo (12.º día). Lo parcheé (línea 237) y repetí; el marcador de abajo lleva precios al día.
+- `agente/ideas.md` intacto (I-010 y contador 5).
 
 ## 2. El Plan de rebajas
-Hoy **no toca ningún escalón**. Cierre del 27-nov: SPY 728,32 (−6,8 % desde el máximo del 6-oct, 781,62), QQQ 650,99 (−14,7 %; máximo 762,86).
+Hoy **no toca ningún escalón**.
 | Escalón | Línea | Estado |
 |---|---|---|
-| S&P −10 % x3 | 703,46 | comprado el 20-nov; pasó a normal el 23-nov (con 722,29) |
-| Nasdaq −20 % x3 | 610,29 | tocó el 20-nov (cierre 608,45) — *la terminal no lo muestra*. Pasa a normal con cierre ≥ **659,92**; hoy 650,99: falta +1,4 % |
-| S&P −15 % x3 | 664,38 | falta −8,8 % |
-| Nasdaq −25 % x3 | 572,14 | falta −12,1 % |
-| S&P −20 % x2 | 625,30 | falta −14,1 % |
-| Nasdaq −30 % x2 | 534,00 | falta −18,0 % |
-| Nasdaq −40 % / −50 % | 457,72 / 381,43 | sin tocar (x3 solo con VIX ≥ 40) |
-Ojo: la terminal no mandará aviso de «paso a normal» del Nasdaq; la línea de 659,92 hay que mirarla a mano.
+| S&P −10 % x3 | 703,46 | comprado el 20-nov; pasó a normal el 23-nov |
+| Nasdaq −20 % x3 | 610,29 | tocó el 20-nov (*la terminal no lo muestra*). Pasa a normal con cierre ≥ **659,92**; hoy 658,15 → falta +0,27 % |
+| S&P −15 % x3 | 664,38 | falta −9,4 % |
+| Nasdaq −25 % x3 | 572,14 | falta −13,1 % |
+| S&P −20 % x2 | 625,30 | falta −14,7 % |
+| Nasdaq −30 % x2 | 534,00 | falta −18,9 % |
+| Nasdaq −40 % / −50 % | 457,72 / 381,43 | sin tocar (x3 solo con VIX ≥ 40; hoy VIX 21,96) |
+Si el QQQ cierra mañana por encima de 659,92, el paso a normal se actúa con ese cierre. Hay que mirarlo a mano.
 
 ## 3. Qué dice hoy la terminal
-- **Pánico:** hoy «SE VA EL PÁNICO» (VIX 23,81 / VIX3M 23,82 = 0,9996). Lo dice el detector (`panico_vivo` falso, evento «se_va»). Era la bala 1 del plan viejo; el plan único de rebajas no tiene escalón para eso. Lo medido (I-004, I-005) no respalda que sea mejor momento de entrada que otros días.
-- **Dinero:** SALE DE TODO (entra 1 sector, salen 5), sin EMPUJE ni VENTA EXTREMA. Centinela LIQUIDEZ. Notas de los índices (solo contexto): SPY 2, QQQ 1, DIA 3, IWM 2, RSP 6.
-- **Bono 10 años 4,94 %** (línea 4,5 %: a 44 pb; −11 pb en un mes), MOVE 95 (percentil 81). Dato a vigilar, no una bala. DIX 42,5 (percentil 14); el GEX ya es positivo (el 20-nov era negativo).
-- **«Caída en curso»:** probabilidad de suelo 72 % (7 de cada 10; ayer 58 %); recesión 3 %.
+- **Pánico:** VIX 21,96, VIX/VIX3M 0,97. No hay pánico vivo ni agudo; «se fue» el 27-nov. Sin eventos nuevos hoy.
+- **Dinero:** SALE DE TODO (entra 1 sector, salen 5), sin EMPUJE ni VENTA EXTREMA. Centinela LIQUIDEZ. Notas (solo contexto): SPY 3, QQQ 1, DIA 4, IWM 2, RSP 6.
+- **Bono 10 años 4,92 %** (línea 4,5 %: a 42 pb; −7 pb en un mes), MOVE 94 (percentil 81). Dato a vigilar, no una bala.
+- Máximos: SPY −6,2 %, QQQ −13,7 %, IWM −10,1 %, RSP −2,9 %.
 Cosas que se pueden pasar por alto:
-1. **El «se va» es por un pelo y en media sesión.** La terminal enseña «1,00» y parece que no ha bajado de 1: es 0,9996. Según la definición del detector, solo un nuevo cierre ≥ 1,10 reabre el pánico, aunque el lunes el cociente vuelva a 1,02.
-2. **El salto de suelo 58 → 72 % viene de una sola casilla:** «SE FUE» vale 84 % en una tabla fija (`rotacion.py` línea 24036) apoyada en **solo 10 caídas del S&P** de 2009-2026 (con el margen, entre 5 y 9 de cada 10). No he podido comprobarla: la definición de «suelo hecho» no está en el repositorio. Lo apunto como I-010. No es una señal.
-3. **La caída la han llevado los grandes de la tecnología:** RSP (el S&P con el mismo peso para todos) está solo −2,6 % de su máximo; SPY −6,8 %, QQQ −14,7 %.
+1. **Más cerca de la línea de paso a normal que el viernes** (QQQ +0,27 % frente a +1,4 %), y es justo lo que la terminal no calcula (ver el 🔴 de arriba).
+2. **La señal de «NOCTURNO» y «GRADUADO» ha saltado en varios ETF a la vez** (EWY, EWZ, EEM, REMX; GRADUADO en EEM, XLC, DRAM, JETS): son mercados emergentes casi iguales, cuentan como una sola apuesta. Además, el «SE VA EL PÁNICO» no tiene escalón propio en el plan único.
+3. Nada más fuera de lo normal.
 
-## 4. Marcador (n a 20 sesiones; precios al día)
-- GIRO↓ 33 casos, acierta 73 % (IC 56–85), exceso +7,8 pts (t 3,7). GIRO↑ 38 casos, 24 % (IC 13–39), exceso −6,6 (t −3,2). **Control de azar de hoy** (mismo activo, mismas fechas): GIRO↑ neto −0,4 (t −0,2) y GIRO↓ +0,2 (t 0,1): lo que se ve es lo que hacían esos activos, no la señal. Sigue cerrada (I-001).
-- En vigilancia (no son prueba): **SUELO** 18 casos, neto +4,4 pts (t 3,0; por fechas 2,8, solo 12 fechas) y **EARLY** 15 casos, neto +4,2 (t 2,3; por fechas 1,9). Con ~15 señales alguna sale buena por azar; SUELO se re-mira a los 30 casos.
-- Resto con pocos casos: solo orientativo. Señales del plan (NIVEL, PÁNICO, BALA…): se miden a 20 sesiones desde ~22-dic.
-- **Cesta semanal:** la de la semana pasada (INDA y FIW) subió ≈ +2,5 % frente al +5,6 % del SPY; en total mejor que el SPY 5 de 13 semanas.
+## 4. Marcador (precios al día; n a 20 sesiones)
+- GIRO↓ 33 casos, acierta 73 % (IC 56–85), exceso +7,8 pts (t 3,7). GIRO↑ 40 casos, 25 % (IC 14–40), exceso −6,3 (t −3,2). El control de azar del 27-nov dejó claro que es lo que hacían esos activos, no la señal propia. Sigue cerrada (I-001).
+- SUELO (18 casos) y EARLY (15): en vigilancia, no son prueba; SUELO se re-mira a los 30 casos. Con ~15 señales alguna sale buena por azar.
+- Resto con pocos casos: orientativo. Señales del plan (NIVEL, PÁNICO, BALA…): se miden a 20 sesiones desde ~22-dic.
+- Cesta semanal: mejor que el SPY 5 de 13 semanas.
 
-## 5. Investigación (viernes)
-**I-006 · ¿Importa lo rápido que la caída del S&P va del −5 % al −10 %? → DESCARTADA** (estudio en `agente/estudios/i006.*`; reglas fijadas el 20-nov).
-- Qué miré: las 48 caídas del S&P desde 1927 que tocaron −10 % (45 usables; las 3 de 2023 en adelante, la caja, sin abrir). Y si después llegaron a −20 %.
-- Resultado: de las **rápidas** (del −5 % al −10 % en 15 sesiones o menos) llegaron a −20 % 6 de 23 (unas 3 de cada 10; margen: de 1 a 5 de cada 10). De las **lentas**, 12 de 22 (5-6 de cada 10; margen: de 3 a 7 de cada 10). En general, 4 de cada 10 caídas de −10 % siguieron hasta −20 %.
-- Lo que dice: en las dos mitades de la historia (1927-74 y 1975-2022) las rápidas se alargan **menos**, no más; pero el contraste no pasa el listón que me puse (p = 0,07; hacía falta menos de 0,05) y depende de 3 casos. Con otra definición razonable de «llegar a −20 %» la diferencia se encoge a la mitad. **No es una regla.**
-- La caída de 2026 es «rápida» (11 sesiones). Frecuencia histórica, no una predicción: y el SPY ya ha rebotado a −6,8 %, así que ese dato ya no describe dónde estamos.
-- Variantes miradas: 3 (V = 10, 15 y 20; V = 10 «no concluyente» por pocos casos, V = 20 sale igual que 15). Ideas probadas en total: 5, todas descartadas.
-
-## 5b. Fondeo
-Hoy no toca (martes y jueves). Sin cambios en lo pendiente: `fondeo_base.md` no se ha generado hoy.
+## 5. Investigación
+Hoy es modo DIARIO: no he investigado. Cola: I-008 (bono de Pe) el viernes 4-dic.
 
 ## 6. Propuestas para Pe
-1. **Arreglar el Nasdaq del Plan de rebajas** (`rotacion.py` ~24898). Lo desmentiría: que «Hoy» ya muestre filas del Nasdaq y avise del paso a normal.
-2. **Ampliar el cable de señales** (`rotacion.py` 3031, `[-60:]`) antes del mié 2-dic; si no, se empiezan a borrar días.
+1. **Arreglar el Nasdaq del Plan de rebajas** (`rotacion.py` ~24898). Lo desmentiría: que «Hoy» muestre filas del Nasdaq y avise del paso a normal.
+2. **Ampliar el cable de señales** (`rotacion.py` 3031, `[-60:]`) antes del miércoles 2-dic.
 
 ## 7. Lo que necesito de Pe
 - Subir el arreglo de `agente/preparar.py` (línea 237: `start=str(desde)` → `start=pd.Timestamp(desde).strftime("%Y-%m-%d")`) o decirme que no importa.
-- Decidir lo del Nasdaq y lo del cable (arriba). Nada más. No digo compra ni vende: la terminal marca y tú decides.
-
-## Semana (20 → 27-nov)
-- **Mercado:** SPY +5,6 %, QQQ +7,0 %, IWM +6,7 %, DIA +5,5 %, RSP +5,3 %, oro +3,6 %, TLT −0,2 %. VIX de 35,9 a 23,8; cociente VIX/VIX3M de 1,16 a 0,9996 (pánico vivo del 20 al 27-nov). Bono 10 años 4,91 → 4,94 %.
-- **Plan de rebajas:** nada nuevo esta semana salvo el paso a normal del S&P −10 % (23-nov). Pendiente: Nasdaq −20 % (línea 659,92).
-- **Marcador:** sin señal que se pueda juzgar con 30 casos; GIRO sin señal propia tras el control de azar.
-- **Investigación:** I-006 (velocidad de la caída) descartada; ideas probadas: 5. El viernes 4-dic va I-008 (el bono de Pe: 4,5 %) y el 11-dic I-010 (la tabla del miedo de «Caída en curso», que hoy subió el suelo a 72 %).
-- **Pendientes para decidir hoy:** (1) Nasdaq del plan, (2) cable de 60 fechas antes del 2-dic, (3) subir el arreglo de `preparar.py`, (4) el importe total del plan sigue escrito en `rotacion.py` línea 24842 (repositorio público), (5) faltan las series de la Fed (`fred_*.csv`): la recesión sale de una sola fuente.
+- Decidir lo del Nasdaq y lo del cable. No digo compra ni vende: la terminal marca y tú decides.

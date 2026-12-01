@@ -1,8 +1,8 @@
-🤖 Compañero · vie 27-nov
-🟠 Sistema: todo llega al día. Siguen dos fallos: el plan de rebajas no calcula el Nasdaq (8.º aviso) y el cable de señales se llena el 1-dic y el 2-dic empieza a borrar días.
-📊 Terminal: hoy se va el pánico, por un pelo (VIX/VIX3M 0,9996, media sesión). Semana: SPY +5,6 %, QQQ +7,0 %. El «suelo» de la terminal sube a 7 de cada 10, apoyado en solo 10 casos.
-🎯 Plan: hoy no toca ningún escalón. Ojo: el QQQ está a +1,4 % de 659,92, la línea de «paso a normal» del Nasdaq −20 %; la terminal no lo avisará.
-🧾 Marcador: GIRO sin señal propia tras el control de azar; SUELO y EARLY en vigilancia (pocos casos).
-🔬 Hoy he probado: I-006 (¿importa lo rápido que cae del −5 % al −10 %?). Sin conclusión: las rápidas llegaron a −20 % en 3 de cada 10 casos, las lentas en 5-6 de cada 10, pero no pasa mi listón.
-💡 Propuesta: arreglar el Nasdaq del plan (rotacion.py ~24898) y ampliar el cable antes del 2-dic.
-🙋 Necesito de ti: decidir esas dos cosas y subir el arreglo de preparar.py.
+🤖 Compañero · lunes 30-nov-2026
+🟠 Sistema: la terminal acabó bien. Aviso menor de opciones (dato parcial). Sigue el fallo: el Plan de rebajas no calcula el Nasdaq.
+📊 Terminal: SPY −6,2 % y QQQ −13,7 % desde su máximo. VIX 22, el pánico no ha vuelto. El dinero sigue saliendo de casi todo.
+🎯 Plan: hoy no toca ningún escalón. Ojo: el QQQ pasa a normal con un cierre ≥ 659,92 (hoy 658,15, falta +0,27 %) y la terminal NO lo avisará: míralo tú.
+🧾 Marcador: sin cambios; GIRO↓ y GIRO↑ siguen sin ser señal propia (control de azar).
+🔬 Hoy he probado: nada (día de repaso).
+💡 Propuesta: ampliar el cable de señales antes del miércoles (se empieza a borrar historial) y arreglar el Nasdaq del plan.
+🙋 Necesito de ti: decidir lo del cable y lo del Nasdaq; subir el arreglo de preparar.py (línea 237).

@@ -7822,5 +7822,143 @@
 "tag": "EARLY",
 "sym": "QTUM",
 "dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "CLÍMAX",
+"sym": "HYDR",
+"dir": -1
+},
+{
+"date": "2026-12-02",
+"tag": "CAPITUL",
+"sym": "TLT",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "CAPITUL",
+"sym": "LQD",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "CAPITUL",
+"sym": "EMB",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "NOCTURNO",
+"sym": "EWZ",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "NOCTURNO",
+"sym": "EWY",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "NOCTURNO",
+"sym": "REMX",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "NOCTURNO",
+"sym": "EEM",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GRADUADO",
+"sym": "DRAM",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GRADUADO",
+"sym": "EEM",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GRADUADO",
+"sym": "JETS",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GRADUADO",
+"sym": "IWM",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GIRO",
+"sym": "NCLD",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GIRO",
+"sym": "LRCX",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "GIRO",
+"sym": "SLV",
+"dir": -1
+},
+{
+"date": "2026-12-02",
+"tag": "0/3",
+"sym": "SOXX",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "SUELO",
+"sym": "SOXX",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "SUELO",
+"sym": "KWEB",
+"dir": 0
+},
+{
+"date": "2026-12-02",
+"tag": "SUELO",
+"sym": "COPX",
+"dir": 0
+},
+{
+"date": "2026-12-02",
+"tag": "SUELO",
+"sym": "EWY",
+"dir": 0
+},
+{
+"date": "2026-12-02",
+"tag": "EARLY",
+"sym": "DRAM",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "EARLY",
+"sym": "QTUM",
+"dir": 1
+},
+{
+"date": "2026-12-02",
+"tag": "EARLY",
+"sym": "EWY",
+"dir": 1
 }
 ]

@@ -176,11 +176,25 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   la operación no está por encima de la entrada, se cierra a mercado (en vez de esperar 10 días). Variantes: 48 h, 72 h, 120 h.
   Confirma: R medio igual o mejor y menos días expuestos, y mejor tabla de retos en comprobar y caja. Tumba: R peor en
   cualquiera de los dos índices (afinar salidas suele ser ruido). Pendiente.
-- **F-029 · Segunda caída a peso reducido si la otra ya está abierta (ángulo a).** El 49 % de las entradas del S&P cae a 1 día
+- **F-029 · [DESCARTADA 1-dic: la segunda rinde igual o mejor; no baja la quema y frena; ver estudios/F-029.md] Segunda caída a peso reducido si la otra ya está abierta (ángulo a).** El 49 % de las entradas del S&P cae a 1 día
   de una del Nasdaq (la del 17-nov perdió las dos a la vez). Regla: la caída del S&P (o del Nasdaq, la que llegue segunda) entra a
   peso 0,25 si la otra está abierta. Variantes: 0,25 y 0. Confirma: baja la quema sin bajar «≤ 12 m» en 2003-15 y 2016-22.
   Tumba: cuando coinciden las dos, la segunda rinde igual o mejor. Pendiente.
 
+### Sesión del 1-dic-2026 (escritas ANTES de probar)
+- **F-030 · Hora de entrada (ángulo b).** Las entradas dentro de la sesión regular de Nueva York (13:30-21:00 UTC) frente a las de
+  la noche asiática/europea. Regla: peso normal dentro; fuera de sesión peso 0 (A) o 0,5 (B). Una sola partición fijada ya (no se
+  mira hora por hora). Confirma: R de las entradas «fuera» menor en aprender Y comprobar, y la tabla de retos no empeora «≤ 12 m».
+  Tumba: diferencia en un solo tramo o N < 30. Pendiente (no hoy).
+- **F-031 · Peso en el cambio de mes (ángulo e, publicado = se gasta).** Efecto «fin/principio de mes» (flujos de pensiones):
+  peso ×1,5 si la entrada cae entre el último día de mercado del mes y el 3.er del siguiente. Variantes: ×1,5 y ×0 fuera.
+  Confirma: R mejor dentro de la ventana en aprender Y comprobar. Tumba: lo contrario o N < 30. Pendiente (no hoy).
+- **F-032 · Overnight (ángulo d).** Comprar al cierre de NY y salir a la apertura siguiente, stop 1 ATR diaria. Predicción
+  honesta antes de probar: costes (1,5 pb + financiación 6 % ≈ 1,6 pb por noche) se comen casi todo el ~0,03-0,04 % por noche.
+  Solo se prueba si sobra sesión. Pendiente.
+- **Elegida hoy: F-029** (ya apuntada el 26-nov): la que más puede bajar la quema, que es el punto débil (24 % en 2016-22).
+  Variantes fijadas: A = segunda caída (la que entra con la otra abierta) a peso 0,25; B = a peso 0. Solo caídas NAS/SPX.
+
 ## Contador
-Ideas probadas: 15 (F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 16 (F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

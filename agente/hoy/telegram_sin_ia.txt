@@ -1,12 +1,12 @@
-🤖 Compañero (sin IA) · lun 30-11
-🟠 Sistema: aviso NUEVO en SALUD DEL BUILD → options: build a las 06:00 NY (sesion USA no cerrada): vo
-📉 Caídas: SPY -6,2 %, DIA -6,8 %, QQQ -13,7 %, IWM -10,1 %, MAGS -9,7 % · VIX 22,0
-🔢 Nota de los índices (no es una orden): SPY 3, QQQ 1, DIA 4, IWM 2, RSP 6, MAGS 3
-🧩 Dinero: SALE DE TODO (entran 1 sectores, salen 5) · centinela LIQUIDEZ
-🏦 Bono 10 años 4,92 % (línea 4,5 %; un mes -7 pb) · MOVE 94
+🤖 Compañero (sin IA) · mar 01-12
+🟠 Sistema: aviso NUEVO en SALUD DEL BUILD → pequenas: PSCF, PSCD, PSCU sin el cierre del 2026-12-02: 
+📉 Caídas: SPY -5,3 %, DIA -5,7 %, QQQ -12,5 %, IWM -9,0 %, MAGS -9,3 % · VIX 18,7
+🔢 Nota de los índices (no es una orden): SPY 3, QQQ 1, DIA 5, IWM 4, RSP 7, MAGS 3
+🧩 Dinero: SALE DE TODO (entran 1 sectores, salen 4) · centinela LIQUIDEZ
+🏦 Bono 10 años 5,07 % (línea 4,5 %; un mes 17 pb) · MOVE 91
 🛒 S&P 500 −10 %: comprado el 2026-11-20 en x3; pasado a normal el 2026-11-23
-🛒 S&P 500 −15 %: en 664,38 (falta -9,4 %): 10 % del plan en S&P 500 x3
-🛒 S&P 500 −20 %: en 625,30 (falta -14,7 %): 10 % del plan en S&P 500 x2
-🧾 Marcador (≥30 casos): GIRO↓ acierta 73 % (IC 56–85); GIRO↑ acierta 25 % (IC 14–40)
+🛒 S&P 500 −15 %: en 664,38 (falta -10,2 %): 10 % del plan en S&P 500 x3
+🛒 S&P 500 −20 %: en 625,30 (falta -15,5 %): 10 % del plan en S&P 500 x2
+🧾 Marcador (≥30 casos): GIRO↓ acierta 76 % (IC 60–87); GIRO↑ acierta 24 % (IC 14–39)
 🧺 Cesta semanal: mejor que el SPY 5 de 13 semanas
-📡 Cable: 16 señales
+📡 Cable: 20 señales

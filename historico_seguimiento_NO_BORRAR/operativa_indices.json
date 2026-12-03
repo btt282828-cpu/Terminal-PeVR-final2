@@ -2568,5 +2568,83 @@
 }
 },
 "sat": "LIQUIDEZ"
+},
+{
+"date": "2026-12-03",
+"idx": {
+"SPY": {
+"score": 3,
+"ver": "NOTA BAJA",
+"p": [
+"a",
+"r",
+"r",
+"r",
+"v"
+],
+"px": 739.18
+},
+"QQQ": {
+"score": 1,
+"ver": "NOTA BAJA",
+"p": [
+"r",
+"r",
+"r",
+"r",
+"a"
+],
+"px": 672.16
+},
+"DIA": {
+"score": 4,
+"ver": "NOTA FLOJA",
+"p": [
+"a",
+"r",
+"r",
+"v",
+"a"
+],
+"px": 511.73
+},
+"IWM": {
+"score": 4,
+"ver": "NOTA FLOJA",
+"p": [
+"a",
+"a",
+"r",
+"a",
+"a"
+],
+"px": 276.71
+},
+"RSP": {
+"score": 6,
+"ver": "NOTA MEDIA",
+"p": [
+"v",
+"r",
+"r",
+"v",
+"v"
+],
+"px": 219.94
+},
+"MAGS": {
+"score": 3,
+"ver": "NOTA BAJA",
+"p": [
+"a",
+"r",
+"r",
+"a",
+"a"
+],
+"px": 67.06
+}
+},
+"sat": "LIQUIDEZ"
 }
 ]

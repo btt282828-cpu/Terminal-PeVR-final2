@@ -1,153 +1,150 @@
 {
- "fecha_mercado_esperada": "2026-12-01",
+ "fecha_mercado_esperada": "2026-12-03",
  "rojo": [],
  "ambar": [
-  "aviso NUEVO en SALUD DEL BUILD → pequenas: PSCF, PSCD, PSCU sin el cierre del 2026-12-02: el panel de pequeñas va un día por detrás"
+  "dix_estado.json: no tiene el día 2026-12-03 (última 2026-12-02); puede ser festivo o retraso"
  ],
  "verde": [],
  "archivos": {
   "semaforo_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 4,
    "elementos_antes": 4
   },
   "estructura_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
+   "elementos": 24,
+   "elementos_antes": 23
+  },
+  "dix_estado.json": {
+   "ultima_fecha": "2026-12-02",
+   "sesiones_de_retraso": 1,
    "elementos": 23,
    "elementos_antes": 22
   },
-  "dix_estado.json": {
-   "ultima_fecha": "2026-12-01",
-   "sesiones_de_retraso": 0,
-   "elementos": 22,
-   "elementos_antes": 21
-  },
   "amplitud_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
-   "elementos": 47,
-   "elementos_antes": 46
+   "elementos": 48,
+   "elementos_antes": 47
   },
   "operativa_indices.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
-   "elementos": 35,
-   "elementos_antes": 34
+   "elementos": 36,
+   "elementos_antes": 35
   },
   "centinela_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
-   "elementos": 54,
-   "elementos_antes": 53
+   "elementos": 55,
+   "elementos_antes": 54
   },
   "options_iv.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
-   "elementos": 2993,
-   "elementos_antes": 2931
+   "elementos": 3055,
+   "elementos_antes": 2993
   },
   "senales_wire.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
-   "elementos": 1327,
-   "elementos_antes": 1304
+   "elementos": 1331,
+   "elementos_antes": 1327
   },
   "despertares.json": {
    "ultima_fecha": "2026-12-02",
-   "sesiones_de_retraso": 0,
+   "sesiones_de_retraso": 1,
    "elementos": 34,
-   "elementos_antes": 33
+   "elementos_antes": 34
   },
   "senales_contrarias.json": {
    "ultima_fecha": "2026-12-02",
-   "sesiones_de_retraso": 0,
+   "sesiones_de_retraso": 1,
    "elementos": 45,
-   "elementos_antes": 44
+   "elementos_antes": 45
   },
   "track_record.json": {
    "ultima_fecha": "2026-11-27",
-   "sesiones_de_retraso": 2,
+   "sesiones_de_retraso": 4,
    "elementos": 14,
    "elementos_antes": 14
   },
   "plan_spy_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "balas_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 6,
    "elementos_antes": 6
   },
   "bono_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "plan_rebajas_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "caida_estado.json": {
-   "ultima_fecha": "2026-12-02",
+   "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 3,
    "elementos_antes": 3
   },
   "historiales/dix_gex.csv": {
    "ultima_fecha": "2026-12-01",
-   "dias": 0
+   "dias": 2
   },
   "historiales/cboe_vix.csv": {
    "ultima_fecha": "2026-12-01",
-   "dias": 0
+   "dias": 2
   },
   "historiales/cboe_vix9d.csv": {
    "ultima_fecha": "2026-12-01",
-   "dias": 0
+   "dias": 2
   },
   "historiales/cboe_vix3m.csv": {
    "ultima_fecha": "2026-12-01",
-   "dias": 0
+   "dias": 2
   },
   "historiales/cboe_vvix.csv": {
    "ultima_fecha": "2026-12-01",
-   "dias": 0
+   "dias": 2
   },
   "historiales/cboe_skew.csv": {
    "ultima_fecha": "2026-12-01",
-   "dias": 0
+   "dias": 2
   },
   "historiales/universo": {
-   "ultima_fecha": "2026-11-03",
-   "dias": 28
+   "ultima_fecha": "2026-12-03",
+   "dias": 0
   }
  },
- "salud_build_ultima": "2026-12-02 17:48 UTC",
+ "salud_build_ultima": "2026-12-03 21:51 UTC",
  "avisos_hoy": [
   "datos.DRAM: ETF joven: 36 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
   "datos.NCLD: ETF joven: 18 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
   "panel.semanal: cierre semanal ARRASTRADO 1 sem (sin dato esa semana) en: SNDK×1",
-  "options: build a las 12:34 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
-  "options.iv: IV descartada por no plausible en 2 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): FAN 128%/28r, UUP 28%/6r — build con la bolsa USA cerrada: a esta hora Yahoo",
-  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 10 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: UFO (OI 0.09), BOTZ (OI 0.14), KWEB (OI 0.15",
+  "options.iv: IV descartada por no plausible en 2 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): FAN 122%/29r, UUP 55%/6r",
+  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 11 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: UFO (OI 0.09), BOTZ (OI 0.13), KWEB (OI 0.15",
   "acciones: 7 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
-  "pequenas: PSCF, PSCD, PSCU sin el cierre del 2026-12-02: el panel de pequeñas va un día por detrás",
   "pesos: QQQ: la cartera oficial de Invesco no respondió (ValueError: HTTP 406); se usan los pesos guardados del 2026-11-12",
   "valida.CL=F: yahoo: cierres <= 0 o serie vacia — fuente descartada, se prueba la siguiente"
  ],
- "avisos_nuevos": [
-  "pequenas: PSCF, PSCD, PSCU sin el cierre del 2026-12-02: el panel de pequeñas va un día por detrás"
- ],
+ "avisos_nuevos": [],
  "avisos_resueltos": [
-  "frescura"
+  "options",
+  "pequenas"
  ]
 }

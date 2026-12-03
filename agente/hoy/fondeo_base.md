@@ -38,13 +38,13 @@ comprobar 2019-22  58 -0.076 -0.56       53           5      NaN
 ## CAÍDA NAS
 ```
             tramo   N     R    t  acierto  peor_racha  ops_año
-             todo 424 0.123 2.56       57           6     18.1
+             todo 424 0.123 2.57       57           6     18.1
           2003-15 210 0.105 1.54       57           4      NaN
           2016-22 142 0.099 1.16       55           5      NaN
-          2023-26  72 0.222 2.02       62           3      NaN
+          2023-26  72 0.223 2.02       62           3      NaN
    aprender ≤2018 254 0.106 1.74       57           6      NaN
 comprobar 2019-22  98 0.092 0.87       54           4      NaN
-    caja 2023-hoy  72 0.222 2.02       62           3      NaN
+    caja 2023-hoy  72 0.223 2.02       62           3      NaN
 ```
 ## CAÍDA SPX
 ```
@@ -86,11 +86,11 @@ Peor día de la historia con el plan entero al 1.00 %: -3.65 % (FTMO 1 paso quem
 
 ## Vigilancia de la caída (tarea F-021)
 - caída nas: 424 operaciones; R medio de las 20 últimas -0.05 (histórico +0.12; 2023-hoy +0.22). En la historia, las 20 últimas estuvieron bajo 0 el 26 % del tiempo y bajo -0.14 solo el 10 %. Dentro de lo normal.
-  Operaciones nuevas desde 2026-11-09: 2, R medio +0.08
+  Operaciones nuevas desde 2026-11-09: 2, R medio +0.09
 - caída spx: 348 operaciones; R medio de las 20 últimas +0.12 (histórico +0.10; 2023-hoy +0.16). En la historia, las 20 últimas estuvieron bajo 0 el 28 % del tiempo y bajo -0.20 solo el 10 %. Dentro de lo normal.
   Operaciones nuevas desde 2026-11-09: 2, R medio -0.11
 ## Reto en la sombra desde 2026-11-09 (plan entero, 1.00 %; las caídas a la mitad)
-Estado: {'saldo_pct': -0.6, 'peor_pct': -1.57, 'objetivo_pct': 10.0, 'firma': 'ftmo1', 'riesgo_pct': 1.0}
+Estado: {'saldo_pct': -0.59, 'peor_pct': -1.57, 'objetivo_pct': 10.0, 'firma': 'ftmo1', 'riesgo_pct': 1.0}
 Objetivo +10 % en las dos firmas. Suelo: −6 % fijo en The5ers; −10 % desde el mayor cierre en FTMO.
 
    activo     entrada      salida  precio     R  peso  abierta
@@ -102,6 +102,6 @@ Objetivo +10 % en las dos firmas. Suelo: −6 % fijo en The5ers; −10 % desde e
    eurjpy 23-11 21:00 24-11 01:55   173.3  0.26   1.0    False
    eurjpy 30-11 05:00 01-12 01:00   174.2 -1.11   1.0    False
 caída nas 17-11 17:01 20-11 16:25 26898.4 -1.02   0.5    False
-caída nas 26-11 00:01 01-12 16:32 25977.8  1.18   0.5    False
+caída nas 26-11 00:01 02-12 22:10 25977.8  1.20   0.5    False
 caída spx 17-11 17:01 20-11 17:01  7342.5 -1.02   0.5    False
-caída spx 26-11 00:01 01-12 16:43  7180.6  0.80   0.5    False
+caída spx 26-11 00:01 02-12 22:26  7180.6  0.80   0.5    False

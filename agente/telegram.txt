@@ -1,9 +1,8 @@
-🤖 Compañero · Mar 1-dic
-🛒 PLAN DE REBAJAS: el QQQ cerró el 1-dic en 670,01, sobre la línea 659,92: la regla marca pasar a normal lo comprado en x3 del Nasdaq (con el cierre del 1-dic; la terminal no lo avisa, míralo a mano).
-🟠 Sistema: la terminal no corrió con el cierre del 1-dic; lo de hoy son datos a media sesión.
-📊 Terminal: sin pánico (VIX ~19), SPY −5 %, QQQ −12 % del máximo. Bono 10 años 5,07 %: sube, se aleja de tu 4,5 %.
-🎯 Plan: no salta ningún escalón nuevo (S&P −15 % está a −10 %).
-🧾 Marcador: sin cambios; todo orientativo.
-🏁 Fondeo: sombra −0,6 % (peor −1,6 %), nada abierto. Caídas: +1,18 R Nasdaq y +0,80 R S&P; EUR/JPY −1,11 R. Caída sin alarma. Probé «segunda caída a menos peso»: no ayuda, descartada.
-💡 Propuesta: arreglar el Nasdaq del plan (10.º aviso).
-🙋 Necesito de ti: mirar el QQQ a mano.
+🤖 Compañero · jue 3-dic
+🟠 Sistema: la terminal corrió con el cierre de hoy. Sigue el fallo de siempre: el plan no calcula el Nasdaq (desde el 20-nov).
+📊 Terminal: S&P a −5,4 % de su máximo, Nasdaq a −11,9 %, VIX 18,5. Sin pánico. Bono 10 años 5,08 %.
+🎯 Plan de rebajas: hoy no toca nada. Lo más cercano: S&P −15 % (falta −10,1 %).
+🧾 Marcador: sin cambios; nada que concluir aún.
+🏁 Fondeo: reto en la sombra −0,59 %, ninguna operación abierta; las dos caídas sin alarma. Hoy probé frenar el riesgo tras 3 pérdidas seguidas: empeora el reto (descartada). Curioso: tras 3 pérdidas la siguiente rinde más, pero solo es una pista.
+💡 Propuesta: arreglar el Nasdaq del plan (rotacion.py ~24898).
+🙋 Necesito de ti: subir el arreglo de agente/preparar.py (línea 237) o decirme que no importa.

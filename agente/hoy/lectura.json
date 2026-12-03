@@ -1,18 +1,18 @@
 {
  "caidas": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "dd": {
-   "SPY": -5.34,
-   "RSP": -1.89,
-   "DIA": -5.73,
-   "QQQ": -12.47,
-   "IWM": -9.01,
-   "MAGS": -9.33
+   "SPY": -5.43,
+   "RSP": -1.9,
+   "DIA": -5.99,
+   "QQQ": -11.89,
+   "IWM": -9.09,
+   "MAGS": -10.32
   },
-  "vix": 18.69,
+  "vix": 18.46,
   "agudo": false,
-  "en_minimos": 0.0,
-  "vix_vix3m": 0.908,
+  "en_minimos": 0.45,
+  "vix_vix3m": 0.909,
   "panico_vivo": false,
   "panico_desde": "2026-11-20",
   "panico_se_fue": "2026-11-27",
@@ -29,7 +29,7 @@
   ],
   "DIA": [
    "NOTA FLOJA",
-   5
+   4
   ],
   "IWM": [
    "NOTA FLOJA",
@@ -37,7 +37,7 @@
   ],
   "RSP": [
    "NOTA MEDIA",
-   7
+   6
   ],
   "MAGS": [
    "NOTA BAJA",
@@ -54,7 +54,7 @@
  "centinela": "LIQUIDEZ",
  "balas": {
   "caida_abierta": true,
-  "dia": "2026-12-02",
+  "dia": "2026-12-03",
   "dadas": {
    "1": {
     "fecha": "2026-11-09",
@@ -73,11 +73,11 @@
   "hoy": []
  },
  "bono": {
-  "dia": "2026-12-02",
-  "y10": 5.068,
+  "dia": "2026-12-03",
+  "y10": 5.076,
   "linea": 4.5,
-  "un_mes_pb": 17.4,
-  "move": 91.3,
+  "un_mes_pb": 12.4,
+  "move": 92.7,
   "move_percentil": 79,
   "eventos": []
  },
@@ -88,11 +88,11 @@
   },
   {
    "senal": "S&P 500 −15 %",
-   "estado": "en 664,38 (falta -10,2 %): 10 % del plan en S&P 500 x3"
+   "estado": "en 664,38 (falta -10,1 %): 10 % del plan en S&P 500 x3"
   },
   {
    "senal": "S&P 500 −20 %",
-   "estado": "en 625,30 (falta -15,5 %): 10 % del plan en S&P 500 x2"
+   "estado": "en 625,30 (falta -15,4 %): 10 % del plan en S&P 500 x2"
   }
  ]
 }

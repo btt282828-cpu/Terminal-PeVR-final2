@@ -195,6 +195,25 @@ Estado: pendiente / en curso / descartada / candidata para demo.
 - **Elegida hoy: F-029** (ya apuntada el 26-nov): la que más puede bajar la quema, que es el punto débil (24 % en 2016-22).
   Variantes fijadas: A = segunda caída (la que entra con la otra abierta) a peso 0,25; B = a peso 0. Solo caídas NAS/SPX.
 
+### Sesión del 3-dic-2026 (escritas ANTES de probar)
+- **F-033 · [DESCARTADA 3-dic: frenar empeora el reto; las que entran tras la racha rinden más; ver estudios/F-033.md] Frenar tras racha de pérdidas (ángulo a, gestión).** Todas las operaciones del plan (5 gráficos) ordenadas por
+  momento de salida. Si las últimas N operaciones CERRADAS antes de la entrada fueron todas pérdidas (R ≤ 0), la nueva entra con
+  el peso partido (×0,5) hasta que cierre una ganadora. Variantes (3, fijadas ya): A = N 3 y ×0,5; B = N 2 y ×0,5; C = N 3 y ×0
+  (parada). Azar justo: el mismo número de operaciones recortadas, elegidas al azar (20 semillas). Confirma: en The5ers (colchón)
+  baja la quema o sube «≤ 12 m» en 2003-15 Y 2016-22, gana al azar justo y no empeora 2023-26. Tumba: no mejora la tabla, o lo
+  mismo da recortar al azar (entonces solo es menos riesgo, no una señal). Pregunta de fondo: ¿las pérdidas llegan en racha?
+- **F-034 · La caída en EUR/JPY, escalada a su volatilidad (ángulo d, segundo motor independiente).** El EUR/JPY va por su lado
+  (solo el 12 % de sus señales coincide con los índices) y su motor 1 es flojo hasta 2022. La caída (motor 2) nunca se probó
+  ahí. Una sola regla fijada ya: `caida("eurjpy", paso=0.012, stop=0.018)` (la mitad que en los índices, porque se mueve
+  la mitad), peso 0,5; contraste: los números de los índices (2,4 % / 3,6 %). Confirma: R > 0 en aprender Y comprobar, gana al
+  azar «caída igual», N ≥ 30 por tramo, y añadirla al plan sube «≤ 12 m» o baja la quema sin empeorar el peor día. Tumba: R ≤ 0
+  en un tramo, N < 30, o no gana a «caída igual». Pendiente.
+- **F-035 · Riesgo que no se pasa del objetivo (ángulo a).** Riesgo del día = mín(colchón, (10 % − saldo) / 3), con suelo del
+  0,5 %: cuando solo faltan 2 puntos para aprobar, no hace falta arriesgar un 4 %. Esperado: casi no cambia el «≤ 12 m» (el
+  colchón ya es alto solo cuando se va ganando) y puede bajar el peor día de la cola. Variantes: 1. Pendiente.
+- **F-036 · (pista, NO limpia; surgió de F-033)** Tras 3 pérdidas seguidas cerradas, la siguiente operación del plan rinde +0,21 R (N 213, 109 episodios, t 2,1) frente a +0,06; mismo signo en los 3 tramos y los 5 gráficos. Visto con todos los tramos: solo pista. Se vuelve limpia con las operaciones nuevas de la sombra (necesita ≥ 30 nuevas tras racha).
+- **Elegida hoy: F-033** (la que más puede bajar la quema, el punto débil: 24 % en 2016-22).
+
 ## Contador
-Ideas probadas: 16 (F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 17 (F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

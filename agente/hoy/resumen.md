@@ -1,9 +1,10 @@
 # Datos del día — mercado 2026-12-03
-_Generado 2026-12-03 21:53 UTC por agente/preparar.py (sin IA)._
+_Generado 2026-12-04 11:20 UTC por agente/preparar.py (sin IA)._
 
 ## 1. Vigilante
-- 🟠 dix_estado.json: no tiene el día 2026-12-03 (última 2026-12-02); puede ser festivo o retraso
-- ✅ Avisos que ya NO salen: options, pequenas
+- 🟠 aviso NUEVO en SALUD DEL BUILD → frescura: 1 series con el cierre del 2026-12-03 REHECHO con barras de 1 hora (Yahoo aun no daba la barra diaria). Cierre aproximado: puede diferir unas centésimas del oficial
+- 🟠 aviso NUEVO en SALUD DEL BUILD → options: build a las 06:07 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre
+- 🟠 aviso NUEVO en SALUD DEL BUILD → calidad: Yahoo no da la contabilidad (5 fallos seguidos): la lista de caídas con caja usa la caché guardada
 
 ## Señales del plan de compras en caídas (estado de hoy)
 - **S&P 500 −10 %:** comprado el 2026-11-20 en x3; pasado a normal el 2026-11-23

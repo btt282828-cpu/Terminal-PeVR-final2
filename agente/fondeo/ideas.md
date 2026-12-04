@@ -214,6 +214,19 @@ Estado: pendiente / en curso / descartada / candidata para demo.
 - **F-036 · (pista, NO limpia; surgió de F-033)** Tras 3 pérdidas seguidas cerradas, la siguiente operación del plan rinde +0,21 R (N 213, 109 episodios, t 2,1) frente a +0,06; mismo signo en los 3 tramos y los 5 gráficos. Visto con todos los tramos: solo pista. Se vuelve limpia con las operaciones nuevas de la sombra (necesita ≥ 30 nuevas tras racha).
 - **Elegida hoy: F-033** (la que más puede bajar la quema, el punto débil: 24 % en 2016-22).
 
+### Sesión del 4-dic-2026 (repetición de la fecha de mercado 3-dic; escritas ANTES de probar)
+- **F-037 · EUR/JPY: motor 1 solo en horas de Tokio/Londres (ángulo b).** Partición única fijada ya: entrada con la vela de señal
+  cerrando entre 00:00 y 12:00 UTC (dentro) frente a 12:00-24:00 UTC (fuera). Confirma: R dentro > R fuera en aprender Y comprobar,
+  N ≥ 30 por trozo. Tumba: diferencia en un solo tramo o N < 30. Pendiente.
+- **F-038 · Tope de operaciones abiertas a la vez (ángulo a).** Si ya hay 2 operaciones del plan abiertas, la tercera entra a peso
+  0,5. Ataca el peor día (−3,65 %, tres stops a la vez). Confirma: baja el peor día sin bajar «≤ 12 m» en 2003-15 y 2016-22.
+  Tumba: baja «≤ 12 m» o recortar al azar da lo mismo. Pendiente.
+- **F-039 · La caída en el DAX (ángulo c, horario europeo, segundo motor independiente).** `caida("de30")` con las reglas de los
+  índices (2,4 % / 3,6 %), peso 0,5. Confirma: R > 0 en aprender Y comprobar, N ≥ 30, gana a «caída igual». Tumba: R ≤ 0 en un tramo.
+  Pendiente.
+- **Elegida hoy: F-034 [DESCARTADA 4-dic: R −0,058 (aprender −0,072, comprobar −0,051); en el plan sube la quema 24→31 % en 2016-22; ver estudios/F-034.md]** (ya apuntada el 3-dic, no se cambia): EUR/JPY es el gráfico del plan más flojo hasta 2022; una caída a su escala
+  podría darle un motor propio.
+
 ## Contador
-Ideas probadas: 17 (F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 18 (F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

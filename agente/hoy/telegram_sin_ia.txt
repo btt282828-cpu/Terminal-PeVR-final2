@@ -1,5 +1,5 @@
 🤖 Compañero (sin IA) · jue 03-12
-🟠 Sistema: dix_estado.json: no tiene el día 2026-12-03 (última 2026-12-02); puede ser festivo o retra
+🟠 Sistema: aviso NUEVO en SALUD DEL BUILD → frescura: 1 series con el cierre del 2026-12-03 REHECHO c | aviso NUEVO en SALUD DEL BUILD → options: build a las 06:07 NY (sesion USA no cerrada): vo
 📉 Caídas: SPY -5,4 %, DIA -6,0 %, QQQ -11,9 %, IWM -9,1 %, MAGS -10,3 % · VIX 18,5
 🔢 Nota de los índices (no es una orden): SPY 3, QQQ 1, DIA 4, IWM 4, RSP 6, MAGS 3
 🧩 Dinero: SALE DE TODO (entran 1 sectores, salen 4) · centinela LIQUIDEZ

@@ -2,7 +2,9 @@
  "fecha_mercado_esperada": "2026-12-03",
  "rojo": [],
  "ambar": [
-  "dix_estado.json: no tiene el día 2026-12-03 (última 2026-12-02); puede ser festivo o retraso"
+  "aviso NUEVO en SALUD DEL BUILD → frescura: 1 series con el cierre del 2026-12-03 REHECHO con barras de 1 hora (Yahoo aun no daba la barra diaria). Cierre aproximado: puede diferir unas centésimas del oficial",
+  "aviso NUEVO en SALUD DEL BUILD → options: build a las 06:07 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
+  "aviso NUEVO en SALUD DEL BUILD → calidad: Yahoo no da la contabilidad (5 fallos seguidos): la lista de caídas con caja usa la caché guardada"
  ],
  "verde": [],
  "archivos": {
@@ -16,43 +18,43 @@
    "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 24,
-   "elementos_antes": 23
+   "elementos_antes": 24
   },
   "dix_estado.json": {
-   "ultima_fecha": "2026-12-02",
-   "sesiones_de_retraso": 1,
-   "elementos": 23,
-   "elementos_antes": 22
+   "ultima_fecha": "2026-12-03",
+   "sesiones_de_retraso": 0,
+   "elementos": 24,
+   "elementos_antes": 23
   },
   "amplitud_estado.json": {
    "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 48,
-   "elementos_antes": 47
+   "elementos_antes": 48
   },
   "operativa_indices.json": {
    "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 36,
-   "elementos_antes": 35
+   "elementos_antes": 36
   },
   "centinela_estado.json": {
-   "ultima_fecha": "2026-12-03",
+   "ultima_fecha": "2026-12-04",
    "sesiones_de_retraso": 0,
-   "elementos": 55,
-   "elementos_antes": 54
+   "elementos": 56,
+   "elementos_antes": 55
   },
   "options_iv.json": {
-   "ultima_fecha": "2026-12-03",
+   "ultima_fecha": "2026-12-04",
    "sesiones_de_retraso": 0,
-   "elementos": 3055,
-   "elementos_antes": 2993
+   "elementos": 3076,
+   "elementos_antes": 3055
   },
   "senales_wire.json": {
    "ultima_fecha": "2026-12-03",
    "sesiones_de_retraso": 0,
    "elementos": 1331,
-   "elementos_antes": 1327
+   "elementos_antes": 1331
   },
   "despertares.json": {
    "ultima_fecha": "2026-12-02",
@@ -131,20 +133,24 @@
    "dias": 0
   }
  },
- "salud_build_ultima": "2026-12-03 21:51 UTC",
+ "salud_build_ultima": "2026-12-04 11:18 UTC",
  "avisos_hoy": [
+  "frescura: 1 series con el cierre del 2026-12-03 REHECHO con barras de 1 hora (Yahoo aun no daba la barra diaria). Cierre aproximado: puede diferir unas centésimas del oficial",
   "datos.DRAM: ETF joven: 36 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
   "datos.NCLD: ETF joven: 18 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
   "panel.semanal: cierre semanal ARRASTRADO 1 sem (sin dato esa semana) en: SNDK×1",
-  "options.iv: IV descartada por no plausible en 2 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): FAN 122%/29r, UUP 55%/6r",
-  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 11 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: UFO (OI 0.09), BOTZ (OI 0.13), KWEB (OI 0.15",
+  "options: build a las 06:07 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
+  "options.iv: IV descartada por no plausible en 43 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): ICLN 6%/38r, FAN 182%/29r, DRIV 156%/50r, ARKK 5%/62r, ARKX 6%/58r, UFO 8%/",
+  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 7 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: XLE (OI 4.33), KRE (OI 6.97), XBI (OI 8.21), ",
   "acciones: 7 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
-  "pesos: QQQ: la cartera oficial de Invesco no respondió (ValueError: HTTP 406); se usan los pesos guardados del 2026-11-12",
+  "pesos: QQQ: los pesos guardados tienen más de 3 semanas (2026-11-12): las barras de ese índice pueden estar desfasadas",
+  "calidad: Yahoo no da la contabilidad (5 fallos seguidos): la lista de caídas con caja usa la caché guardada",
   "valida.CL=F: yahoo: cierres <= 0 o serie vacia — fuente descartada, se prueba la siguiente"
  ],
- "avisos_nuevos": [],
- "avisos_resueltos": [
-  "options",
-  "pequenas"
- ]
+ "avisos_nuevos": [
+  "frescura: 1 series con el cierre del 2026-12-03 REHECHO con barras de 1 hora (Yahoo aun no daba la barra diaria). Cierre aproximado: puede diferir unas centésimas del oficial",
+  "options: build a las 06:07 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
+  "calidad: Yahoo no da la contabilidad (5 fallos seguidos): la lista de caídas con caja usa la caché guardada"
+ ],
+ "avisos_resueltos": []
 }

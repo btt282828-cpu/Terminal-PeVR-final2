@@ -1,8 +1,8 @@
-🤖 Compañero · jue 3-dic
-🟠 Sistema: la terminal corrió con el cierre de hoy. Sigue el fallo de siempre: el plan no calcula el Nasdaq (desde el 20-nov).
+🤖 Compañero · jue 3-dic (2.ª pasada)
+🟠 Sistema: la terminal corrió esta mañana (antes de abrir Nueva York); avisos inocuos. Sigue el fallo de siempre: el plan no calcula el Nasdaq (desde el 20-nov).
 📊 Terminal: S&P a −5,4 % de su máximo, Nasdaq a −11,9 %, VIX 18,5. Sin pánico. Bono 10 años 5,08 %.
 🎯 Plan de rebajas: hoy no toca nada. Lo más cercano: S&P −15 % (falta −10,1 %).
 🧾 Marcador: sin cambios; nada que concluir aún.
-🏁 Fondeo: reto en la sombra −0,59 %, ninguna operación abierta; las dos caídas sin alarma. Hoy probé frenar el riesgo tras 3 pérdidas seguidas: empeora el reto (descartada). Curioso: tras 3 pérdidas la siguiente rinde más, pero solo es una pista.
+🏁 Fondeo: reto en la sombra −0,52 %, nada abierto; las dos caídas sin alarma (cerraron en ganancias). Hoy probé la caída en EUR/JPY: pierde, descartada.
 💡 Propuesta: arreglar el Nasdaq del plan (rotacion.py ~24898).
 🙋 Necesito de ti: subir el arreglo de agente/preparar.py (línea 237) o decirme que no importa.

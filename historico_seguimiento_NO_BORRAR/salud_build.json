@@ -1563,5 +1563,80 @@
 "n": 1
 }
 ]
+},
+{
+"ts": "2026-12-04 11:18 UTC",
+"opciones": {
+"corrio": true,
+"yahoo": 72,
+"yahoo_sin": 0,
+"yahoo_ult_err": "",
+"cboe": 0,
+"cboe_err": 2,
+"cboe_ult_err": "QQQ: RuntimeError: CBOE HTTP 403",
+"modo": "yahoo"
+},
+"avisos": [
+{
+"o": "frescura",
+"m": "1 series con el cierre del 2026-12-03 REHECHO con barras de 1 hora (Yahoo aun no daba la barra diaria). Cierre aproximado: puede diferir unas centésimas del oficial",
+"n": 1
+},
+{
+"o": "datos.DRAM",
+"m": "ETF joven: 36 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
+"n": 1
+},
+{
+"o": "datos.NCLD",
+"m": "ETF joven: 18 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
+"n": 1
+},
+{
+"o": "panel.semanal",
+"m": "cierre semanal ARRASTRADO 1 sem (sin dato esa semana) en: SNDK×1",
+"n": 1
+},
+{
+"o": "options",
+"m": "build a las 06:07 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
+"n": 1
+},
+{
+"o": "options.iv",
+"m": "IV descartada por no plausible en 43 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): ICLN 6%/38r, FAN 182%/29r, DRIV 156%/50r, ARKK 5%/62r, ARKX 6%/58r, UFO 8%/",
+"n": 1
+},
+{
+"o": "options.pcr",
+"m": "put/call fuera de banda plausible [0.29-3.5] en 7 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: XLE (OI 4.33), KRE (OI 6.97), XBI (OI 8.21), ",
+"n": 1
+},
+{
+"o": "acciones",
+"m": "7 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
+"n": 1
+},
+{
+"o": "pesos",
+"m": "QQQ: la cartera oficial de Invesco no respondió (ValueError: HTTP 406); se usan los pesos guardados del 2026-11-12",
+"n": 1
+},
+{
+"o": "pesos",
+"m": "QQQ: los pesos guardados tienen más de 3 semanas (2026-11-12): las barras de ese índice pueden estar desfasadas",
+"n": 1
+},
+{
+"o": "calidad",
+"m": "Yahoo no da la contabilidad (5 fallos seguidos): la lista de caídas con caja usa la caché guardada",
+"n": 1
+},
+{
+"o": "valida.CL=F",
+"m": "yahoo: cierres <= 0 o serie vacia — fuente descartada, se prueba la siguiente",
+"n": 1
+}
+]
 }
 ]

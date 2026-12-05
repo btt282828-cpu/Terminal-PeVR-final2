@@ -93,7 +93,13 @@ _(22-nov-2026: este registro se restauró desde git, versión del 20-nov; la sub
 - La tumba: diferencia < 1 punto o de signo distinto entre tramos. Ojo: el 4,5 % concreto puede no significar nada; lo que
   suele importar es la velocidad de la bajada y POR QUÉ baja (si baja por miedo a recesión, la bolsa puede caer a la vez).
 - Variantes máximas: 3 niveles en A, 1 en B, 2 en C/D.
-- Estado: EN COLA (viernes de investigación).
+- **Aclaraciones del viernes 4-dic-2026, escritas ANTES de calcular nada (no cambian las reglas de arriba, solo las concretan):**
+  - Datos: FRED DGS10 (diario, sin festivos); ^MOVE de Yahoo; «SPY» = `datos.sp500()` (índice del S&P 500 de precio, empalmado con el SPY), para tener datos desde 1962; QQQ = `datos.ohlc("QQQ")` ajustado (desde 1999). Rendimiento = desde el cierre del día del evento a +20, +60 y +120 sesiones.
+  - A: día t con DGS10 < nivel y los 60 cierres anteriores todos ≥ nivel. B: DGS10(t) − DGS10(t−21) ≤ −0,40; se cuenta el evento si han pasado ≥ 60 sesiones desde el anterior evento contado. C: percentil del MOVE entre sus últimas 252 sesiones ≥ 90, primer día tras ≥ 60 sesiones por debajo. D: primer día con percentil < 90 tras haber estado en C; episodios separados ≥ 60 sesiones.
+  - Azar: todas las sesiones del mismo tramo (con +H sesiones por delante). Exceso del evento = su rendimiento − la media del tramo. t = exceso medio / (desv. de los rendimientos de los eventos / √N). Además p de permutación: 5.000 conjuntos de N fechas al azar del tramo.
+  - **Medida principal: S&P a +60 sesiones.** El resto (+20, +120, QQQ) es secundario. «Gana al azar» en un tramo = exceso ≥ +1,0 punto con n ≥ 10.
+  - Orden: primero aprender (≤ 2007) y comprobar (2008-2018); la caja (2019-hoy) solo se abre para las especificaciones que pasen las dos. Las que no tengan n ≥ 10 en algún tramo: «no concluyente».
+- Estado: **PISTA DÉBIL (B); A no concluyente; C y D descartadas** (4-dic-2026). Ver estudios/i008.md. A 4,5 %: solo 6 casos desde 1962, ninguno desde 2007 (no se puede probar la línea de Pe; 4,0 y 5,0 % dan signo contrario). B (el 10 años baja ≥ 40 pb en 21 sesiones): pasa el listón flojo en aprender (n 72, +2,2 pts a +60, t 2,3) y comprobar (n 14, +1,9, t 0,7), la caja se abrió con n = 9 (+3,1; no llega a los 10 exigidos); con el azar «misma caída del S&P» sale +2,6/+3,3/+1,1; positivo en las 7 décadas; pero fuera de muestra t < 2. No es regla ni candidata: SOLO OBSERVAR. El caso del 5-nov-2026 será el 10.º de la caja (cumple 60 sesiones ≈ 2-feb-2027). FRED no contestó (timeout): se usó ^TNX de Yahoo. Control «caída igual» añadido después de ver B (solo podía quitarle mérito).
 
 ## I-009 · Calibrar las 3 alarmas de recesión de la terminal v8.7 (Sahm, paro semanal, crédito basura)
 - Apuntada el 21-nov-2026 (Claude, con Pe), sin calcular nada.
@@ -111,8 +117,16 @@ _(22-nov-2026: este registro se restauró desde git, versión del 20-nov; la sub
 - Pregunta: con VIX/VIX3M de CBOE (`historiales/`) y el S&P ajustado, ¿se reproduce esa tabla? ¿qué es «suelo hecho» y cómo define el código cada estado (`_cai_miedo`)?
 - Regla exacta: SE ESCRIBE EL VIERNES, leyendo `_cai_miedo` y la definición de «suelo hecho», ANTES de calcular. Mismos trozos (aprender ≤2018, comprobar 2019-22, caja 2023+ cerrada) y azar justo. Variantes máximas: 3.
 - La confirma: la tabla se reproduce con N ≥ 30 en «SE FUE» (episodios separados) y el margen de Wilson deja el suelo hecho por encima del estado «calma». La tumba: lo contrario, o que la definición de «suelo hecho» no se pueda reconstruir.
-- Estado: EN COLA (primero va I-008, el bono de Pe, el viernes 4-dic; esta, el 11-dic).
+- **Regla exacta (escrita el vie 4-dic-2026 tras leer `rotacion.py` 24036-24240; SIN calcular nada):**
+  - Datos: SPY con máximos y mínimos (`datos.ohlc("SPY")`; la terminal usa OANDA, habrá pequeñas diferencias), VIX y VIX3M de CBOE (`historiales/`), desde el 18-sep-2009.
+  - Episodios (como `_cai_episodios`, U = 2,5 %): caída ≥ 2,5 % bajo el máximo histórico (el High más alto), hasta que un High lo iguala o supera; el mínimo de la caída = el Low más bajo (`ik`). **«Suelo hecho» el día d = d ≥ ik** (ya pasó el mínimo definitivo de esa caída). Solo caídas terminadas.
+  - Estado del miedo de cada día (como `_cai_miedo`): PÁNICO VIVO = VIX/VIX3M ≥ 1,10 hasta el primer cierre < 1,0; SE FUE = desde ese cierre, mientras el cierre del SPY no pierda el mínimo de los 15 cierres anteriores a esa fecha × 0,9995 (si lo pierde, se anula y pasa a tensión/calma); tensión = VIX ≥ 20 o VIX/VIX3M ≥ 1,0; calma = el resto. **ALIVIO (el estado 3.º de la tabla) no se puede reconstruir: `_cai_miedo` nunca lo devuelve** (el 83 % de ALIVIO no se usa nunca; apuntar como hallazgo).
+  - Medida: por estado y por caída con ≥ 1 día en ese estado: fracción de sus días con suelo hecho; % del estado = media entre caídas (cada caída pesa igual); N = nº de caídas; Wilson con k = round(% · N).
+  - Se compara con la tabla del código para el SPY (57, 84, 83, 47, 52; N 10, 10, 21, 39, 40).
+  - La confirma: se reproduce (±10 puntos en PÁNICO VIVO, SE FUE, tensión y calma) y el margen de Wilson de SE FUE queda por encima del de «calma». La tumba: no se reproduce, o los márgenes se solapan (entonces el 84 % no es un dato y no debería mover el «suelo» de la pestaña).
+  - Variantes (3): (1) U = 2,5 % [principal]; (2) solo caídas ≥ 5 %; (3) suelo con cierres en vez de mínimos. Trozos: aprender ≤ 2018 / comprobar 2019-22 / caja 2023+ (cerrada). Aviso: desde 2009 no cabe N ≥ 30 en SE FUE: como mucho «orientativo».
+- Estado: EN COLA para el vie 11-dic (la regla ya está escrita; I-008 se hizo el 4-dic).
 
 ---
 
-Contador de ideas probadas (cuantas más, más exigente hay que ser): **5** (I-002, I-004, I-005, I-006 e I-007; todas descartadas). I-001 se cerró sin probarla como idea propia (control de azar del marcador).
+Contador de ideas probadas (cuantas más, más exigente hay que ser): **6** (I-002, I-004, I-005, I-006, I-007 e I-008; las cinco primeras descartadas; I-008: pista débil en B, sin concluir). I-001 se cerró sin probarla como idea propia (control de azar del marcador).

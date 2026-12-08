@@ -1,8 +1,8 @@
-🤖 Compañero · vie 4-dic
-🟠 Sistema: la terminal corrió bien. Sigue el fallo de siempre: el plan no calcula el Nasdaq (13.º aviso).
-📊 Terminal: el viernes cayó la tecnología (Nasdaq −2,6 %, S&P −1,5 %) y la semana cierra igual que la anterior (S&P 0,0 %). VIX 21,7, sin pánico (ratio 0,96; el pánico empieza en 1,10). Bono 10 años 5,02 %.
-🎯 Plan de rebajas: hoy no toca nada. Lo más cercano: S&P −15 % en 664,38 (falta −8,7 %) y Nasdaq −25 % en 572,14 (falta −12,6 %).
-🧾 Marcador: GIRO no tiene señal propia (control de azar ≈ 0). Las señales de «suelo» (SUELO, EARLY, 0/3) salen algo por encima del azar, pero vienen de un solo rebote: solo vigilar.
-🔬 Hoy he probado tu línea del bono en 4,5 %: no se puede probar (solo 6 casos en 64 años). Lo que asoma: si el bono baja rápido (−40 pb en un mes), la bolsa suele ir ~2 puntos mejor en 3 meses; poco claro fuera de muestra. Solo vigilar.
-💡 Propuesta: arreglar el Nasdaq del plan (rotacion.py 24900).
-🙋 Necesito de ti: subir el arreglo de agente/preparar.py (línea 237) o decirme que no importa.
+🤖 Compañero · lunes 7-dic
+🟠 Sistema: la terminal corrió bien. Aviso menor: el put/call de opciones de hoy es provisional. Sigue sin arreglar el Nasdaq del Plan de rebajas (lo calculo yo a mano).
+📊 Terminal: bajada moderada, S&P −7,7 % y Nasdaq −15,6 % desde máximos. VIX 23, sin pánico. Bono 10 años 5,00 % (línea tuya 4,5 %): dato a vigilar, no una bala.
+🎯 Plan: hoy no toca nada. Lo más cerca: S&P −15 % en 664 (falta −7,9 %) y Nasdaq −25 % en 572 (falta −11,2 %).
+🧾 Marcador: sin cambios de fondo; GIRO no tiene señal propia, solo orientativo.
+🔬 Hoy he probado: nada (día de repaso).
+💡 Propuesta: arreglar el Nasdaq del plan (rotacion.py 24900) y ampliar el cable de 60 fechas.
+🙋 Necesito de ti: subir el arreglo de agente/preparar.py (la máquina lo deshace cada mañana) o decirme que no importa.

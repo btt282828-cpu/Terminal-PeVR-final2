@@ -1753,5 +1753,65 @@
 "n": 1
 }
 ]
+},
+{
+"ts": "2026-12-09 07:05 UTC",
+"opciones": {
+"corrio": true,
+"yahoo": 73,
+"yahoo_sin": 1,
+"yahoo_ult_err": "",
+"cboe": 0,
+"cboe_err": 1,
+"cboe_ult_err": "HYDR: RuntimeError: CBOE HTTP 403",
+"modo": "yahoo"
+},
+"avisos": [
+{
+"o": "datos.DRAM",
+"m": "ETF joven: 37 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
+"n": 1
+},
+{
+"o": "datos.NCLD",
+"m": "ETF joven: 19 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
+"n": 1
+},
+{
+"o": "options",
+"m": "build a las 01:50 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
+"n": 1
+},
+{
+"o": "options.iv",
+"m": "IV descartada por no plausible en 42 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): SPY 3%/27r, ARKK 4%/55r, ARKX 13%/51r, UFO 6%/45r, BOTZ 7%/46r, SMH 3%/86r,",
+"n": 1
+},
+{
+"o": "options.pcr",
+"m": "put/call fuera de banda plausible [0.29-3.5] en 8 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: XLE (OI 0.25), XLF (OI 807.97), KRE (OI 7.94)",
+"n": 1
+},
+{
+"o": "acciones",
+"m": "7 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
+"n": 1
+},
+{
+"o": "pesos",
+"m": "QQQ: la cartera oficial de Invesco no respondió (ValueError: HTTP 406); se usan los pesos guardados del 2026-11-12",
+"n": 1
+},
+{
+"o": "pesos",
+"m": "QQQ: los pesos guardados tienen más de 3 semanas (2026-11-12): las barras de ese índice pueden estar desfasadas",
+"n": 1
+},
+{
+"o": "valida.CL=F",
+"m": "yahoo: cierres <= 0 o serie vacia — fuente descartada, se prueba la siguiente",
+"n": 1
+}
+]
 }
 ]

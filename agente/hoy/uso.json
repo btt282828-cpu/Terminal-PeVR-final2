@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-07",
- "modo": "DIARIO",
- "pasos": 10,
- "tokens_nuevos": 48285,
- "tokens_releidos": 369463,
- "tokens_escritos": 6648,
- "equivalente_api_usd": 0.3,
- "minutos": 0.8,
+ "fecha": "2026-12-08",
+ "modo": "FONDEO",
+ "pasos": 12,
+ "tokens_nuevos": 66119,
+ "tokens_releidos": 556086,
+ "tokens_escritos": 15633,
+ "equivalente_api_usd": 0.48,
+ "minutos": 2.2,
  "terminado": "success"
 }

@@ -218,7 +218,7 @@ Estado: pendiente / en curso / descartada / candidata para demo.
 - **F-037 · EUR/JPY: motor 1 solo en horas de Tokio/Londres (ángulo b).** Partición única fijada ya: entrada con la vela de señal
   cerrando entre 00:00 y 12:00 UTC (dentro) frente a 12:00-24:00 UTC (fuera). Confirma: R dentro > R fuera en aprender Y comprobar,
   N ≥ 30 por trozo. Tumba: diferencia en un solo tramo o N < 30. Pendiente.
-- **F-038 · Tope de operaciones abiertas a la vez (ángulo a).** Si ya hay 2 operaciones del plan abiertas, la tercera entra a peso
+- **F-038 · [DESCARTADA 8-dic: más lento y sin menos quema en The5ers; solo baja el peor día (−3,65→−2,60 %); ver estudios/F-038.md] Tope de operaciones abiertas a la vez (ángulo a).** Si ya hay 2 operaciones del plan abiertas, la tercera entra a peso
   0,5. Ataca el peor día (−3,65 %, tres stops a la vez). Confirma: baja el peor día sin bajar «≤ 12 m» en 2003-15 y 2016-22.
   Tumba: baja «≤ 12 m» o recortar al azar da lo mismo. Pendiente.
 - **F-039 · La caída en el DAX (ángulo c, horario europeo, segundo motor independiente).** `caida("de30")` con las reglas de los
@@ -227,6 +227,19 @@ Estado: pendiente / en curso / descartada / candidata para demo.
 - **Elegida hoy: F-034 [DESCARTADA 4-dic: R −0,058 (aprender −0,072, comprobar −0,051); en el plan sube la quema 24→31 % en 2016-22; ver estudios/F-034.md]** (ya apuntada el 3-dic, no se cambia): EUR/JPY es el gráfico del plan más flojo hasta 2022; una caída a su escala
   podría darle un motor propio.
 
+### Sesión del 8-dic-2026 (escritas ANTES de probar)
+- **F-040 · Subir el peso tras 3 pérdidas (ángulo a; lo contrario de F-033, a partir de la pista F-036).** Si las 3 últimas
+  operaciones cerradas del plan fueron pérdidas, la siguiente entra a peso ×1,5. Solo vale si, además de la pista (que salió
+  mirando todos los tramos), mejora «≤ 12 m» en 2016-22 y 2003-15 sin subir la quema. Antes de la caja, la pista pide ≥ 30
+  operaciones nuevas de la sombra tras racha. Pendiente.
+- **F-041 · La vela de señal «fea» pesa más (ángulo b, «lo feo ganó a lo bonito»).** Motor 1: peso ×1,5 si la vela de señal cierra
+  en el 30 % inferior de su rango, ×0,5 si cierra en el 30 % superior. Una sola partición fijada ya. Confirma: R de las «feas» mayor
+  en aprender Y comprobar, N ≥ 30. Tumba: un solo tramo. Pendiente.
+- **F-042 · Peso de la caída según el miedo (ángulo b, pista F-026).** La caída entra a peso ×1,5 si el VIX/VIX3M del cierre previo
+  es ≥ 1,0 (y ×0,5 si < 0,9). Pista F-026: +0,45 R (N 42) y +0,28 (N 46). Confirma: mejor en aprender Y comprobar. Tumba: solo un tramo
+  o N < 30 (cuidado: pocas caídas con ratio ≥ 1). Pendiente.
+- **Elegida hoy: F-038** (ya apuntada el 4-dic, no se cambia): tope de operaciones abiertas a la vez.
+
 ## Contador
-Ideas probadas: 18 (F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 19 (F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

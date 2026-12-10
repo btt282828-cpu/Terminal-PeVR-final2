@@ -483,5 +483,23 @@
 "IWM": 270.49,
 "RSP": 217.78
 }
+},
+{
+"date": "2026-12-09",
+"sect_entra": 0,
+"sect_sale": 4,
+"tec": 0.092,
+"acc_entra": 13.0,
+"acc_sale": 62.0,
+"n_acc": 660,
+"lectura": "SALE DE TODO",
+"empuje": false,
+"extrema": false,
+"px": {
+"SPY": 724.75,
+"QQQ": 653.69,
+"IWM": 272.44,
+"RSP": 218.26
+}
 }
 ]

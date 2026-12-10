@@ -943,7 +943,7 @@
 ],
 "px0": 24.31,
 "inval": 22.06,
-"cerrada": false,
+"cerrada": true,
 "macro": {
 "usd": "sube",
 "usd_ratio": 101.0,

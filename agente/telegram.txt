@@ -1,9 +1,8 @@
-🤖 Compañero · martes 8-dic
-🟢 Sistema: todo grabado. Sigue sin arreglar que el Plan de rebajas no calcula el Nasdaq (rotacion.py 24900).
-📊 Terminal: rebote suave. S&P −7,3 % de su máximo, Nasdaq −14,8 %. VIX 21,8, sin pánico. Bono 10 años 5,00 % (dato a vigilar, no una bala).
-🎯 Plan: hoy no toca nada. Lo más cercano: S&P −15 % en 664,38 (falta −8,3 %).
-🧾 Marcador: sin cambios; nada que concluir.
-🔬 Hoy he probado: tope de operaciones abiertas a la vez (fondeo): descartado, es más lento y no baja la quema en The5ers.
-🏁 Fondeo: sombra −1,09 % (peor −1,57 %), nada abierto. Las dos caídas cerraron ayer en positivo. Vigilancia de la caída sin avisos. Pueden reabrir esta semana.
-💡 Propuesta: arreglar el Nasdaq del plan y ampliar el cable (rotacion.py 24900 y 3031).
-🙋 Necesito de ti: subir el arreglo de agente/preparar.py (línea 237) o decirme que no importa.
+🤖 Compañero · mié 09-12
+🟢 Sistema: todo grabado y al día. Siguen dos fallos viejos: el Plan de rebajas no calcula el Nasdaq y el cable guarda solo 60 fechas.
+📊 Terminal: rebote suave. S&P −7,3 % de su máximo, Nasdaq −14,3 %, VIX 20,7, sin pánico. Bono 10 años 4,94 % (tu línea: 4,5 %), dato a vigilar, no una bala.
+🎯 Plan: hoy no toca nada. Lo más cercano: S&P −15 % en 664,38 (falta −8,3 %). Nasdaq −25 % en 572,14 (falta ≈ −11 %).
+🧾 Marcador: las señales «de suelo» (SUELO, EARLY, 0/3) han perdido su ventaja de hace 5 días: era un solo rebote. No les des peso.
+🔬 Hoy he probado: nada (día de repaso).
+💡 Propuesta: arreglar el Nasdaq del Plan de rebajas (rotacion.py 24900).
+🙋 Necesito de ti: subir el arreglo de agente/preparar.py (línea 237); la máquina me lo deshace cada día.

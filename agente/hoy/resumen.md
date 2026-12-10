@@ -1,5 +1,5 @@
-# Datos del día — mercado 2026-12-08
-_Generado 2026-12-09 07:06 UTC por agente/preparar.py (sin IA)._
+# Datos del día — mercado 2026-12-09
+_Generado 2026-12-10 10:44 UTC por agente/preparar.py (sin IA)._
 
 ## 1. Vigilante
 - 🟢 Todo grabado y sin avisos nuevos
@@ -14,21 +14,21 @@ Precios: yahoo. Entrada al cierre de la sesión siguiente a la señal. Una seña
 
 | Señal | Episodios | n a 20 ses. | Media 5 / 20 ses. | Acierto 20 ses. (IC) | Exceso SPY 20 ses. (t) | Veredicto |
 |---|---|---|---|---|---|---|
-| GIRO↓ | 60 | 43 (+17 pend.) | 1.55 % / 7.86 % | 72.1 % (57.3–83.3) | 6.6 (t 3.74) | PROMETEDORA (aún sin corregir por haber muchas señales) |
-| GIRO↑ | 57 | 41 (+16 pend.) | -3.38 % / -8.12 % | 24.4 % (13.8–39.3) | -5.87 (t -3.04) | VA AL REVÉS de lo que dice |
-| CLÍMAX | 50 | 36 (+14 pend.) | 0.95 % / 1.01 % | 63.9 % (47.6–77.5) | -1.3 (t -1.12) | sin ventaja visible frente al SPY |
-| CAPITUL | 46 | 31 (+15 pend.) | 0.21 % / -2.83 % | 35.5 % (21.1–53.1) | -0.2 (t -0.18) | sin ventaja visible frente al SPY |
-| SUELO | 31 | 22 (+9 pend.) | -0.24 % / -1.66 % | 40.9 % (23.3–61.3) | 1.4 (t 0.97) | pocos casos: solo orientativo |
-| 0/3 | 30 | 25 (+5 pend.) | 0.79 % / -1.75 % | 32.0 % (17.2–51.6) | 0.67 (t 0.43) | pocos casos: solo orientativo |
-| GRADUADO | 30 | 22 (+8 pend.) | 0.66 % / -2.41 % | 45.5 % (26.9–65.3) | -1.37 (t -0.82) | pocos casos: solo orientativo |
-| EARLY | 22 | 15 (+7 pend.) | -0.89 % / -3.44 % | 26.7 % (10.9–52.0) | -2.02 (t -1.13) | pocos casos: solo orientativo |
-| NOCTURNO | 21 | 13 (+8 pend.) | 1.04 % / -4.1 % | 30.8 % (12.7–57.6) | -3.39 (t -1.44) | pocos casos: solo orientativo |
-| FLOW | 20 | 18 (+2 pend.) | -0.12 % / 2.59 % | 77.8 % (54.8–91.0) | 2.0 (t 1.53) | pocos casos: solo orientativo |
+| GIRO↓ | 59 | 42 (+17 pend.) | 1.3 % / 7.65 % | 73.8 % (58.9–84.7) | 6.38 (t 3.34) | PROMETEDORA (aún sin corregir por haber muchas señales) |
+| GIRO↑ | 58 | 41 (+17 pend.) | -3.38 % / -8.12 % | 24.4 % (13.8–39.3) | -5.87 (t -3.04) | VA AL REVÉS de lo que dice |
+| CLÍMAX | 50 | 36 (+14 pend.) | 1.08 % / 1.01 % | 61.1 % (44.9–75.2) | -1.2 (t -1.03) | sin ventaja visible frente al SPY |
+| CAPITUL | 46 | 31 (+15 pend.) | 0.22 % / -2.81 % | 35.5 % (21.1–53.1) | -0.22 (t -0.2) | sin ventaja visible frente al SPY |
+| GRADUADO | 31 | 22 (+9 pend.) | -0.48 % / -2.92 % | 45.5 % (26.9–65.3) | -2.05 (t -1.16) | pocos casos: solo orientativo |
+| SUELO | 30 | 21 (+9 pend.) | -0.79 % / -2.09 % | 38.1 % (20.8–59.1) | 1.03 (t 0.73) | pocos casos: solo orientativo |
+| 0/3 | 29 | 24 (+5 pend.) | 0.2 % / -2.28 % | 29.2 % (14.9–49.2) | 0.16 (t 0.1) | pocos casos: solo orientativo |
+| EARLY | 22 | 15 (+7 pend.) | -1.88 % / -3.6 % | 26.7 % (10.9–52.0) | -2.41 (t -1.31) | pocos casos: solo orientativo |
+| NOCTURNO | 21 | 13 (+8 pend.) | 0.72 % / -3.82 % | 30.8 % (12.7–57.6) | -3.45 (t -1.49) | pocos casos: solo orientativo |
+| FLOW | 19 | 17 (+2 pend.) | -0.01 % / 2.56 % | 76.5 % (52.7–90.4) | 2.13 (t 1.52) | pocos casos: solo orientativo |
 | NIVEL | 7 | 3 (+4 pend.) | 2.23 % / -3.06 % | 0.0 % (0.0–56.2) | -1.64 (t —) | muy pocos casos: no se puede decir nada |
 | PÁNICO | 2 | 1 (+1 pend.) | -2.46 % / 1.92 % | 100.0 % (20.7–100.0) | — (t —) | muy pocos casos: no se puede decir nada |
-| SE VA EL PÁNICO | 2 | 0 (+2 pend.) | -1.97 % / — | — (—–—) | — (t —) | muy pocos casos: no se puede decir nada |
+| SE VA EL PÁNICO | 2 | 1 (+1 pend.) | -1.97 % / -3.36 % | 0.0 % (0.0–79.3) | — (t —) | muy pocos casos: no se puede decir nada |
 | BALA | 1 | 0 (+1 pend.) | 2.32 % / — | — (—–—) | — (t —) | muy pocos casos: no se puede decir nada |
-| BALA 1 | 1 | 0 (+1 pend.) | -2.33 % / — | — (—–—) | — (t —) | muy pocos casos: no se puede decir nada |
+| BALA 1 | 1 | 1 (+0 pend.) | -2.33 % / -3.36 % | 0.0 % (0.0–79.3) | — (t —) | muy pocos casos: no se puede decir nada |
 | BALA 2 | 1 | 0 (+1 pend.) | 2.32 % / — | — (—–—) | — (t —) | muy pocos casos: no se puede decir nada |
 | BALA 3 | 1 | 0 (+1 pend.) | 2.32 % / — | — (—–—) | — (t —) | muy pocos casos: no se puede decir nada |
 | DESK | 1 | 0 (+1 pend.) | — / — | — (—–—) | — (t —) | muy pocos casos: no se puede decir nada |
@@ -40,4 +40,4 @@ Precios: yahoo. Entrada al cierre de la sesión siguiente a la señal. Una seña
 
 **Cesta semanal (track_record):** 14 semanas, cesta -0.68 % de media frente a SPY -0.42 %; mejor que el SPY 5 de 14 (IC 16.3–61.2 %).
 
-**Señales del último día (2026-12-08):** CAPITUL IBIT↑, NOCTURNO EWZ↑, NOCTURNO EWJ↑, GRADUADO EWY↑, GRADUADO QTUM↑, GRADUADO XLC↑, GRADUADO DRAM↑, GIRO EWZ↑, GIRO LRCX↓, GIRO AMAT↓, FLOW CGW↓, 0/3 SMH↑, 0/3 SOXX↑, 0/3 XLK↑, SUELO SOXX↑, SUELO SMH↑, SUELO XLK↑, SUELO EWJ↑, EARLY SMH↑, EARLY SOXX↑, EARLY DRAM↑
+**Señales del último día (2026-12-09):** NOCTURNO EWZ↑, NOCTURNO EWJ↑, GRADUADO EWY↑, GRADUADO QTUM↑, GRADUADO ARKX↑, GRADUADO XLC↑, GIRO ASML↑, GIRO SNDK↑, GIRO LRCX↑, FLOW CGW↓, 0/3 SOXX↑, 0/3 SMH↑, 0/3 XLK↑, SUELO SOXX↑, SUELO SMH↑, SUELO XLK↑, SUELO EWJ↑, EARLY SMH↑, EARLY SOXX↑, EARLY QTUM↑

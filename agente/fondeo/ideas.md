@@ -235,11 +235,27 @@ Estado: pendiente / en curso / descartada / candidata para demo.
 - **F-041 · La vela de señal «fea» pesa más (ángulo b, «lo feo ganó a lo bonito»).** Motor 1: peso ×1,5 si la vela de señal cierra
   en el 30 % inferior de su rango, ×0,5 si cierra en el 30 % superior. Una sola partición fijada ya. Confirma: R de las «feas» mayor
   en aprender Y comprobar, N ≥ 30. Tumba: un solo tramo. Pendiente.
-- **F-042 · Peso de la caída según el miedo (ángulo b, pista F-026).** La caída entra a peso ×1,5 si el VIX/VIX3M del cierre previo
+- **F-042 · [DESCARTADA 10-dic: la pista en R aguanta (N 17-21 por trozo) pero la tabla de retos no se mueve más que con el azar; ver estudios/F-042.md] Peso de la caída según el miedo (ángulo b, pista F-026).** La caída entra a peso ×1,5 si el VIX/VIX3M del cierre previo
   es ≥ 1,0 (y ×0,5 si < 0,9). Pista F-026: +0,45 R (N 42) y +0,28 (N 46). Confirma: mejor en aprender Y comprobar. Tumba: solo un tramo
   o N < 30 (cuidado: pocas caídas con ratio ≥ 1). Pendiente.
 - **Elegida hoy: F-038** (ya apuntada el 4-dic, no se cambia): tope de operaciones abiertas a la vez.
 
+### Sesión del 10-dic-2026 (escritas ANTES de probar)
+- **F-043 · Día cerrado al ganar (ángulo a, gestión; protege el «máximo que sube» de FTMO).** Si el resultado ya cerrado del día
+  (NY) llega a +1,5 % de la cuenta al riesgo de ese momento, el plan no abre nada más ese día. Variantes: A = +1,5 %, B = +2,5 %.
+  Confirma: baja la quema o sube «≤ 12 m» en FTMO 1 paso en 2003-15 Y 2016-22 sin empeorar The5ers. Tumba: un solo tramo o más lento. Pendiente.
+- **F-044 · El volumen de la vela de señal (ángulo b).** Motor 1: peso ×1,5 si el volumen de la vela de señal es ≥ 1,5 × su media de
+  20 velas (capitulación), ×0,5 si es ≤ 0,7 ×. Una sola partición fijada ya. Confirma: R mayor con volumen alto en aprender Y comprobar, N ≥ 30.
+  Tumba: un solo tramo o N < 30 (el volumen de OANDA es de ticks, no de bolsa: puede ser ruido). Pendiente.
+- **F-045 · [DESCARTADA 10-dic: ≤3 m +0/+1/+3 puntos; solo es un seguro (quema las dos 24→5 % en 2016-22), pagando 2 cuotas; ver estudios/F-045.md] Dos retos a la vez con el mismo robot (ángulo a, objetivo de Pe: fondearse en 1-3 meses).** El robot lleva la misma
+  serie de operaciones; con dos cuentas de distinta firma o riesgo, basta con que una pase. Se calcula con la tabla de retos ya hecha
+  (mismas operaciones del plan entero, un intento empezando cada mes, sin reglas nuevas): P(al menos una pasa en ≤ 3/6/12 meses),
+  P(las dos queman) y cuotas esperadas (1 por cuenta + 1 por cada quema). Variantes (3, fijadas ya): A = The5ers colchón + FTMO 1 paso al 1 %;
+  B = The5ers colchón + The5ers al 2 % fijo; C = The5ers colchón + FTMO 1 paso al 1,25 %. Línea base: The5ers colchón solo.
+  Confirma: sube «≤ 3 m» al menos 8 puntos en 2003-15 Y 2016-22 con menos de 1,5 cuotas por cuenta pasada. Tumba: sube menos de 5 puntos
+  (cuentas demasiado parecidas: entonces la ventaja es solo pagar dos veces). Es contabilidad, no una señal nueva: no gasta la caja de datos.
+- **Elegida hoy: F-045** (la más cercana al fin de Pe: pasar antes) y, con los pasos que sobraron, F-042 (ya apuntada el 8-dic, sin cambios). F-043 y F-044 quedan pendientes.
+
 ## Contador
-Ideas probadas: 19 (F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 21 (F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

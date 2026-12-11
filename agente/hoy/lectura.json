@@ -1,18 +1,18 @@
 {
  "caidas": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "dd": {
-   "SPY": -7.28,
-   "RSP": -2.65,
-   "DIA": -6.75,
-   "QQQ": -14.31,
-   "IWM": -10.49,
-   "MAGS": -14.29
+   "SPY": -9.99,
+   "RSP": -5.33,
+   "DIA": -9.69,
+   "QQQ": -17.08,
+   "IWM": -13.23,
+   "MAGS": -16.52
   },
-  "vix": 20.73,
+  "vix": 26.23,
   "agudo": false,
-  "en_minimos": 1.35,
-  "vix_vix3m": 0.939,
+  "en_minimos": 4.2,
+  "vix_vix3m": 1.015,
   "panico_vivo": false,
   "panico_desde": "2026-11-20",
   "panico_se_fue": "2026-11-27",
@@ -21,23 +21,23 @@
  "indices": {
   "SPY": [
    "NOTA BAJA",
-   2
+   1
   ],
   "QQQ": [
-   "NOTA FLOJA",
-   4
+   "NOTA BAJA",
+   2
   ],
   "DIA": [
-   "NOTA FLOJA",
-   5
-  ],
-  "IWM": [
    "NOTA BAJA",
    3
   ],
+  "IWM": [
+   "NOTA BAJA",
+   1
+  ],
   "RSP": [
    "NOTA FLOJA",
-   5
+   4
   ],
   "MAGS": [
    "NOTA BAJA",
@@ -47,14 +47,14 @@
  "dinero": {
   "lectura": "SALE DE TODO",
   "sect_entra": 0,
-  "sect_sale": 4,
+  "sect_sale": 6,
   "empuje": false,
   "extrema": false
  },
  "centinela": "LIQUIDEZ",
  "balas": {
   "caida_abierta": true,
-  "dia": "2026-12-09",
+  "dia": "2026-12-10",
   "dadas": {
    "1": {
     "fecha": "2026-11-09",
@@ -73,11 +73,11 @@
   "hoy": []
  },
  "bono": {
-  "dia": "2026-12-09",
-  "y10": 4.937,
+  "dia": "2026-12-10",
+  "y10": 4.929,
   "linea": 4.5,
-  "un_mes_pb": 7.3,
-  "move": 88.7,
+  "un_mes_pb": -5.4,
+  "move": 86.1,
   "move_percentil": 75,
   "eventos": []
  },
@@ -88,11 +88,11 @@
   },
   {
    "senal": "S&P 500 −15 %",
-   "estado": "en 664,38 (falta -8,3 %): 10 % del plan en S&P 500 x3"
+   "estado": "en 664,38 (falta -5,6 %): 10 % del plan en S&P 500 x3"
   },
   {
    "senal": "S&P 500 −20 %",
-   "estado": "en 625,30 (falta -13,7 %): 10 % del plan en S&P 500 x2"
+   "estado": "en 625,30 (falta -11,1 %): 10 % del plan en S&P 500 x2"
   }
  ]
 }

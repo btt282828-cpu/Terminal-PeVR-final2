@@ -1,5 +1,5 @@
 {
- "fecha_mercado_esperada": "2026-12-09",
+ "fecha_mercado_esperada": "2026-12-10",
  "rojo": [],
  "ambar": [],
  "verde": [
@@ -7,136 +7,136 @@
  ],
  "archivos": {
   "semaforo_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
    "elementos": 4,
    "elementos_antes": 4
   },
   "estructura_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
-   "elementos": 28,
-   "elementos_antes": 27
+   "elementos": 29,
+   "elementos_antes": 28
   },
   "dix_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
-   "elementos": 28,
-   "elementos_antes": 27
+   "elementos": 29,
+   "elementos_antes": 28
   },
   "amplitud_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
-   "elementos": 52,
-   "elementos_antes": 51
+   "elementos": 53,
+   "elementos_antes": 52
   },
   "operativa_indices.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
-   "elementos": 40,
-   "elementos_antes": 39
+   "elementos": 41,
+   "elementos_antes": 40
   },
   "centinela_estado.json": {
-   "ultima_fecha": "2026-12-10",
+   "ultima_fecha": "2026-12-11",
    "sesiones_de_retraso": 0,
-   "elementos": 59,
-   "elementos_antes": 58
+   "elementos": 60,
+   "elementos_antes": 59
   },
   "options_iv.json": {
-   "ultima_fecha": "2026-12-10",
+   "ultima_fecha": "2026-12-11",
    "sesiones_de_retraso": 0,
-   "elementos": 3191,
-   "elementos_antes": 3174
+   "elementos": 3208,
+   "elementos_antes": 3191
   },
   "senales_wire.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
-   "elementos": 1321,
-   "elementos_antes": 1330
+   "elementos": 1314,
+   "elementos_antes": 1321
   },
   "despertares.json": {
    "ultima_fecha": "2026-12-04",
-   "sesiones_de_retraso": 3,
+   "sesiones_de_retraso": 4,
    "elementos": 39,
    "elementos_antes": 39
   },
   "senales_contrarias.json": {
    "ultima_fecha": "2026-12-08",
-   "sesiones_de_retraso": 1,
+   "sesiones_de_retraso": 2,
    "elementos": 50,
    "elementos_antes": 50
   },
   "track_record.json": {
    "ultima_fecha": "2026-12-04",
-   "sesiones_de_retraso": 3,
+   "sesiones_de_retraso": 4,
    "elementos": 15,
    "elementos_antes": 15
   },
   "plan_spy_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "balas_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
    "elementos": 6,
    "elementos_antes": 6
   },
   "bono_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "plan_rebajas_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "caida_estado.json": {
-   "ultima_fecha": "2026-12-09",
+   "ultima_fecha": "2026-12-10",
    "sesiones_de_retraso": 0,
    "elementos": 3,
    "elementos_antes": 3
   },
   "historiales/dix_gex.csv": {
    "ultima_fecha": "2026-12-08",
-   "dias": 1
+   "dias": 2
   },
   "historiales/cboe_vix.csv": {
    "ultima_fecha": "2026-12-08",
-   "dias": 1
+   "dias": 2
   },
   "historiales/cboe_vix9d.csv": {
    "ultima_fecha": "2026-12-08",
-   "dias": 1
+   "dias": 2
   },
   "historiales/cboe_vix3m.csv": {
    "ultima_fecha": "2026-12-08",
-   "dias": 1
+   "dias": 2
   },
   "historiales/cboe_vvix.csv": {
    "ultima_fecha": "2026-12-08",
-   "dias": 1
+   "dias": 2
   },
   "historiales/cboe_skew.csv": {
    "ultima_fecha": "2026-12-08",
-   "dias": 1
+   "dias": 2
   },
   "historiales/universo": {
    "ultima_fecha": "2026-12-03",
-   "dias": 6
+   "dias": 7
   }
  },
- "salud_build_ultima": "2026-12-10 10:43 UTC",
+ "salud_build_ultima": "2026-12-11 11:51 UTC",
  "avisos_hoy": [
   "datos.DRAM: ETF joven: 37 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
   "datos.NCLD: ETF joven: 19 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
-  "options: build a las 05:31 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
-  "options.iv: IV descartada por no plausible en 43 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): SPY 3%/26r, ARKK 4%/52r, ARKX 13%/49r, UFO 5%/38r, BOTZ 8%/45r, SMH 4%/85r,",
+  "options: build a las 06:38 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
+  "options.iv: IV descartada por no plausible en 43 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): SPY 3%/28r, ARKK 4%/54r, ARKX 9%/49r, UFO 5%/38r, BOTZ 8%/47r, SMH 3%/86r, ",
   "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 10 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: UFO (OI 0.09), BOTZ (OI 0.13), KWEB (OI 0.15",
   "acciones: 7 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
   "pesos: QQQ: los pesos guardados tienen más de 3 semanas (2026-11-12): las barras de ese índice pueden estar desfasadas",

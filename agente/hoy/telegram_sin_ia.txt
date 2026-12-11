@@ -1,12 +1,12 @@
-🤖 Compañero (sin IA) · mié 09-12
+🤖 Compañero (sin IA) · jue 10-12
 🟢 Sistema: todo grabado, sin avisos nuevos
-📉 Caídas: SPY -7,3 %, DIA -6,8 %, QQQ -14,3 %, IWM -10,5 %, MAGS -14,3 % · VIX 20,7
-🔢 Nota de los índices (no es una orden): SPY 2, QQQ 4, DIA 5, IWM 3, RSP 5, MAGS 2
-🧩 Dinero: SALE DE TODO (entran 0 sectores, salen 4) · centinela LIQUIDEZ
-🏦 Bono 10 años 4,94 % (línea 4,5 %; un mes 7 pb) · MOVE 89
+📉 Caídas: SPY -10,0 %, RSP -5,3 %, DIA -9,7 %, QQQ -17,1 %, IWM -13,2 %, MAGS -16,5 % · VIX 26,2
+🔢 Nota de los índices (no es una orden): SPY 1, QQQ 2, DIA 3, IWM 1, RSP 4, MAGS 2
+🧩 Dinero: SALE DE TODO (entran 0 sectores, salen 6) · centinela LIQUIDEZ
+🏦 Bono 10 años 4,93 % (línea 4,5 %; un mes -5 pb) · MOVE 86
 🛒 S&P 500 −10 %: comprado el 2026-11-20 en x3; pasado a normal el 2026-11-23
-🛒 S&P 500 −15 %: en 664,38 (falta -8,3 %): 10 % del plan en S&P 500 x3
-🛒 S&P 500 −20 %: en 625,30 (falta -13,7 %): 10 % del plan en S&P 500 x2
-🧾 Marcador (≥30 casos): GIRO↓ acierta 74 % (IC 59–85); GIRO↑ acierta 24 % (IC 14–39); CLÍMAX acierta 61 % (IC 45–75)
+🛒 S&P 500 −15 %: en 664,38 (falta -5,6 %): 10 % del plan en S&P 500 x3
+🛒 S&P 500 −20 %: en 625,30 (falta -11,1 %): 10 % del plan en S&P 500 x2
+🧾 Marcador (≥30 casos): GIRO↓ acierta 73 % (IC 58–84); GIRO↑ acierta 24 % (IC 14–39); CLÍMAX acierta 67 % (IC 51–79)
 🧺 Cesta semanal: mejor que el SPY 5 de 14 semanas
-📡 Cable: 20 señales
+📡 Cable: 19 señales

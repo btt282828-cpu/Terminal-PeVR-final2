@@ -234,5 +234,9 @@
 {
 "date": "2026-12-10",
 "estado": "LIQUIDEZ"
+},
+{
+"date": "2026-12-11",
+"estado": "LIQUIDEZ"
 }
 ]

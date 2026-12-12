@@ -6,7 +6,7 @@
 "venta": null
 }
 },
-"ultimo": "2026-12-10",
+"ultimo": "2026-12-11",
 "agente": [
 {
 "senal": "S&P 500 −10 %",
@@ -14,11 +14,11 @@
 },
 {
 "senal": "S&P 500 −15 %",
-"estado": "en 664,38 (falta -5,6 %): 10 % del plan en S&P 500 x3"
+"estado": "en 664,38 (falta -5,8 %): 10 % del plan en S&P 500 x3"
 },
 {
 "senal": "S&P 500 −20 %",
-"estado": "en 625,30 (falta -11,1 %): 10 % del plan en S&P 500 x2"
+"estado": "en 625,30 (falta -11,3 %): 10 % del plan en S&P 500 x2"
 }
 ],
 "version": "v8.7",

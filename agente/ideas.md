@@ -125,8 +125,21 @@ _(22-nov-2026: este registro se restauró desde git, versión del 20-nov; la sub
   - Se compara con la tabla del código para el SPY (57, 84, 83, 47, 52; N 10, 10, 21, 39, 40).
   - La confirma: se reproduce (±10 puntos en PÁNICO VIVO, SE FUE, tensión y calma) y el margen de Wilson de SE FUE queda por encima del de «calma». La tumba: no se reproduce, o los márgenes se solapan (entonces el 84 % no es un dato y no debería mover el «suelo» de la pestaña).
   - Variantes (3): (1) U = 2,5 % [principal]; (2) solo caídas ≥ 5 %; (3) suelo con cierres en vez de mínimos. Trozos: aprender ≤ 2018 / comprobar 2019-22 / caja 2023+ (cerrada). Aviso: desde 2009 no cabe N ≥ 30 en SE FUE: como mucho «orientativo».
-- Estado: EN COLA para el vie 11-dic (la regla ya está escrita; I-008 se hizo el 4-dic).
+- Estado: **DESCARTADA como dato** (11-dic-2026). Ver estudios/i010.md. Principal (picos ≤ 2022, caja sin abrir): SE FUE 74 % (27 caídas; IC 55–87) frente al 84 % (N 10) del código; CALMA 63 % (19; 41–81); tensión 47 % (16); pánico vivo 68 % (7). Se reproduce a medias (+11/−10/0/+11) y los márgenes de SE FUE y CALMA se solapan (también en V2 y V3, y con los 10 casos del propio código: 49–94 frente a 37–67): el 84 % no es un dato y no debería mover el «suelo» de la pestaña. Hallazgo: el estado «SE FUE» del código no caduca y cubre el 55 % de los días desde 2009 (toda la caída de 2022). ALIVIO no se puede reconstruir.
+
+## I-011 · Tras el primer suelo del −10 % y un rebote, ¿qué pasa cuando el S&P vuelve a acercarse a ese suelo?
+- Apuntada el 11-dic-2026, SIN calcular nada (ni siquiera he contado episodios).
+- De dónde sale: la caída de 2026. Primer suelo cerrado el 20-nov (SPY 689,81, −11,8 %), rebote de +7,2 % hasta el 3-dic (739,18) y vuelta el 10-dic a 703,50 (+2,0 % sobre aquel suelo; el 11-dic, +2,2 %). Pregunta: en las caídas del S&P que tuvieron «primer suelo, rebote y vuelta al suelo», ¿el suelo aguantó o se perdió (y la caída siguió hacia −15 %/−20 %)? Es la pieza que dejan sin medir I-006 (velocidad −5 → −10 %) y el estudio del 7-nov (ciclos).
+- Datos: S&P 500 diario desde 1927 (`datos.sp500()`, cierres de precio). `datos.caidas(sp, 0.10)` da las caídas que tocan −10 % bajo el máximo de 252 sesiones; el pico es el de esa misma caída.
+- Regla exacta: (1) L1 = el cierre mínimo de la caída, hasta el primer cierre que está +6 % o más sobre ese mínimo acumulado («rebote»); la caída debe haber llegado a −10 % antes del rebote. (2) «Vuelta al suelo» = el primer cierre posterior al rebote con cierre ≤ 1,03 × L1; el día de la vuelta es el día 0 del episodio. Si el cierre del día 0 ya está bajo L1, el episodio cuenta como «perdió» el mismo día. (3) Resultado A = el cierre mínimo de los 60 días de mercado siguientes queda ≥ 3 % por debajo de L1 («suelo perdido»); resultado B = la caída acaba por llegar a −20 % bajo ese mismo pico. Episodios separados: un solo episodio por caída (la primera vuelta).
+- Azar justo: días de otras caídas que tocaron −10 % y estaban entre 0 y 3 % sobre su mínimo acumulado, SIN rebote previo de +6 % (es decir, una caída que baja directamente, sin primer suelo) y a más de 20 sesiones del episodio; cada caída aporta su primer día así. Se compara el % de «suelo perdido» (A) y el % que llega a −20 % (B) con intervalos de Wilson y N.
+- Trozos: 1927-1974 y 1975-2022; la caja 2023+ queda cerrada. Se cuenta por episodios (una caída = un caso).
+- La confirma: diferencia en A ≥ 15 puntos entre «con rebote y vuelta» y el azar justo, con el mismo signo en las dos mitades, N ≥ 8 en cada celda y p < 0,05 (Fisher) con todos los episodios.
+- La tumba: diferencia < 15 puntos en cualquiera de las dos mitades, signo distinto, o alguna celda con N < 8 (entonces «no concluyente»).
+- Variantes máximas: 3 (rebote de +4 %, +6 % [principal] y +8 %).
+- Aviso previo: es frecuencia histórica del S&P (no del Nasdaq ni de los apalancados), no una predicción, y no cambia el Plan de rebajas. Hoy el SPY está a +2,2 % de L1.
+- Estado: EN COLA para el vie 18-dic (la regla ya está escrita).
 
 ---
 
-Contador de ideas probadas (cuantas más, más exigente hay que ser): **6** (I-002, I-004, I-005, I-006, I-007 e I-008; las cinco primeras descartadas; I-008: pista débil en B, sin concluir). I-001 se cerró sin probarla como idea propia (control de azar del marcador).
+Contador de ideas probadas (cuantas más, más exigente hay que ser): **7** (I-002, I-004, I-005, I-006, I-007, I-008 e I-010; las cinco primeras y la I-010 descartadas; I-008: pista débil en B, sin concluir). I-001 se cerró sin probarla como idea propia (control de azar del marcador).

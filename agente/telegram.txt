@@ -1,9 +1,8 @@
-🤖 Compañero · jue 10-dic
-🟠 Sistema: terminal bien, pero la sombra de fondeo no ve la tarde (datos cortados a las 15:30 Madrid): hay un stop probable en el Nasdaq y dos caídas abiertas, no «nada abierto».
-📊 Terminal: día de −2,9 % en el S&P (703,50, justo en su −10 %) y −3,2 % en el Nasdaq (−17,1 %). VIX 26, sin pánico.
-🎯 Plan: nada que actuar hoy: el −10 % del S&P ya se compró el 20-nov y no repite. Faltan −5,6 % para el −15 % del S&P y −9,6 % para el −25 % del Nasdaq (la terminal no avisa del Nasdaq: ver abajo).
-🧾 Marcador: sin cambios; GIRO↓ 73 % de aciertos, pero sin ventaja propia demostrada.
-🔬 Hoy he probado: dos retos a la vez (no acelera, solo es seguro) y caída según el miedo (no mejora el reto).
-🏁 Fondeo: sombra −2,2 % según el archivo; mi cálculo ≈ −3,5 %. Caídas sin ⚠️.
-💡 Propuesta: arreglar el Nasdaq del plan (rotacion.py 24900).
-🙋 Necesito de ti: mirar en tu gráfico si saltó el stop del Nasdaq de las 04:00; decidir lo del Nasdaq del plan.
+🤖 Compañero · vie 11-dic
+🟢 Sistema: todo grabado. Sigue sin arreglar que el Plan de rebajas no vigila el Nasdaq (18 informes).
+📊 Terminal: el S&P cierra en 705 (−9,8 % de su máximo; −3,1 % en la semana). Hoy rebotó +0,25 % y el VIX bajó de 26 a 23. La caída se ensanchó: el S&P «igualado» (RSP) pasó de −2 % a −5,5 % en una semana.
+🎯 Plan: hoy no salta nada. S&P −15 % (664): falta −5,8 %. Nasdaq (QQQ 640,6): el −25 % (572) falta −10,7 % (cálculo mío). Ojo: si el S&P cierra bajo 689,5, el «se fue el pánico» del detector se anula.
+🧾 Marcador: GIRO↓ y GIRO↑ llegan a 41 casos; restando lo que esos activos hacían igualmente, ninguna aporta.
+🔬 Hoy he probado: I-010. «Con el pánico ya ido, 8 de cada 10 caídas tenían el suelo hecho» sale 7 de cada 10 (27 caídas), casi como en calma (6): es ruido. Descartada.
+💡 Propuesta: arreglar el Nasdaq del plan: parche de 1 línea ya probado (agente/parche_nasdaq_plan_rebajas.md); y no fiarse del 84 % del «suelo».
+🙋 Necesito de ti: decir si arreglo el Nasdaq del plan y el cable de 60 fechas; subir el parche de preparar.py; y si saltó el stop del Nasdaq el jueves (tu gráfico).

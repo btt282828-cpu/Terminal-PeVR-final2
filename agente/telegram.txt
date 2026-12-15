@@ -1,8 +1,0 @@
-🤖 Compañero · vie 11-dic
-🟢 Sistema: todo grabado. Sigue sin arreglar que el Plan de rebajas no vigila el Nasdaq (18 informes).
-📊 Terminal: el S&P cierra en 705 (−9,8 % de su máximo; −3,1 % en la semana). Hoy rebotó +0,25 % y el VIX bajó de 26 a 23. La caída se ensanchó: el S&P «igualado» (RSP) pasó de −2 % a −5,5 % en una semana.
-🎯 Plan: hoy no salta nada. S&P −15 % (664): falta −5,8 %. Nasdaq (QQQ 640,6): el −25 % (572) falta −10,7 % (cálculo mío). Ojo: si el S&P cierra bajo 689,5, el «se fue el pánico» del detector se anula.
-🧾 Marcador: GIRO↓ y GIRO↑ llegan a 41 casos; restando lo que esos activos hacían igualmente, ninguna aporta.
-🔬 Hoy he probado: I-010. «Con el pánico ya ido, 8 de cada 10 caídas tenían el suelo hecho» sale 7 de cada 10 (27 caídas), casi como en calma (6): es ruido. Descartada.
-💡 Propuesta: arreglar el Nasdaq del plan: parche de 1 línea ya probado (agente/parche_nasdaq_plan_rebajas.md); y no fiarse del 84 % del «suelo».
-🙋 Necesito de ti: decir si arreglo el Nasdaq del plan y el cable de 60 fechas; subir el parche de preparar.py; y si saltó el stop del Nasdaq el jueves (tu gráfico).

@@ -238,5 +238,13 @@
 "pct": 24,
 "gex": 1065944835.8400002,
 "senal": "compra dark pool normal-alta"
+},
+{
+"date": "2026-12-14",
+"dix": 43.0,
+"m5": 44.1,
+"pct": 17,
+"gex": -335931584.7399998,
+"senal": "compra dark pool normal-alta"
 }
 ]

@@ -808,5 +808,20 @@
 "RSP": 211.91,
 "IWM": 263.25
 }
+},
+{
+"date": "2026-12-15",
+"rsp": "ENSANCHANDO",
+"iwm": "ENSANCHANDO",
+"p50": 30.0,
+"p200": 40.9,
+"nhnl10": -2.6,
+"div": false,
+"lectura": "SIN ESTRECHAMIENTO",
+"px": {
+"SPY": 693.99,
+"RSP": 208.81,
+"IWM": 258.77
+}
 }
 ]

@@ -1,0 +1,9 @@
+🤖 Compañero · martes 15-dic
+🟠 Sistema: terminal bien. Fallo viejo sin arreglar: el plan de rebajas no sigue al Nasdaq. Mis datos de fondeo acaban el 11-dic.
+📊 Terminal: el S&P cierra en nuevo mínimo de la caída, -11,9 % (rompe el suelo del 20-nov). QQQ -17,9 %, VIX 25,4, sin pánico.
+🎯 Plan: hoy NO toca nada. Siguiente: S&P -15 % en 664,38 (falta -3,5 %).
+🧾 Marcador: nada nuevo; SUELO se vuelve a enfriar (solo era un rebote).
+🔬 Hoy he probado: F-046 (hora de entrada): descartada, no hay diferencia estable.
+🏁 Fondeo: sombra al 11-dic: -2,07 % (peor -2,57 %), nada abierto que yo vea. Las dos caídas, dentro de lo normal.
+💡 Propuesta: aplicar el parche del Nasdaq (1 línea).
+🙋 Necesito de ti: mirar en MT5 si el robot abrió o cerró algo el 14 o 15-dic.

@@ -256,6 +256,18 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   (cuentas demasiado parecidas: entonces la ventaja es solo pagar dos veces). Es contabilidad, no una señal nueva: no gasta la caja de datos.
 - **Elegida hoy: F-045** (la más cercana al fin de Pe: pasar antes) y, con los pasos que sobraron, F-042 (ya apuntada el 8-dic, sin cambios). F-043 y F-044 quedan pendientes.
 
+### Sesión del 15-dic-2026 (escritas ANTES de probar)
+- **F-046 · [DESCARTADA 15-dic: la diferencia cambia de signo entre tramos en el motor 1 y en la caída solo destaca un tramo; ver estudios/F-046.md] Entradas dentro o fuera de la sesión de Nueva York (ángulo b).** Partición única fijada ya: la operación entra con la
+  hora UTC de entrada entre 13:00 y 20:59 (sesión de EE. UU.) frente al resto (Asia/Europa, mercado fino). Variantes (2): A = motor 1
+  (S&P + Nasdaq juntos); B = caída (S&P + Nasdaq juntos). Confirma: R de un trozo > R del otro en aprender (≤2018) Y comprobar (2019-22), con
+  N ≥ 30 por trozo, y el mismo signo en las dos variantes. Tumba: diferencia en un solo tramo o N < 30. Si confirma, solo vale
+  como «candidata» si recortar el trozo malo mejora la tabla de retos de The5ers colchón (no se prueba hoy).
+- **F-047 · Salir si no se mueve (ángulo a/b; lo contrario de «dejar correr»).** Motor 1: si a las 48 h de la entrada la operación
+  no ha tocado +0,3 R, cerrar al mercado (en vez de esperar 10 días). Libera margen y reduce días en pérdida lenta. Pendiente.
+- **F-048 · Pausa tras −2 % del saldo en el día, no −3 % (ángulo a, regla de The5ers).** The5ers pausa el día al −3 %; el plan podría
+  autoimponerse parar al −2 % para no acercarse. Es contabilidad sobre las operaciones ya hechas (no gasta caja). Pendiente.
+- **Elegida hoy: F-046** (mía, nueva; la más barata de comprobar con lo que ya hay).
+
 ## Contador
-Ideas probadas: 21 (F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 22 (F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

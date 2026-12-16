@@ -7790,32 +7790,32 @@
 {
 "date": "2026-12-15",
 "tag": "GRADUADO",
-"sym": "ARKX",
+"sym": "QTUM",
 "dir": 1
 },
 {
 "date": "2026-12-15",
 "tag": "GIRO",
-"sym": "MAGS",
+"sym": "MERCADO",
 "dir": -1
 },
 {
 "date": "2026-12-15",
 "tag": "GIRO",
-"sym": "JETS",
-"dir": -1
-},
-{
-"date": "2026-12-15",
-"tag": "GIRO",
-"sym": "XLY",
-"dir": -1
-},
-{
-"date": "2026-12-15",
-"tag": "0/3",
-"sym": "SIL",
+"sym": "IBIT",
 "dir": 1
+},
+{
+"date": "2026-12-15",
+"tag": "GIRO",
+"sym": "LRCX",
+"dir": -1
+},
+{
+"date": "2026-12-15",
+"tag": "GIRO",
+"sym": "SOXX",
+"dir": -1
 },
 {
 "date": "2026-12-15",
@@ -7826,14 +7826,14 @@
 {
 "date": "2026-12-15",
 "tag": "0/3",
-"sym": "SMH",
+"sym": "EWY",
 "dir": 1
 },
 {
 "date": "2026-12-15",
 "tag": "SUELO",
 "sym": "SIL",
-"dir": 1
+"dir": 0
 },
 {
 "date": "2026-12-15",

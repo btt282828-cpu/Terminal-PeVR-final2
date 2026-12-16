@@ -541,19 +541,19 @@
 {
 "date": "2026-12-15",
 "sect_entra": 0,
-"sect_sale": 7,
-"tec": 0.162,
-"acc_entra": 9.1,
-"acc_sale": 74.7,
+"sect_sale": 8,
+"tec": 0.156,
+"acc_entra": 7.4,
+"acc_sale": 75.8,
 "n_acc": 660,
 "lectura": "VENTA EXTREMA",
 "empuje": false,
 "extrema": true,
 "px": {
-"SPY": 693.99,
-"QQQ": 634.585,
-"IWM": 258.77,
-"RSP": 208.81
+"SPY": 688.53,
+"QQQ": 626.34,
+"IWM": 256.56,
+"RSP": 207.4
 }
 }
 ]

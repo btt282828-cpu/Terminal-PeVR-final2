@@ -813,15 +813,15 @@
 "date": "2026-12-15",
 "rsp": "ENSANCHANDO",
 "iwm": "ENSANCHANDO",
-"p50": 30.0,
-"p200": 40.9,
-"nhnl10": -2.6,
+"p50": 26.4,
+"p200": 39.0,
+"nhnl10": -2.7,
 "div": false,
 "lectura": "SIN ESTRECHAMIENTO",
 "px": {
-"SPY": 693.99,
-"RSP": 208.81,
-"IWM": 258.77
+"SPY": 688.53,
+"RSP": 207.4,
+"IWM": 256.56
 }
 }
 ]

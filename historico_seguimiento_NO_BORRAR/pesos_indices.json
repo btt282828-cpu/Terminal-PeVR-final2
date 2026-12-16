@@ -2524,7 +2524,7 @@
 ]
 ],
 "fuente": "SSGA",
-"descargado": "2026-12-15"
+"descargado": "2026-12-16"
 },
 "DIA": {
 "fecha": "2026-12-14",
@@ -2681,28 +2681,28 @@
 ]
 ],
 "fuente": "SSGA",
-"descargado": "2026-12-15"
+"descargado": "2026-12-16"
 },
 "IWM": {
-"fecha": "2026-12-11",
+"fecha": "2026-12-14",
 "sectores": {
-"Health Care": 21.43,
-"Real Estate": 6.29,
-"Consumer Discretionary": 9.68,
-"Energy": 5.98,
-"Information Technology": 12.21,
-"Cash": 0.44,
-"Financials": 18.67,
-"Industrials": 13.59,
-"Utilities": 2.79,
-"Materials": 3.94,
-"Consumer Staples": 2.15,
-"Communication Services": 2.65,
+"Real Estate": 6.3,
+"Health Care": 21.84,
+"Consumer Discretionary": 9.52,
+"Information Technology": 12.25,
+"Energy": 5.89,
+"Cash": 0.53,
+"Financials": 18.44,
+"Industrials": 13.49,
+"Utilities": 2.81,
+"Materials": 3.93,
+"Consumer Staples": 2.19,
+"Communication Services": 2.63,
 "Sin clasificar": 0.06
 },
-"n": 2023,
+"n": 2008,
 "fuente": "iShares",
-"descargado": "2026-12-15"
+"descargado": "2026-12-16"
 },
 "QQQ": {
 "fecha": "2026-11-12",

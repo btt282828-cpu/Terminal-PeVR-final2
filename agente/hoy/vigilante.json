@@ -1,152 +1,149 @@
 {
- "fecha_mercado_esperada": "2026-12-15",
+ "fecha_mercado_esperada": "2026-12-16",
  "rojo": [],
- "ambar": [
-  "aviso NUEVO en SALUD DEL BUILD → frescura: VUG: cierre del 2026-12-15 rehecho con barras de 1 hora (Yahoo aún no daba la barra diaria)"
+ "ambar": [],
+ "verde": [
+  "Todo grabado y sin avisos nuevos"
  ],
- "verde": [],
  "archivos": {
   "semaforo_estado.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 4,
    "elementos_antes": 4
   },
   "estructura_estado.json": {
-   "ultima_fecha": "2026-12-15",
-   "sesiones_de_retraso": 0,
-   "elementos": 31,
-   "elementos_antes": 31
-  },
-  "dix_estado.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 32,
    "elementos_antes": 31
   },
-  "amplitud_estado.json": {
-   "ultima_fecha": "2026-12-15",
+  "dix_estado.json": {
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
-   "elementos": 55,
+   "elementos": 33,
+   "elementos_antes": 32
+  },
+  "amplitud_estado.json": {
+   "ultima_fecha": "2026-12-16",
+   "sesiones_de_retraso": 0,
+   "elementos": 56,
    "elementos_antes": 55
   },
   "operativa_indices.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
-   "elementos": 43,
+   "elementos": 44,
    "elementos_antes": 43
   },
   "centinela_estado.json": {
-   "ultima_fecha": "2026-12-16",
+   "ultima_fecha": "2026-12-17",
    "sesiones_de_retraso": 0,
-   "elementos": 62,
-   "elementos_antes": 61
+   "elementos": 63,
+   "elementos_antes": 62
   },
   "options_iv.json": {
-   "ultima_fecha": "2026-12-16",
+   "ultima_fecha": "2026-12-17",
    "sesiones_de_retraso": 0,
-   "elementos": 3356,
-   "elementos_antes": 3330
+   "elementos": 3416,
+   "elementos_antes": 3356
   },
   "senales_wire.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 1313,
    "elementos_antes": 1313
   },
   "despertares.json": {
    "ultima_fecha": "2026-12-15",
-   "sesiones_de_retraso": 0,
+   "sesiones_de_retraso": 1,
    "elementos": 40,
    "elementos_antes": 40
   },
   "senales_contrarias.json": {
    "ultima_fecha": "2026-12-15",
-   "sesiones_de_retraso": 0,
+   "sesiones_de_retraso": 1,
    "elementos": 54,
-   "elementos_antes": 53
+   "elementos_antes": 54
   },
   "track_record.json": {
    "ultima_fecha": "2026-12-11",
-   "sesiones_de_retraso": 2,
+   "sesiones_de_retraso": 3,
    "elementos": 16,
    "elementos_antes": 16
   },
   "plan_spy_estado.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "balas_estado.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 6,
    "elementos_antes": 6
   },
   "bono_estado.json": {
-   "ultima_fecha": "2026-12-14",
-   "sesiones_de_retraso": 1,
+   "ultima_fecha": "2026-12-16",
+   "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "plan_rebajas_estado.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "caida_estado.json": {
-   "ultima_fecha": "2026-12-15",
+   "ultima_fecha": "2026-12-16",
    "sesiones_de_retraso": 0,
    "elementos": 3,
    "elementos_antes": 3
   },
   "historiales/dix_gex.csv": {
    "ultima_fecha": "2026-12-15",
-   "dias": 0
+   "dias": 1
   },
   "historiales/cboe_vix.csv": {
    "ultima_fecha": "2026-12-15",
-   "dias": 0
+   "dias": 1
   },
   "historiales/cboe_vix9d.csv": {
    "ultima_fecha": "2026-12-15",
-   "dias": 0
+   "dias": 1
   },
   "historiales/cboe_vix3m.csv": {
    "ultima_fecha": "2026-12-15",
-   "dias": 0
+   "dias": 1
   },
   "historiales/cboe_vvix.csv": {
    "ultima_fecha": "2026-12-15",
-   "dias": 0
+   "dias": 1
   },
   "historiales/cboe_skew.csv": {
    "ultima_fecha": "2026-12-15",
-   "dias": 0
+   "dias": 1
   },
   "historiales/universo": {
    "ultima_fecha": "2026-12-03",
-   "dias": 12
+   "dias": 13
   }
  },
- "salud_build_ultima": "2026-12-16 10:09 UTC",
+ "salud_build_ultima": "2026-12-17 02:47 UTC",
  "avisos_hoy": [
-  "frescura: VUG: cierre del 2026-12-15 rehecho con barras de 1 hora (Yahoo aún no daba la barra diaria)",
   "datos.DRAM: ETF joven: 38 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
   "datos.NCLD: ETF joven: 20 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
-  "options: build a las 04:55 NY (sesion USA no cerrada): volumen de opciones PARCIAL — el PCR-vol de hoy es provisional; fiate mas del PCR-OI (T-1). El build 'bueno' es el del cierre",
-  "options.iv: IV descartada por no plausible en 36 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): SPY 184%/27r, LIT 160%/38r, ARKX 6%/48r, UFO 7%/37r, BOTZ 8%/46r, SMH 5%/85",
-  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 5 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: BOTZ (OI 0.28), SIL (OI 0.28), URA (OI 0.13),",
+  "options.iv: IV descartada por no plausible en 2 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): EWZ 9%/45r, UUP 64%/6r",
+  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 16 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: UFO (vol 0.21), QTUM (vol 0.22), BOTZ (OI 0.",
   "acciones: 7 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
   "pesos: QQQ: los pesos guardados tienen más de 3 semanas (2026-11-12): las barras de ese índice pueden estar desfasadas",
   "valida.CL=F: yahoo: cierres <= 0 o serie vacia — fuente descartada, se prueba la siguiente"
  ],
- "avisos_nuevos": [
-  "frescura: VUG: cierre del 2026-12-15 rehecho con barras de 1 hora (Yahoo aún no daba la barra diaria)"
- ],
+ "avisos_nuevos": [],
  "avisos_resueltos": [
-  "pequenas"
+  "frescura",
+  "options"
  ]
 }

@@ -555,5 +555,23 @@
 "IWM": 256.56,
 "RSP": 207.4
 }
+},
+{
+"date": "2026-12-16",
+"sect_entra": 0,
+"sect_sale": 7,
+"tec": 0.124,
+"acc_entra": 8.4,
+"acc_sale": 71.7,
+"n_acc": 658,
+"lectura": "VENTA EXTREMA",
+"empuje": false,
+"extrema": true,
+"px": {
+"SPY": 696.15,
+"QQQ": 638.94,
+"IWM": 258.54,
+"RSP": 208.96
+}
 }
 ]

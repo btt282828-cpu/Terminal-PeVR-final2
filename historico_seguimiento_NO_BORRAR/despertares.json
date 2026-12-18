@@ -1156,5 +1156,34 @@
 "eslabon": "C0-HIPER",
 "cascada": "sin sentido claro"
 }
+},
+{
+"date": "2026-12-17",
+"sym": "COPX",
+"fase": "DESPERTANDO",
+"pts": 9,
+"pre": 0,
+"caida": -35.7,
+"cmf": 0.041,
+"sil": 0,
+"vr": 1.31,
+"huellas": [
+"−36% de su máx 52s (paliza)",
+"38 pts bajo su media histórica",
+"9 semanas dormido en Rezagado",
+"0/3 estructurales (64-65% hist. a 4 sem)"
+],
+"px0": 61.35,
+"inval": 54.64,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 106.2,
+"usd_cmf": 0.077,
+"china": "floja",
+"china_cmf": -0.211,
+"eslabon": "C0-HIPER",
+"cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
+}
 }
 ]

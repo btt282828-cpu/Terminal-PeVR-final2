@@ -268,6 +268,24 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   autoimponerse parar al −2 % para no acercarse. Es contabilidad sobre las operaciones ya hechas (no gasta caja). Pendiente.
 - **Elegida hoy: F-046** (mía, nueva; la más barata de comprobar con lo que ya hay).
 
+### Sesión del 17-dic-2026 (escritas ANTES de probar)
+- **F-049 · [DESCARTADA 17-dic: aprender +4 puntos en «≤ 6 m» (p 0,73); lo de 2019-22 sale de 2-3 crisis; ver estudios/F-049.md] Cuándo empezar el reto (ángulo a, gestión: el momento de pagar la cuota lo elige Pe).** Las tablas de retos empiezan un
+  intento cada mes sin mirar cómo está el mercado ese día. Pregunta: ¿pasan antes / queman menos los intentos que empiezan con el
+  Nasdaq (cierre de NAS100 de OANDA del día anterior) lejos de su máximo de 252 sesiones? Es una condición conocida el día de inicio
+  (sin mirar el futuro). Plan entero, The5ers colchón. Variantes fijadas ya (3): A = caída ≥ 5 %, B = ≥ 8 % [principal], C = ≥ 12 %
+  (frente a «menos que eso»). Azar justo: elegir al azar el mismo número de meses de inicio (1.000 sorteos) y ver cuántas veces el
+  azar da una diferencia igual en «≤ 6 m». Confirma: en aprender (inicios ≤2018) Y comprobar (2019-22), «≤ 6 m» sube ≥ 10 puntos y la
+  quema no sube, con ≥ 12 intentos en cada celda y p del azar < 0,10. Tumba: signo distinto entre tramos, N < 12 o p ≥ 0,10.
+  Aviso: los meses seguidos de una misma crisis cuentan casi como un solo caso (2008, 2020, 2022): se dice cuántas crisis hay.
+- **F-050 · La caída en el US2000 / Russell (ángulo c, segundo motor independiente).** Nunca se ha probado. `caida("us2000")` con las
+  reglas de los índices (2,4 % / 3,6 %), peso 0,5; hay que descargar los minutos. Confirma: R > 0 en aprender Y comprobar, N ≥ 30,
+  gana a «caída igual». Tumba: R ≤ 0 en un tramo o N < 30. Pendiente.
+- **F-051 · Caída que entra el viernes por la tarde (ángulo b, hora/día).** Partición única fijada ya: operaciones de la caída (S&P +
+  Nasdaq) cuya entrada cae el viernes después de las 16:30 de Nueva York frente al resto. Idea: el fin de semana añade hueco (gap) y
+  el stop de 3,6 % puede saltarse. Confirma: R de «viernes tarde» menor en aprender Y comprobar con N ≥ 30. Tumba: un solo tramo o N < 30.
+  Pendiente.
+- **Elegida hoy: F-049** (mía, nueva; usa solo lo ya calculado y es lo que Pe puede decidir hoy mismo: cuándo empezar).
+
 ## Contador
-Ideas probadas: 22 (F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 23 (F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

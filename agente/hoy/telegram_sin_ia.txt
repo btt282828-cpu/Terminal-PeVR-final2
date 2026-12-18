@@ -1,12 +1,12 @@
-🤖 Compañero (sin IA) · mié 16-12
-🟢 Sistema: todo grabado, sin avisos nuevos
-📉 Caídas: SPY -10,9 %, RSP -6,8 %, DIA -11,9 %, QQQ -16,2 %, IWM -14,7 %, MAGS -16,9 % · VIX 23,8
-🔢 Nota de los índices (no es una orden): SPY 0, QQQ 1, DIA 2, IWM 1, RSP 2, MAGS 2
-🧩 Dinero: VENTA EXTREMA (entran 0 sectores, salen 7) · VENTA EXTREMA · centinela LIQUIDEZ
-🏦 Bono 10 años 4,89 % (línea 4,5 %; un mes -23 pb) · MOVE 87
+🤖 Compañero (sin IA) · jue 17-12
+🟠 Sistema: aviso NUEVO en SALUD DEL BUILD → frescura: VUG: cierre del 2026-12-17 rehecho con barras d | aviso NUEVO en SALUD DEL BUILD → refresco.^NDX: refresco DESCARTADO: escala incompatible (
+📉 Caídas: SPY -8,0 %, RSP -5,2 %, DIA -9,9 %, QQQ -12,5 %, IWM -12,6 %, MAGS -13,4 % · VIX 20,4
+🔢 Nota de los índices (no es una orden): SPY 2, QQQ 4, DIA 2, IWM 1, RSP 3, MAGS 3
+🧩 Dinero: SALE DE TODO (entran 0 sectores, salen 5) · centinela LIQUIDEZ
+🏦 Bono 10 años 4,97 % (línea 4,5 %; un mes -13 pb) · MOVE 88
 🛒 S&P 500 −10 %: comprado el 2026-11-20 en x3; pasado a normal el 2026-11-23
-🛒 S&P 500 −15 %: en 664,38 (falta -4,6 %): 10 % del plan en S&P 500 x3
-🛒 S&P 500 −20 %: en 625,30 (falta -10,2 %): 10 % del plan en S&P 500 x2
-🧾 Marcador (≥30 casos): GIRO↓ acierta 78 % (IC 62–88); GIRO↑ acierta 21 % (IC 11–35); CAPITUL acierta 31 % (IC 18–49)
+🛒 S&P 500 −15 %: en 664,38 (falta -7,6 %): 10 % del plan en S&P 500 x3
+🛒 S&P 500 −20 %: en 625,30 (falta -13,0 %): 10 % del plan en S&P 500 x2
+🧾 Marcador (≥30 casos): GIRO↓ acierta 78 % (IC 62–88); GIRO↑ acierta 20 % (IC 10–35); CAPITUL acierta 31 % (IC 18–49)
 🧺 Cesta semanal: mejor que el SPY 6 de 15 semanas
 📡 Cable: 20 señales

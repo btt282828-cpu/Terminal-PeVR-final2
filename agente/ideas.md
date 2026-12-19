@@ -138,8 +138,19 @@ _(22-nov-2026: este registro se restauró desde git, versión del 20-nov; la sub
 - La tumba: diferencia < 15 puntos en cualquiera de las dos mitades, signo distinto, o alguna celda con N < 8 (entonces «no concluyente»).
 - Variantes máximas: 3 (rebote de +4 %, +6 % [principal] y +8 %).
 - Aviso previo: es frecuencia histórica del S&P (no del Nasdaq ni de los apalancados), no una predicción, y no cambia el Plan de rebajas. Hoy el SPY está a +2,2 % de L1.
-- Estado: EN COLA para el vie 18-dic (la regla ya está escrita).
+- Estado: **DESCARTADA** (18-dic-2026). Ver estudios/i011.md. Principal (rebote +6 %, 29 episodios frente a 36 días de azar): suelo perdido (A) 48 % (IC 31–66) frente a 42 % (IC 27–58), +7 pts, Fisher p = 0,62; mitades +19 y −7 (signo distinto). Variantes +4 % (+18, p 0,20) y +8 % (0, p 1,0) tampoco. B (llega a −20 %) sale +29 pts (p 0,026) pero no era el criterio y está inflado: el episodio nace más hondo que el azar. Caso 2026 (solo descrito): día 0 el 10-dic, mínimo posterior −0,18 % bajo el suelo el 15-dic, A pendiente hasta ≈ 10-mar-2027. Caja 2023+ sin abrir.
+
+## I-012 · Plan de rebajas: ¿qué dio la historia al escalón «S&P −10 % en x3, a normal al recuperar 1/3 de la caída» frente a comprar normal ese día?
+- Apuntada el 18-dic-2026, SIN calcular nada. Para el vie 25-dic (o el viernes siguiente si no cabe).
+- De dónde sale: es el primer escalón del plan único de Pe (S&P −10 % ×3; −15 % ×3; −20 % ×2; paso a normal al recuperar 1/3 de toda la caída; nunca apalancado en máximos). No está medido en la historia larga: solo se sabe (7-nov) que los x3 no recuperan como el índice en caídas largas (QQQ 2000, SPY 2008) y que las escaleras en x2 no superan a mantener.
+- Datos: `datos.sp500()` 1927-2022 (la caja 2023+ NO se abre); x3 y x2 simulados con `datos.apalancado(sp, L)` (con costes); caídas = `datos.caidas(sp, u)`. Se compra al cierre del toque (el plan se actúa con el cierre del día).
+- Regla exacta: compra a ×3 (×2 en el −20 %) al cierre del toque del escalón (u = 0,10 principal; 0,15 y 0,20 = las otras dos variantes, que son los otros dos escalones del S&P). Cada día: Lmin = mínimo de los cierres desde el toque; si cierre ≥ Lmin + (P − Lmin)/3 (P = pico de esa caída), ese día se pasa a normal al mismo cierre (se vende el apalancado y se compra el índice). Se mantiene el normal hasta recuperar P (o 750 sesiones desde el toque). Comparación: el mismo dinero en el índice normal desde el toque hasta el mismo día final. Una caída = un caso.
+- Se mide, por trozo (1927-1974 y 1975-2022): (a) en cuántas caídas el apalancado llegó a pasar a normal; (b) en cuántas el plan acaba por encima del normal (multiplicador final); (c) mediana de la diferencia (en puntos de multiplicador); (d) peor bache del valor del plan (mínimo intermedio frente a lo comprado) y del normal. Con N y Wilson. Rotulado «frecuencia histórica, no predicción».
+- La confirma («el escalón en apalancado añadió valor, con riesgo asumible»): en las dos mitades el plan gana al normal en ≥ 6 de cada 10 caídas, la mediana de la diferencia es > 0 y el peor bache del plan no pasa de −60 % en más de 1 de cada 5 caídas.
+- La tumba: gana en < 5 de cada 10 en alguna mitad, o el bache peor de −60 % ocurre en ≥ 1 de cada 4 caídas, o signo distinto entre mitades; con una celda de N < 8, «no concluyente».
+- Variantes máximas: 3 (los tres escalones del S&P). No se cambia el Plan de rebajas por este resultado (solo informa); cualquier cambio sería «candidata para probar» con datos fuera de muestra.
+- Estado: EN COLA.
 
 ---
 
-Contador de ideas probadas (cuantas más, más exigente hay que ser): **7** (I-002, I-004, I-005, I-006, I-007, I-008 e I-010; las cinco primeras y la I-010 descartadas; I-008: pista débil en B, sin concluir). I-001 se cerró sin probarla como idea propia (control de azar del marcador).
+Contador de ideas probadas (cuantas más, más exigente hay que ser): **8** (I-002, I-004, I-005, I-006, I-007, I-008, I-010 e I-011; las cinco primeras, la I-010 y la I-011 descartadas; I-008: pista débil en B, sin concluir). I-001 se cerró sin probarla como idea propia (control de azar del marcador).

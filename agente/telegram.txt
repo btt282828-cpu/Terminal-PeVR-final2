@@ -1,9 +1,8 @@
-🤖 Compañero · jue 17-dic
-🟠 Sistema: terminal bien. El robot en la sombra va a ciegas desde el 11-dic (minutos de OANDA parados).
-📊 Terminal: el S&P sube ~3 % y queda a −8,0 % de su máximo; VIX 20,4, sin pánico. Ojo: «recesión 34 %» (antes 1 %) es solo un cambio de pregunta de Polymarket, no una noticia.
-🎯 Plan: nada que actuar hoy. S&P −15 % (664,38) a −7,6 %; Nasdaq −25 % (572,14) a −14,3 % (cálculo mío; la terminal sigue sin seguir al Nasdaq).
-🧾 Marcador: sin cambios; nada probado aún.
-🔬 Hoy he probado: empezar el reto en plena caída. No ayuda ni perjudica de forma demostrable (descartada).
-🏁 Fondeo: sombra −2,07 % (archivo al 11-dic), sin ⚠️ en la caída del Nasdaq ni del S&P.
-💡 Propuesta: aplicar el parche del Nasdaq y arreglar la elección de mercado de recesión.
-🙋 Necesito de ti: mirar en MT5 qué hizo el robot desde el 11-dic.
+🤖 Compañero · vie 18-dic
+🟠 Sistema: terminal bien. Siguen 2 fallos viejos: el plan no sigue al Nasdaq (parche listo) y las velas de 1 minuto del robot están paradas desde el 11-dic. Causa: el proveedor externo, no tu MT5.
+📊 Terminal: el S&P sube otro 1,1 % y queda a −7,0 % de su máximo (el martes −11,9 %). Nasdaq −11,2 %, VIX 17,4, sin pánico. En la semana: S&P +3,1 %, Nasdaq +5,8 %.
+🎯 Plan de rebajas: hoy no toca nada. Siguiente: S&P −15 % (664,38) a −8,7 %; Nasdaq −25 % (572,14) a −15,6 % (cálculo mío).
+🧾 Marcador: GIRO acierta mucho pero sin señal propia (es azar). Nada probado aún.
+🔬 Esta semana, I-011: tras volver al suelo del 20-nov, ¿aguanta? Se pierde en 5 de cada 10 veces, y en 4 de cada 10 sin ese suelo: no distingue (descartada).
+💡 Propuesta: aplicar el parche del Nasdaq (1 línea).
+🙋 Necesito de ti: mirar en MT5 qué hizo el robot del 14 al 18-dic, y decirme cuáles de las 5 propuestas pendientes sí (informe, apartado «Semana»).

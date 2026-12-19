@@ -1185,5 +1185,63 @@
 "eslabon": "C0-HIPER",
 "cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
 }
+},
+{
+"date": "2026-12-18",
+"sym": "ARKF",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 0,
+"caida": -17.7,
+"cmf": -0.043,
+"sil": 3,
+"vr": 0.32,
+"huellas": [
+"27 pts bajo su media histórica",
+"volumen 0.32× — nadie habla de él",
+"0/3 estructurales (64-65% hist. a 4 sem)",
+"GIRO VERTICAL 2.6× (impulso +2.1 en 3s)"
+],
+"px0": 40.28,
+"inval": 34.69,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 106.1,
+"usd_cmf": 0.123,
+"china": "floja",
+"china_cmf": -0.123,
+"eslabon": "C0-HIPER",
+"cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
+}
+},
+{
+"date": "2026-12-18",
+"sym": "ARKK",
+"fase": "DESPERTANDO",
+"pts": 9,
+"pre": 0,
+"caida": -15.4,
+"cmf": 0.042,
+"sil": 2,
+"vr": 0.83,
+"huellas": [
+"18 pts bajo su media histórica",
+"volumen 0.83× (poca atención)",
+"0/3 estructurales (64-65% hist. a 4 sem)",
+"GIRO VERTICAL 3.9× (impulso +2.3 en 3s)"
+],
+"px0": 76.76,
+"inval": 62.29,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 106.1,
+"usd_cmf": 0.123,
+"china": "floja",
+"china_cmf": -0.123,
+"eslabon": "C0-HIPER",
+"cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
+}
 }
 ]

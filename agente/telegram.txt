@@ -1,8 +1,8 @@
-🤖 Compañero · vie 18-dic
-🟠 Sistema: terminal bien. Siguen 2 fallos viejos: el plan no sigue al Nasdaq (parche listo) y las velas de 1 minuto del robot están paradas desde el 11-dic. Causa: el proveedor externo, no tu MT5.
-📊 Terminal: el S&P sube otro 1,1 % y queda a −7,0 % de su máximo (el martes −11,9 %). Nasdaq −11,2 %, VIX 17,4, sin pánico. En la semana: S&P +3,1 %, Nasdaq +5,8 %.
-🎯 Plan de rebajas: hoy no toca nada. Siguiente: S&P −15 % (664,38) a −8,7 %; Nasdaq −25 % (572,14) a −15,6 % (cálculo mío).
-🧾 Marcador: GIRO acierta mucho pero sin señal propia (es azar). Nada probado aún.
-🔬 Esta semana, I-011: tras volver al suelo del 20-nov, ¿aguanta? Se pierde en 5 de cada 10 veces, y en 4 de cada 10 sin ese suelo: no distingue (descartada).
-💡 Propuesta: aplicar el parche del Nasdaq (1 línea).
-🙋 Necesito de ti: mirar en MT5 qué hizo el robot del 14 al 18-dic, y decirme cuáles de las 5 propuestas pendientes sí (informe, apartado «Semana»).
+🤖 Compañero · lunes 21-dic
+🔴 Sistema: la terminal funcionó, pero el Plan de rebajas sigue sin vigilar el Nasdaq (desde el 22-nov).
+📊 Terminal: el S&P sube 0,6 % y queda un 6 % bajo su máximo; miedo bajo (VIX 17), sin pánico. El dinero pasa de salir de casi todo a estar mixto.
+🎯 Plan: hoy no toca nada. S&P −15 % (664,38) a un 9,2 % de caída; Nasdaq −25 % (572,14) a un 15,6 % (cálculo mío).
+🧾 Marcador: GIRO sale «bueno» a la baja y «al revés» al alza, pero el viernes vi que sin comparar con el azar engaña. Nada probado.
+🔬 Hoy he probado: nada.
+💡 Propuesta: aplica el arreglo de 1 línea (agente/parche_nasdaq_plan_rebajas.md).
+🙋 Necesito de ti: mira en MT5 qué ha hecho el robot desde el 14-dic.

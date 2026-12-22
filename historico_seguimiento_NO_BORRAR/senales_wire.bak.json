@@ -1,143 +1,5 @@
 [
 {
-"date": "2026-08-27",
-"tag": "CLÍMAX",
-"sym": "CIBR",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "CLÍMAX",
-"sym": "IGV",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "CLÍMAX",
-"sym": "SKYY",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "NOCTURNO",
-"sym": "EWY",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "NOCTURNO",
-"sym": "EEM",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "NOCTURNO",
-"sym": "EWP",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "NOCTURNO",
-"sym": "EWZ",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "GRADUADO",
-"sym": "XLU",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "GRADUADO",
-"sym": "IBIT",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "GRADUADO",
-"sym": "ARKF",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "GRADUADO",
-"sym": "EWZ",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "GIRO",
-"sym": "STX",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "GIRO",
-"sym": "SNDK",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "GIRO",
-"sym": "DRAM",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "RISK",
-"sym": "XTB",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "FLOW",
-"sym": "EWP",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "FLOW",
-"sym": "EWJ",
-"dir": -1
-},
-{
-"date": "2026-08-27",
-"tag": "0/3",
-"sym": "EEM",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "0/3",
-"sym": "LIT",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "SUELO",
-"sym": "UFO",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "EARLY",
-"sym": "TAN",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "EARLY",
-"sym": "ARKX",
-"dir": 1
-},
-{
-"date": "2026-08-27",
-"tag": "EARLY",
-"sym": "SLV",
-"dir": 1
-},
-{
 "date": "2026-08-28",
 "tag": "CLÍMAX",
 "sym": "CIBR",
@@ -7885,6 +7747,144 @@
 },
 {
 "date": "2026-12-17",
+"tag": "EARLY",
+"sym": "REMX",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "RÉGIMEN",
+"sym": "MERCADO",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "CLÍMAX",
+"sym": "UUP",
+"dir": -1
+},
+{
+"date": "2026-12-18",
+"tag": "CLÍMAX",
+"sym": "MAGS",
+"dir": -1
+},
+{
+"date": "2026-12-18",
+"tag": "NOCTURNO",
+"sym": "EWZ",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "NOCTURNO",
+"sym": "EWJ",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "NOCTURNO",
+"sym": "KWEB",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GRADUADO",
+"sym": "SMH",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GRADUADO",
+"sym": "SOXX",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GRADUADO",
+"sym": "BOTZ",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GRADUADO",
+"sym": "QTUM",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GIRO",
+"sym": "SNDK",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GIRO",
+"sym": "DRAM",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "GIRO",
+"sym": "MSTR",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "0/3",
+"sym": "XLK",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "0/3",
+"sym": "ARKK",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "0/3",
+"sym": "SIL",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "SUELO",
+"sym": "SIL",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "SUELO",
+"sym": "COPX",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "SUELO",
+"sym": "ARKF",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "SUELO",
+"sym": "XLK",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "EARLY",
+"sym": "SMH",
+"dir": 1
+},
+{
+"date": "2026-12-18",
+"tag": "EARLY",
+"sym": "SOXX",
+"dir": 1
+},
+{
+"date": "2026-12-18",
 "tag": "EARLY",
 "sym": "REMX",
 "dir": 1

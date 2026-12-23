@@ -3504,5 +3504,83 @@
 }
 },
 "sat": "MAGS"
+},
+{
+"date": "2026-12-22",
+"idx": {
+"SPY": {
+"score": 6,
+"ver": "NOTA MEDIA",
+"p": [
+"r",
+"v",
+"v",
+"a",
+"a"
+],
+"px": 728.68
+},
+"QQQ": {
+"score": 6,
+"ver": "NOTA MEDIA",
+"p": [
+"r",
+"v",
+"v",
+"a",
+"a"
+],
+"px": 669.175
+},
+"DIA": {
+"score": 4,
+"ver": "NOTA FLOJA",
+"p": [
+"r",
+"v",
+"a",
+"a",
+"r"
+],
+"px": 497.18
+},
+"IWM": {
+"score": 4,
+"ver": "NOTA FLOJA",
+"p": [
+"r",
+"v",
+"a",
+"a",
+"r"
+],
+"px": 265.6
+},
+"RSP": {
+"score": 6,
+"ver": "NOTA MEDIA",
+"p": [
+"a",
+"a",
+"a",
+"v",
+"a"
+],
+"px": 214.49
+},
+"MAGS": {
+"score": 7,
+"ver": "NOTA MEDIA",
+"p": [
+"a",
+"v",
+"v",
+"a",
+"a"
+],
+"px": 67.0899
+}
+},
+"sat": "MAGS"
 }
 ]

@@ -1243,5 +1243,34 @@
 "eslabon": "C0-HIPER",
 "cascada": "el dinero SUBE hacia el principio (vuelve a chips)"
 }
+},
+{
+"date": "2026-12-22",
+"sym": "IBIT",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 0,
+"caida": -50.9,
+"cmf": 0.011,
+"sil": 3,
+"vr": 0.75,
+"huellas": [
+"−51% de su máx 52s (paliza)",
+"49 pts bajo su media histórica",
+"volumen 0.75× — nadie habla de él",
+"0/3 estructurales (64-65% hist. a 4 sem)"
+],
+"px0": 26.61,
+"inval": 24.02,
+"cerrada": false,
+"macro": {
+"usd": "sube",
+"usd_ratio": 105.3,
+"usd_cmf": 0.161,
+"china": "mixta",
+"china_cmf": -0.051,
+"eslabon": "C5-RETORNO",
+"cascada": "sin sentido claro"
+}
 }
 ]

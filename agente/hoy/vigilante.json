@@ -1,151 +1,158 @@
 {
- "fecha_mercado_esperada": "2026-12-21",
+ "fecha_mercado_esperada": "2026-12-22",
  "rojo": [],
- "ambar": [],
- "verde": [
-  "Todo grabado y sin avisos nuevos"
+ "ambar": [
+  "aviso NUEVO en SALUD DEL BUILD → frescura: VUG: cierre del 2026-12-22 rehecho con barras de 1 hora (Yahoo aún no daba la barra diaria)",
+  "aviso NUEVO en SALUD DEL BUILD → refresco.^NDX: refresco DESCARTADO: escala incompatible (ratio 40.60); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
+  "aviso NUEVO en SALUD DEL BUILD → refresco.^RUT: refresco DESCARTADO: escala incompatible (ratio 10.00); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
+  "aviso NUEVO en SALUD DEL BUILD → refresco.^DJI: refresco DESCARTADO: escala incompatible (ratio 100.09); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo"
  ],
+ "verde": [],
  "archivos": {
   "semaforo_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 4,
    "elementos_antes": 4
   },
   "estructura_estado.json": {
-   "ultima_fecha": "2026-12-21",
-   "sesiones_de_retraso": 0,
-   "elementos": 35,
-   "elementos_antes": 34
-  },
-  "dix_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 36,
    "elementos_antes": 35
   },
-  "amplitud_estado.json": {
-   "ultima_fecha": "2026-12-21",
+  "dix_estado.json": {
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
-   "elementos": 59,
-   "elementos_antes": 58
+   "elementos": 37,
+   "elementos_antes": 36
+  },
+  "amplitud_estado.json": {
+   "ultima_fecha": "2026-12-22",
+   "sesiones_de_retraso": 0,
+   "elementos": 60,
+   "elementos_antes": 59
   },
   "operativa_indices.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
-   "elementos": 47,
-   "elementos_antes": 46
+   "elementos": 48,
+   "elementos_antes": 47
   },
   "centinela_estado.json": {
-   "ultima_fecha": "2026-12-22",
+   "ultima_fecha": "2026-12-23",
    "sesiones_de_retraso": 0,
-   "elementos": 65,
-   "elementos_antes": 64
+   "elementos": 66,
+   "elementos_antes": 65
   },
   "options_iv.json": {
-   "ultima_fecha": "2026-12-22",
+   "ultima_fecha": "2026-12-23",
    "sesiones_de_retraso": 0,
-   "elementos": 3596,
-   "elementos_antes": 3536
+   "elementos": 3656,
+   "elementos_antes": 3596
   },
   "senales_wire.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 1315,
    "elementos_antes": 1315
   },
   "despertares.json": {
-   "ultima_fecha": "2026-12-18",
-   "sesiones_de_retraso": 1,
-   "elementos": 43,
+   "ultima_fecha": "2026-12-22",
+   "sesiones_de_retraso": 0,
+   "elementos": 44,
    "elementos_antes": 43
   },
   "senales_contrarias.json": {
    "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 59,
-   "elementos_antes": 56
+   "elementos_antes": 59
   },
   "track_record.json": {
    "ultima_fecha": "2026-12-18",
-   "sesiones_de_retraso": 1,
+   "sesiones_de_retraso": 2,
    "elementos": 17,
    "elementos_antes": 17
   },
   "plan_spy_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "balas_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 6,
    "elementos_antes": 6
   },
   "bono_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "plan_rebajas_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 5,
    "elementos_antes": 5
   },
   "caida_estado.json": {
-   "ultima_fecha": "2026-12-21",
+   "ultima_fecha": "2026-12-22",
    "sesiones_de_retraso": 0,
    "elementos": 3,
    "elementos_antes": 3
   },
   "historiales/dix_gex.csv": {
    "ultima_fecha": "2026-12-22",
-   "dias": -1
+   "dias": 0
   },
   "historiales/cboe_vix.csv": {
    "ultima_fecha": "2026-12-22",
-   "dias": -1
+   "dias": 0
   },
   "historiales/cboe_vix9d.csv": {
    "ultima_fecha": "2026-12-22",
-   "dias": -1
+   "dias": 0
   },
   "historiales/cboe_vix3m.csv": {
    "ultima_fecha": "2026-12-22",
-   "dias": -1
+   "dias": 0
   },
   "historiales/cboe_vvix.csv": {
    "ultima_fecha": "2026-12-22",
-   "dias": -1
+   "dias": 0
   },
   "historiales/cboe_skew.csv": {
    "ultima_fecha": "2026-12-22",
-   "dias": -1
+   "dias": 0
   },
   "historiales/universo": {
    "ultima_fecha": "2026-12-03",
-   "dias": 18
+   "dias": 19
   }
  },
- "salud_build_ultima": "2026-12-22 03:36 UTC",
+ "salud_build_ultima": "2026-12-23 02:48 UTC",
  "avisos_hoy": [
-  "datos.DRAM: ETF joven: 39 semanas de 85 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
-  "datos.NCLD: ETF joven: 21 semanas de 85 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
-  "options.iv: IV descartada por no plausible en 2 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): ICLN 131%/33r, XLRE 67%/13r",
-  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 15 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: TAN (vol 0.24), SMH (vol 15.82), SIL (vol 0.",
+  "frescura: VUG: cierre del 2026-12-22 rehecho con barras de 1 hora (Yahoo aún no daba la barra diaria)",
+  "datos.DRAM: ETF joven: 39 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
+  "datos.NCLD: ETF joven: 21 semanas de 84 necesarias. Se muestra aparte con historial corto; no entra en scoring ni cartera hasta tener historial suficiente",
+  "options.iv: IV descartada por no plausible en 2 ETF(s) (no fiable vs su volatilidad realizada; no ensucia el rank): ICLN 129%/28r, XLRE 61%/12r",
+  "options.pcr: put/call fuera de banda plausible [0.29-3.5] en 19 ETF(s) — cadena fina o dato roto: NO se publica ni genera narrativa alcista/bajista: SMH (vol 8.88), NCLD (vol 0.19), SIL (vol 0.",
+  "refresco.^NDX: refresco DESCARTADO: escala incompatible (ratio 40.60); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
+  "refresco.^RUT: refresco DESCARTADO: escala incompatible (ratio 10.00); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
+  "refresco.^DJI: refresco DESCARTADO: escala incompatible (ratio 100.09); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
   "acciones: 8 ticker(s) de SECTOR_STOCKS sin datos — probablemente compradas, fusionadas o con ticker nuevo. NO aparecen en el cruce ni en las rezagadas: CTRA (en XOP), EA (en XLC), GATO (en S",
   "pesos: QQQ: los pesos guardados tienen más de 3 semanas (2026-11-12): las barras de ese índice pueden estar desfasadas",
   "valida.CL=F: yahoo: cierres <= 0 o serie vacia — fuente descartada, se prueba la siguiente"
  ],
- "avisos_nuevos": [],
- "avisos_resueltos": [
-  "frescura",
-  "refresco.^NDX",
-  "refresco.^RUT",
-  "refresco.^DJI"
- ]
+ "avisos_nuevos": [
+  "frescura: VUG: cierre del 2026-12-22 rehecho con barras de 1 hora (Yahoo aún no daba la barra diaria)",
+  "refresco.^NDX: refresco DESCARTADO: escala incompatible (ratio 40.60); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
+  "refresco.^RUT: refresco DESCARTADO: escala incompatible (ratio 10.00); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo",
+  "refresco.^DJI: refresco DESCARTADO: escala incompatible (ratio 100.09); la serie sigue sin mezclar y el drawdown puede ir 1 sesion viejo"
+ ],
+ "avisos_resueltos": []
 }

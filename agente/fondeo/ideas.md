@@ -286,6 +286,20 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   Pendiente.
 - **Elegida hoy: F-049** (mía, nueva; usa solo lo ya calculado y es lo que Pe puede decidir hoy mismo: cuándo empezar).
 
+### Sesión del 22-dic-2026 (escritas ANTES de probar)
+- **F-052 · [DESCARTADA 22-dic: el signo cambia entre tramos en el Nasdaq y «solo» tiene 10-14 casos en 2019-22; ver estudios/F-052.md] Un índice solo o los dos a la vez (ángulo b, señales).** Motor 1 en S&P y Nasdaq. Al saltar la señal (vela s), se mira si
+  el OTRO índice también ha roto su suelo de 3 días (misma definición que `senales_base`) en las últimas W velas. «Solo» = el otro no
+  lo ha roto (uno aguanta mejor que el otro); «juntos» = los dos. Hipótesis fijada: «solo» rinde mejor. Variantes (2): W = 23 velas
+  (un día) y W = 3 velas. Confirma: R de «solo» > «juntos» en aprender (≤2018) Y comprobar (2019-22), N ≥ 30 por celda y mismo signo
+  en los dos índices. Tumba: cambia el signo entre tramos o entre índices, o N < 30. Caja solo si pasa.
+- **F-053 · Cerrar todo al tocar el objetivo del reto (ángulo a, gestión).** El robot cierra todas las abiertas en cuanto el saldo más
+  lo flotante llega al +10 %, sin esperar a que cada operación termine. Confirma: baja la mediana de meses o sube «≤ 3 m» sin subir
+  la quema en 2003-15 y 2016-22. Necesita un simulador minuto a minuto de la cuenta. Variantes: 1. Pendiente.
+- **F-054 · La caída en el oro (ángulo c/d, segundo motor que va por su lado).** `caida("xau")` a la mitad de los números de los
+  índices (1,2 % / 1,8 %), peso 0,5. El motor 1 del oro no funcionó; la caída no se ha probado ahí. Confirma: R > 0 en aprender Y
+  comprobar, N ≥ 30, gana a «caída igual». Tumba: R ≤ 0 en un tramo. Pendiente.
+- **Elegida hoy: F-052** (nueva, barata de comprobar con los datos buenos hasta el 11-dic).
+
 ## Contador
-Ideas probadas: 23 (F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 24 (F-052: 2 variantes × 2 índices; F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

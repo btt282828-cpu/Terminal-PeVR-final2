@@ -77,3 +77,22 @@ def extender(activos=("spx", "nas", "eurjpy"), desde=None):
 
 def quitar():
     for a, m in _CRUDO.items(): fondeo._CACHE[a] = m
+
+
+# ── Arreglo (24-dic-2026): fondeo.diario() tira las operaciones que cierran en sábado o domingo (hora de NY) ──
+def diario_ok(ops_por_activo, riesgo, desde="2003-06-01", hasta=None):
+    """Como fondeo.diario, pero un cierre en fin de semana (p. ej. el stop del domingo por la noche) cuenta el lunes."""
+    import datetime as dt
+    hasta = hasta or (dt.date.today() + dt.timedelta(days=3)).isoformat(); dias = pd.bdate_range(desde, hasta)
+    r = pd.Series(0.0, index=dias)
+    for O in ops_por_activo.values():
+        if len(O) == 0: continue
+        t = pd.to_datetime(O.fin_t.values, unit="s", utc=True).tz_convert("America/New_York").normalize().tz_localize(None)
+        t = t + pd.to_timedelta(np.where(t.dayofweek == 5, 2, np.where(t.dayofweek == 6, 1, 0)), unit="D")
+        peso = O.peso.values if "peso" in O else 1.0
+        r = r.add(pd.Series(O.R.values * riesgo * peso, index=t).groupby(level=0).sum(), fill_value=0)
+    return r.reindex(dias, fill_value=0.0)
+
+def arreglar():
+    """Desde aquí, tabla_retos() y sombra() de fondeo usan diario_ok."""
+    fondeo.diario = diario_ok

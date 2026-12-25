@@ -1,8 +1,10 @@
-🤖 Compañero · miércoles 23-dic
-🟠 Sistema: la terminal va bien, pero el Plan de rebajas sigue sin vigilar el Nasdaq.
-📊 Terminal: la bolsa sube y el miedo baja (VIX 15,7), sin pánico. Ojo: el aviso «SMH mano fuerte» (chips) no está demostrado; no lo tomes como señal.
-🎯 Plan: hoy nada. Lo más cercano, S&P −15 %: falta un 9,5 %. Nasdaq −25 %: falta un 15 % aprox. (cálculo mío).
-🧾 Marcador: las señales de compra de noviembre, a 20 sesiones: la del día 9 pierde un 3,4 % y las del 20 ganan un 1,2 %. Muy pocos casos para concluir nada.
-🔬 Hoy he probado: nada (repaso).
-💡 Propuesta: aplicar el arreglo de 1 línea del Nasdaq (agente/parche_nasdaq_plan_rebajas.md).
-🙋 Necesito de ti: mirar en la demo de MT5 si siguen abiertas las caídas del S&P (11-dic) y del Nasdaq (22-dic), y apuntarlo en notas_de_pe.md.
+🤖 Compañero · jue 24-dic
+⚠️ Las tablas de fondeo que te di eran demasiado optimistas (fallo en mi herramienta).
+🔴 Sistema: terminal bien; sigue sin vigilar el Nasdaq en el Plan.
+📊 Terminal: miedo bajo (VIX 14,8), sin pánico. El dinero «sale de todo».
+🎯 Plan: nada hoy. Lo más cercano, S&P −15 %: falta un 10 %.
+🧾 Marcador: sin novedad.
+🔬 Hoy he probado: una cuenta de fondeo simulada hora a hora.
+🏁 Fondeo: sombra −0,8 %. The5ers en época mala se quema 5 de cada 10 (dije 2); en la buena, aprueba en 3 meses 4 de cada 10 (dije 6). Cerrar todo al llegar a +10 % ayuda.
+💡 Propuesta: que el robot cierre todo al llegar a +10 % (probar en demo) y no pagar cuota sin rehacer las cuentas.
+🙋 Necesito de ti: ¿qué riesgo tiene el robot y cierra al llegar al objetivo?

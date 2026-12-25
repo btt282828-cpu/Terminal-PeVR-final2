@@ -1,18 +1,18 @@
 {
  "caidas": {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "dd": {
-   "SPY": -5.73,
-   "RSP": -3.27,
-   "DIA": -7.9,
-   "QQQ": -11.07,
-   "IWM": -12.0,
-   "MAGS": -9.82
+   "SPY": -4.99,
+   "RSP": -2.47,
+   "DIA": -7.09,
+   "QQQ": -10.6,
+   "IWM": -11.57,
+   "MAGS": -9.06
   },
-  "vix": 15.68,
+  "vix": 14.82,
   "agudo": false,
-  "en_minimos": 0.15,
-  "vix_vix3m": 0.818,
+  "en_minimos": 0.3,
+  "vix_vix3m": 0.792,
   "panico_vivo": false,
   "panico_desde": "2026-11-20",
   "panico_se_fue": "2026-11-27",
@@ -32,20 +32,20 @@
    3
   ],
   "IWM": [
-   "NOTA FLOJA",
-   4
+   "NOTA BAJA",
+   3
   ],
   "RSP": [
    "NOTA MEDIA",
-   7
+   6
   ],
   "MAGS": [
-   "NOTA MEDIA",
-   7
+   "NOTA ALTA",
+   9
   ]
  },
  "dinero": {
-  "lectura": "SOLO TECNOLOGÍA",
+  "lectura": "SALE DE TODO",
   "sect_entra": 2,
   "sect_sale": 5,
   "empuje": false,
@@ -54,7 +54,7 @@
  "centinela": "REENTRADA",
  "balas": {
   "caida_abierta": true,
-  "dia": "2026-12-23",
+  "dia": "2026-12-24",
   "dadas": {
    "1": {
     "fecha": "2026-11-09",
@@ -73,12 +73,12 @@
   "hoy": []
  },
  "bono": {
-  "dia": "2026-12-23",
+  "dia": "2026-12-24",
   "y10": 5.028,
   "linea": 4.5,
-  "un_mes_pb": 11.0,
-  "move": 85.0,
-  "move_percentil": 70,
+  "un_mes_pb": 12.4,
+  "move": 82.7,
+  "move_percentil": 67,
   "eventos": []
  },
  "plan": [
@@ -88,11 +88,11 @@
   },
   {
    "senal": "S&P 500 −15 %",
-   "estado": "en 664,38 (falta -9,5 %): 10 % del plan en S&P 500 x3"
+   "estado": "en 664,38 (falta -10,2 %): 10 % del plan en S&P 500 x3"
   },
   {
    "senal": "S&P 500 −20 %",
-   "estado": "en 625,30 (falta -14,9 %): 10 % del plan en S&P 500 x2"
+   "estado": "en 625,30 (falta -15,5 %): 10 % del plan en S&P 500 x2"
   }
  ]
 }

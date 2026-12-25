@@ -292,7 +292,7 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   lo ha roto (uno aguanta mejor que el otro); «juntos» = los dos. Hipótesis fijada: «solo» rinde mejor. Variantes (2): W = 23 velas
   (un día) y W = 3 velas. Confirma: R de «solo» > «juntos» en aprender (≤2018) Y comprobar (2019-22), N ≥ 30 por celda y mismo signo
   en los dos índices. Tumba: cambia el signo entre tramos o entre índices, o N < 30. Caja solo si pasa.
-- **F-053 · Cerrar todo al tocar el objetivo del reto (ángulo a, gestión).** El robot cierra todas las abiertas en cuanto el saldo más
+- **F-053 · [CANDIDATA PARA DEMO 24-dic; ver estudios/F-055.md] Cerrar todo al tocar el objetivo del reto (ángulo a, gestión).** El robot cierra todas las abiertas en cuanto el saldo más
   lo flotante llega al +10 %, sin esperar a que cada operación termine. Confirma: baja la mediana de meses o sube «≤ 3 m» sin subir
   la quema en 2003-15 y 2016-22. Necesita un simulador minuto a minuto de la cuenta. Variantes: 1. Pendiente.
 - **F-054 · La caída en el oro (ángulo c/d, segundo motor que va por su lado).** `caida("xau")` a la mitad de los números de los
@@ -300,6 +300,21 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   comprobar, N ≥ 30, gana a «caída igual». Tumba: R ≤ 0 en un tramo. Pendiente.
 - **Elegida hoy: F-052** (nueva, barata de comprobar con los datos buenos hasta el 11-dic).
 
+### Sesión del 24-dic-2026 (escritas ANTES de probar)
+- **F-055 · [DESCARTADA 24-dic: A no cambia nada, B cambia quemas por cuentas atascadas, C peor; ver estudios/F-055.md] Tope de riesgo abierto según el colchón, medido «de verdad» (ángulo a).** Antes hace falta revisar la tabla de retos:
+  usa solo resultados cerrados, por días, y el riesgo del día en que se cierra. Se monta una cuenta hora a hora: riesgo fijado al
+  ENTRAR (colchón sobre el saldo cerrado), lo flotante cuenta para la pausa del −3 % (cierra todo y para hasta el día siguiente,
+  día = 17:00 de Nueva York) y para el suelo; marca con el peor precio de la hora. Sobre esa cuenta: la suma del riesgo vivo
+  (hasta el stop) más la nueva operación no pasa de A = la distancia al suelo del −6 %, B = la mitad de esa distancia, C = 3 % del
+  saldo (el exceso se recorta de la nueva). Confirma: quema ≥ 5 puntos menos en 2016-22 sin perder más de 5 en «≤ 12 m», mismo
+  signo en 2003-15 y sin empeorar 2023-26. Tumba: no baja la quema o frena. Variantes: 3 (+ F-053 en el mismo simulador).
+- **F-056 · Stop lejos o cerca (ángulo b).** Motor 1: entradas con stop a ≥ 2 ATR frente a < 2 ATR (si está lejos, el rebote ya
+  ha corrido). Confirma: diferencia de R con el mismo signo en aprender y comprobar, N ≥ 30 por trozo. Variantes: 1. Pendiente.
+- **F-057 · Gotobi en USD/JPY (ángulo e, publicado = se gasta; motor aparte).** Los días 5, 10, 15, 20, 25 y 30 comprar a las
+  21:00 UTC del día anterior y vender a las 00:55 UTC (fijo de Tokio). Confirma: R neto de costes > 0 en aprender y comprobar y
+  mayor que los demás días. Tumba: el coste se lo come. Variantes: 1. Pendiente.
+- **Elegida hoy: F-055** (mía, nueva; y de paso F-053, que necesitaba el mismo simulador).
+
 ## Contador
-Ideas probadas: 24 (F-052: 2 variantes × 2 índices; F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 26 (F-055: 3 variantes + medida hora a hora y 3 de riesgo fijo; F-053: 1; F-052: 2 variantes × 2 índices; F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

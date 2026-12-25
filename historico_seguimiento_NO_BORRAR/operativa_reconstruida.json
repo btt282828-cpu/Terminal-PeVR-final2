@@ -1,19 +1,19 @@
 {
 "meta": {
-"actualizado": "2026-12-24",
-"dias": 1360,
+"actualizado": "2026-12-25",
+"dias": 1361,
 "faltan": 0,
 "desde": "2021-07-27",
 "validacion": {
-"n": 278,
-"iguales": 97,
+"n": 284,
+"iguales": 98,
 "dif_media": 0.04,
 "a1": 99
 },
 "acciones": 519,
 "nota": "composición y amplitud con los pesos y las acciones de hoy",
 "completa_desde": "2021-09-27",
-"hasta": "2026-12-24"
+"hasta": "2026-12-25"
 },
 "recs": [
 {
@@ -91205,6 +91205,77 @@
 "a"
 ],
 "px": 67.09
+}
+}
+},
+{
+"date": "2026-12-24",
+"idx": {
+"SPY": {
+"score": 7,
+"p": [
+"v",
+"v",
+"a",
+"a",
+"a"
+],
+"px": 740.23
+},
+"QQQ": {
+"score": 7,
+"p": [
+"a",
+"v",
+"v",
+"a",
+"a"
+],
+"px": 680.84
+},
+"DIA": {
+"score": 3,
+"p": [
+"r",
+"a",
+"r",
+"a",
+"a"
+],
+"px": 504.53
+},
+"IWM": {
+"score": 3,
+"p": [
+"r",
+"a",
+"a",
+"a",
+"r"
+],
+"px": 268.07
+},
+"RSP": {
+"score": 6,
+"p": [
+"v",
+"a",
+"r",
+"v",
+"a"
+],
+"px": 217.85
+},
+"MAGS": {
+"score": 9,
+"p": [
+"v",
+"v",
+"v",
+"a",
+"v"
+],
+"px": 68.0
 }
 }
 }

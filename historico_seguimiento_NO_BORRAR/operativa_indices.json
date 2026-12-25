@@ -3660,5 +3660,83 @@
 }
 },
 "sat": "MAGS"
+},
+{
+"date": "2026-12-24",
+"idx": {
+"SPY": {
+"score": 7,
+"ver": "NOTA MEDIA",
+"p": [
+"v",
+"v",
+"a",
+"a",
+"a"
+],
+"px": 740.23
+},
+"QQQ": {
+"score": 7,
+"ver": "NOTA MEDIA",
+"p": [
+"a",
+"v",
+"v",
+"a",
+"a"
+],
+"px": 680.84
+},
+"DIA": {
+"score": 3,
+"ver": "NOTA BAJA",
+"p": [
+"r",
+"a",
+"r",
+"a",
+"a"
+],
+"px": 504.53
+},
+"IWM": {
+"score": 3,
+"ver": "NOTA BAJA",
+"p": [
+"r",
+"a",
+"a",
+"a",
+"r"
+],
+"px": 268.07
+},
+"RSP": {
+"score": 6,
+"ver": "NOTA MEDIA",
+"p": [
+"v",
+"a",
+"r",
+"v",
+"a"
+],
+"px": 217.85
+},
+"MAGS": {
+"score": 9,
+"ver": "NOTA ALTA",
+"p": [
+"v",
+"v",
+"v",
+"a",
+"v"
+],
+"px": 68.0
+}
+},
+"sat": "MAGS"
 }
 ]

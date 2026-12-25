@@ -913,5 +913,20 @@
 "RSP": 216.06,
 "IWM": 266.77
 }
+},
+{
+"date": "2026-12-24",
+"rsp": "ESTABLE",
+"iwm": "ESTABLE",
+"p50": 50.5,
+"p200": 51.0,
+"nhnl10": -8.8,
+"div": false,
+"lectura": "NARRATIVA",
+"px": {
+"SPY": 740.23,
+"RSP": 217.85,
+"IWM": 268.07
+}
 }
 ]

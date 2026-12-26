@@ -149,8 +149,8 @@ _(22-nov-2026: este registro se restauró desde git, versión del 20-nov; la sub
 - La confirma («el escalón en apalancado añadió valor, con riesgo asumible»): en las dos mitades el plan gana al normal en ≥ 6 de cada 10 caídas, la mediana de la diferencia es > 0 y el peor bache del plan no pasa de −60 % en más de 1 de cada 5 caídas.
 - La tumba: gana en < 5 de cada 10 en alguna mitad, o el bache peor de −60 % ocurre en ≥ 1 de cada 4 caídas, o signo distinto entre mitades; con una celda de N < 8, «no concluyente».
 - Variantes máximas: 3 (los tres escalones del S&P). No se cambia el Plan de rebajas por este resultado (solo informa); cualquier cambio sería «candidata para probar» con datos fuera de muestra.
-- Estado: EN COLA.
+- Estado: **MEDIDA (25-dic-2026): cumple lo apuntado en −10 % y −15 %, pero FLOJO; −20 % no concluyente. Solo informa.** Ver estudios/i012.md. −10 % x3: gana 32 de 45 (media +8 al ganar, −11 al perder; total +2,7 pts, t 1,5; peor −57 en 1987); −15 % x3: 17 de 24 (total +2,4, t 0,7); −20 % x2: 13 de 18 (total +0,3; solo 7 casos desde 1975). Aviso: el criterio no pedía que la media se distinguiera de cero (error mío al apuntarlo). Caja 2023+ sin abrir.
 
 ---
 
-Contador de ideas probadas (cuantas más, más exigente hay que ser): **8** (I-002, I-004, I-005, I-006, I-007, I-008, I-010 e I-011; las cinco primeras, la I-010 y la I-011 descartadas; I-008: pista débil en B, sin concluir). I-001 se cerró sin probarla como idea propia (control de azar del marcador).
+Contador de ideas probadas (cuantas más, más exigente hay que ser): **9** (I-002, I-004, I-005, I-006, I-007, I-008, I-010, I-011 e I-012; I-002, I-004, I-005, I-006, I-007, I-010 e I-011 descartadas; I-008: pista débil en B, sin concluir; I-012: medida del plan, cumple flojo). I-001 se cerró sin probarla como idea propia (control de azar del marcador).

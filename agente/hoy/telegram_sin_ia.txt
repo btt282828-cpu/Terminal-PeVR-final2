@@ -1,5 +1,5 @@
-🤖 Compañero (sin IA) · jue 24-12
-🟢 Sistema: todo grabado, sin avisos nuevos
+🤖 Compañero (sin IA) · vie 25-12
+🟠 Sistema: semaforo_estado.json: no tiene el día 2026-12-25 (última 2026-12-24); puede ser festivo o  | estructura_estado.json: no tiene el día 2026-12-25 (última 2026-12-24); puede ser festivo 
 📉 Caídas: SPY -5,0 %, DIA -7,1 %, QQQ -10,6 %, IWM -11,6 %, MAGS -9,1 % · VIX 14,8
 🔢 Nota de los índices (no es una orden): SPY 7, QQQ 7, DIA 3, IWM 3, RSP 6, MAGS 9
 🧩 Dinero: SALE DE TODO (entran 2 sectores, salen 5) · centinela REENTRADA

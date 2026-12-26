@@ -1,10 +1,8 @@
-🤖 Compañero · jue 24-dic
-⚠️ Las tablas de fondeo que te di eran demasiado optimistas (fallo en mi herramienta).
-🔴 Sistema: terminal bien; sigue sin vigilar el Nasdaq en el Plan.
-📊 Terminal: miedo bajo (VIX 14,8), sin pánico. El dinero «sale de todo».
-🎯 Plan: nada hoy. Lo más cercano, S&P −15 %: falta un 10 %.
-🧾 Marcador: sin novedad.
-🔬 Hoy he probado: una cuenta de fondeo simulada hora a hora.
-🏁 Fondeo: sombra −0,8 %. The5ers en época mala se quema 5 de cada 10 (dije 2); en la buena, aprueba en 3 meses 4 de cada 10 (dije 6). Cerrar todo al llegar a +10 % ayuda.
-💡 Propuesta: que el robot cierre todo al llegar a +10 % (probar en demo) y no pagar cuota sin rehacer las cuentas.
-🙋 Necesito de ti: ¿qué riesgo tiene el robot y cierra al llegar al objetivo?
+🤖 Compañero · vie 25-12 (Navidad, sin bolsa)
+🟠 Sistema: con viernes festivo la cesta semanal no se guarda y se perdería la semana 52.
+📊 Terminal: S&P -5 % de su máximo y Nasdaq -10,6 %, sin pánico (VIX 15). Los chips bajan (-4,4 %) mientras el S&P sube.
+🎯 Plan: nada que hacer; el S&P -15 % (664,38) queda un 10 % más abajo.
+🧾 Marcador (reconstruido entero): GIRO no tiene señal propia y SUELO asoma, pero con 27 casos aún no vale.
+🔬 Hoy he probado: el escalón -10 % en x3; desde 1927 ganó a comprar normal 7 de cada 10 veces, pero poco, y pierde más cuando falla (1987): puede ser azar y no cambia el plan.
+💡 Propuesta: aplicar los arreglos del viernes festivo y del Nasdaq.
+🙋 Necesito de ti: mañana domingo, en GitHub: Actions → Terminal PeVR → Run workflow; y mira en MT5 qué tiene abierto el robot.

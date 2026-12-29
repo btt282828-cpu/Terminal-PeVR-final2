@@ -1,45 +1,45 @@
 {
  "dix_gex.csv": {
-  "fecha": "2026-12-22",
-  "filas": 3934,
+  "fecha": "2026-12-29",
+  "filas": 3938,
   "url": "https://squeezemetrics.com/monitor/static/DIX.csv",
   "cabecera": "date,price,dix,gex",
-  "ultima": "2026-12-21,7349.16,0.43030072504785527,5066471952.899999"
+  "ultima": "2026-12-28,7418.97,0.445160494557844,4660289415.2599945"
  },
  "cboe_vix.csv": {
-  "fecha": "2026-12-22",
-  "filas": 9342,
+  "fecha": "2026-12-29",
+  "filas": 9346,
   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
   "cabecera": "DATE,OPEN,HIGH,LOW,CLOSE",
-  "ultima": "12/21/2026,17.740000,17.940000,16.850000,17.000000"
+  "ultima": "12/28/2026,17.140000,17.290000,15.420000,15.430000"
  },
  "cboe_vix9d.csv": {
-  "fecha": "2026-12-22",
-  "filas": 4015,
+  "fecha": "2026-12-29",
+  "filas": 4019,
   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
   "cabecera": "DATE,OPEN,HIGH,LOW,CLOSE",
-  "ultima": "12/21/2026,15.340000,16.120000,14.670000,14.830000"
+  "ultima": "12/28/2026,15.410000,15.680000,13.310000,13.370000"
  },
  "cboe_vix3m.csv": {
-  "fecha": "2026-12-22",
-  "filas": 4341,
+  "fecha": "2026-12-29",
+  "filas": 4345,
   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
   "cabecera": "DATE,OPEN,HIGH,LOW,CLOSE",
-  "ultima": "12/21/2026,19.920000,20.450000,19.770000,19.890000"
+  "ultima": "12/28/2026,19.320000,19.490000,18.250000,18.250000"
  },
  "cboe_vvix.csv": {
-  "fecha": "2026-12-22",
-  "filas": 5172,
+  "fecha": "2026-12-29",
+  "filas": 5176,
   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
   "cabecera": "DATE,VVIX",
-  "ultima": "12/21/2026,87.380000"
+  "ultima": "12/28/2026,78.610000"
  },
  "cboe_skew.csv": {
-  "fecha": "2026-12-22",
-  "filas": 9295,
+  "fecha": "2026-12-29",
+  "filas": 9299,
   "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv",
   "cabecera": "DATE,SKEW",
-  "ultima": "12/21/2026,150.700000"
+  "ultima": "12/28/2026,153.730000"
  },
  "universo": {
   "fecha": "2026-12-03",

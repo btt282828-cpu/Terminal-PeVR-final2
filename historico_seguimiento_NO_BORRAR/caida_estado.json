@@ -417,12 +417,30 @@
 "mercado": 30
 },
 "alarmas": 0
+},
+"2026-12-28": {
+"suelo": 51,
+"ciclo": 50,
+"miedo": 52,
+"rec": 28.0,
+"modo": "NORMAL",
+"liq": 0,
+"dd": {
+"SPY": -5.198433850898732,
+"RSP": -2.524473769866109,
+"DIA": -7.17644151849327,
+"QQQ": -10.880844499236463,
+"IWM": -11.857101415389415
+},
+"comp": {
+"mercado": 28
+},
+"alarmas": 0
 }
 },
 "avisado": {
-"2026-12-17": [
-"el modo de la escalera pasa de NORMAL a VIGILANCIA",
-"la probabilidad de recesión sube del 30 % (34 %)"
+"2026-12-28": [
+"el modo de la escalera pasa de VIGILANCIA a NORMAL"
 ]
 },
 "version": "v8.7"

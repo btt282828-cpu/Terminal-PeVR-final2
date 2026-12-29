@@ -1,8 +1,8 @@
-🤖 Compañero · vie 25-12 (Navidad, sin bolsa)
-🟠 Sistema: con viernes festivo la cesta semanal no se guarda y se perdería la semana 52.
-📊 Terminal: S&P -5 % de su máximo y Nasdaq -10,6 %, sin pánico (VIX 15). Los chips bajan (-4,4 %) mientras el S&P sube.
-🎯 Plan: nada que hacer; el S&P -15 % (664,38) queda un 10 % más abajo.
-🧾 Marcador (reconstruido entero): GIRO no tiene señal propia y SUELO asoma, pero con 27 casos aún no vale.
-🔬 Hoy he probado: el escalón -10 % en x3; desde 1927 ganó a comprar normal 7 de cada 10 veces, pero poco, y pierde más cuando falla (1987): puede ser azar y no cambia el plan.
-💡 Propuesta: aplicar los arreglos del viernes festivo y del Nasdaq.
-🙋 Necesito de ti: mañana domingo, en GitHub: Actions → Terminal PeVR → Run workflow; y mira en MT5 qué tiene abierto el robot.
+🤖 Compañero · lunes 28-dic
+🟠 Sistema: funciona, pero la semana 52 de la cesta no se grabó. Y el Plan de rebajas sigue sin seguir al Nasdaq.
+📊 Terminal: S&P a −5,2 % de su máximo, Nasdaq a −10,9 %, sin pánico (VIX 15,4). El dinero sigue saliendo (5 de 8 sectores).
+🎯 Plan: hoy nada. Lo más cercano: S&P −15 % (664,38), falta −10 %. Nasdaq −25 % (572,14), falta −15,7 % (cálculo mío).
+🧾 Marcador: GIRO parece bueno o malo solo en los últimos 60 días; con más historia no tiene señal propia. Cesta: 6 de 16.
+🔬 Hoy he probado: nada.
+💡 Propuesta: aplica antes del viernes 1 el arreglo del viernes festivo (agente/parche_viernes_festivo.md).
+🙋 Necesito de ti: ese arreglo (o lanzar la terminal el domingo 3) y mirar en MT5 qué tiene abierto el robot.

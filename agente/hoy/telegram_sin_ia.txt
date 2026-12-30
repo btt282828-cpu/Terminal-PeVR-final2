@@ -1,12 +1,12 @@
-🤖 Compañero (sin IA) · lun 28-12
-🟢 Sistema: todo grabado, sin avisos nuevos
-📉 Caídas: SPY -5,2 %, DIA -7,2 %, QQQ -10,9 %, IWM -11,9 %, MAGS -9,9 % · VIX 15,4
-🔢 Nota de los índices (no es una orden): SPY 7, QQQ 7, DIA 1, IWM 2, RSP 5, MAGS 8
-🧩 Dinero: SALE DE TODO (entran 2 sectores, salen 5) · centinela REENTRADA
-🏦 Bono 10 años 5,04 % (línea 4,5 %; un mes 19 pb) · MOVE 89
+🤖 Compañero (sin IA) · mar 29-12
+🟠 Sistema: aviso NUEVO en SALUD DEL BUILD → options.iv: IV descartada por no plausible en 2 ETF(s) (n
+📉 Caídas: SPY -5,5 %, DIA -7,2 %, QQQ -11,4 %, IWM -12,1 %, MAGS -10,4 % · VIX 15,6
+🔢 Nota de los índices (no es una orden): SPY 7, QQQ 7, DIA 3, IWM 2, RSP 6, MAGS 6
+🧩 Dinero: SOLO TECNOLOGÍA (entran 2 sectores, salen 5) · centinela REENTRADA
+🏦 Bono 10 años 5,06 % (línea 4,5 %; un mes 13 pb) · MOVE 89
 🛒 S&P 500 −10 %: comprado el 2026-11-20 en x3; pasado a normal el 2026-11-23
-🛒 S&P 500 −15 %: en 664,38 (falta -10,0 %): 10 % del plan en S&P 500 x3
-🛒 S&P 500 −20 %: en 625,30 (falta -15,3 %): 10 % del plan en S&P 500 x2
-🧾 Marcador (≥30 casos): GIRO↑ acierta 23 % (IC 13–38); GIRO↓ acierta 71 % (IC 55–83); CAPITUL acierta 43 % (IC 29–59)
+🛒 S&P 500 −15 %: en 664,38 (falta -9,8 %): 10 % del plan en S&P 500 x3
+🛒 S&P 500 −20 %: en 625,30 (falta -15,1 %): 10 % del plan en S&P 500 x2
+🧾 Marcador: ninguna señal tiene aún 30 casos para juzgarla (la que más: GIRO↑, 23)
 🧺 Cesta semanal: mejor que el SPY 6 de 16 semanas
-📡 Cable: 18 señales · RÉGIMEN SPY
+📡 Cable: 16 señales · RÉGIMEN SPY

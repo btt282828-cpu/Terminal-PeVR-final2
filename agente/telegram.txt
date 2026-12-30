@@ -1,8 +1,0 @@
-🤖 Compañero · lunes 28-dic
-🟠 Sistema: funciona, pero la semana 52 de la cesta no se grabó. Y el Plan de rebajas sigue sin seguir al Nasdaq.
-📊 Terminal: S&P a −5,2 % de su máximo, Nasdaq a −10,9 %, sin pánico (VIX 15,4). El dinero sigue saliendo (5 de 8 sectores).
-🎯 Plan: hoy nada. Lo más cercano: S&P −15 % (664,38), falta −10 %. Nasdaq −25 % (572,14), falta −15,7 % (cálculo mío).
-🧾 Marcador: GIRO parece bueno o malo solo en los últimos 60 días; con más historia no tiene señal propia. Cesta: 6 de 16.
-🔬 Hoy he probado: nada.
-💡 Propuesta: aplica antes del viernes 1 el arreglo del viernes festivo (agente/parche_viernes_festivo.md).
-🙋 Necesito de ti: ese arreglo (o lanzar la terminal el domingo 3) y mirar en MT5 qué tiene abierto el robot.

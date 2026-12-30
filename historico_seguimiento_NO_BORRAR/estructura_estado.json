@@ -699,5 +699,23 @@
 "IWM": 267.21,
 "RSP": 217.72
 }
+},
+{
+"date": "2026-12-29",
+"sect_entra": 2,
+"sect_sale": 5,
+"tec": 0.254,
+"acc_entra": 25.9,
+"acc_sale": 48.4,
+"n_acc": 659,
+"lectura": "SOLO TECNOLOGÍA",
+"empuje": false,
+"extrema": false,
+"px": {
+"SPY": 736.27,
+"QQQ": 674.72,
+"IWM": 266.58,
+"RSP": 217.38
+}
 }
 ]

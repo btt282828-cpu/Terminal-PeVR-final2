@@ -1272,5 +1272,34 @@
 "eslabon": "C5-RETORNO",
 "cascada": "sin sentido claro"
 }
+},
+{
+"date": "2026-12-29",
+"sym": "URA",
+"fase": "DESPERTANDO",
+"pts": 10,
+"pre": 1,
+"caida": -47.1,
+"cmf": -0.005,
+"sil": 2,
+"vr": 0.9,
+"huellas": [
+"−47% de su máx 52s (paliza)",
+"45 pts bajo su media histórica",
+"volumen 0.90× (poca atención)",
+"1/3 estructurales"
+],
+"px0": 30.13,
+"inval": 27.62,
+"cerrada": false,
+"macro": {
+"usd": "baja",
+"usd_ratio": 104.6,
+"usd_cmf": 0.223,
+"china": "mixta",
+"china_cmf": -0.036,
+"eslabon": "C5-RETORNO",
+"cascada": "el dinero BAJA por la cadena (rota hacia energía y materia prima)"
+}
 }
 ]

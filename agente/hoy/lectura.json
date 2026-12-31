@@ -1,18 +1,18 @@
 {
  "caidas": {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "dd": {
-   "SPY": -5.49,
-   "RSP": -2.68,
-   "DIA": -7.23,
-   "QQQ": -11.4,
-   "IWM": -12.06,
-   "MAGS": -10.45
+   "SPY": -6.35,
+   "RSP": -3.57,
+   "DIA": -8.15,
+   "QQQ": -12.07,
+   "IWM": -13.43,
+   "MAGS": -11.3
   },
-  "vix": 15.55,
+  "vix": 16.82,
   "agudo": false,
-  "en_minimos": 0.6,
-  "vix_vix3m": 0.843,
+  "en_minimos": 1.95,
+  "vix_vix3m": 0.88,
   "panico_vivo": false,
   "panico_desde": "2026-11-20",
   "panico_se_fue": "2026-11-27",
@@ -20,8 +20,8 @@
  },
  "indices": {
   "SPY": [
-   "NOTA MEDIA",
-   7
+   "NOTA FLOJA",
+   4
   ],
   "QQQ": [
    "NOTA MEDIA",
@@ -29,32 +29,32 @@
   ],
   "DIA": [
    "NOTA BAJA",
-   3
+   1
   ],
   "IWM": [
    "NOTA BAJA",
-   2
+   1
   ],
   "RSP": [
-   "NOTA MEDIA",
-   6
+   "NOTA FLOJA",
+   4
   ],
   "MAGS": [
-   "NOTA MEDIA",
-   6
+   "NOTA FLOJA",
+   5
   ]
  },
  "dinero": {
-  "lectura": "SOLO TECNOLOGÍA",
-  "sect_entra": 2,
-  "sect_sale": 5,
+  "lectura": "SALE DE TODO",
+  "sect_entra": 0,
+  "sect_sale": 6,
   "empuje": false,
   "extrema": false
  },
  "centinela": "REENTRADA",
  "balas": {
   "caida_abierta": true,
-  "dia": "2026-12-29",
+  "dia": "2026-12-30",
   "dadas": {
    "1": {
     "fecha": "2026-11-09",
@@ -73,12 +73,12 @@
   "hoy": []
  },
  "bono": {
-  "dia": "2026-12-29",
-  "y10": 5.064,
+  "dia": "2026-12-30",
+  "y10": 5.056,
   "linea": 4.5,
-  "un_mes_pb": 12.8,
-  "move": 89.1,
-  "move_percentil": 75,
+  "un_mes_pb": 13.3,
+  "move": 88.6,
+  "move_percentil": 73,
   "eventos": []
  },
  "plan": [
@@ -88,11 +88,11 @@
   },
   {
    "senal": "S&P 500 −15 %",
-   "estado": "en 664,38 (falta -9,8 %): 10 % del plan en S&P 500 x3"
+   "estado": "en 664,38 (falta -8,9 %): 10 % del plan en S&P 500 x3"
   },
   {
    "senal": "S&P 500 −20 %",
-   "estado": "en 625,30 (falta -15,1 %): 10 % del plan en S&P 500 x2"
+   "estado": "en 625,30 (falta -14,3 %): 10 % del plan en S&P 500 x2"
   }
  ]
 }

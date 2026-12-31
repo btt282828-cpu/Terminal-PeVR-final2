@@ -24,7 +24,7 @@ Después:
 **Probado** en una copia en memoria (sin tocar el archivo): el archivo entero compila y 11 casos de 11 salen
 como deben (festivos de dic-2026, ene y mar-2027; y viernes normales, que no cambian).
 
-**Sin parche**, el remedio es lanzar la terminal a mano el sábado o el domingo (GitHub → Actions →
+**Sin parche**, el remedio es lanzar la terminal a mano el **domingo** (el sábado no vale: la función todavía no da la semana por cerrada) (GitHub → Actions →
 «Terminal PeVR» → «Run workflow»).
 
 **Cómo saber que no ha servido:** tras el viernes festivo, `track_record.json` no tiene esa semana.

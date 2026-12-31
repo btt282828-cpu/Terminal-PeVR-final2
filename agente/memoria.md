@@ -27,8 +27,10 @@
 - (13-nov) Avisos inocuos: cierre rehecho con barras de 1 h, IV descartada, put/call fuera de banda, SECTOR_STOCKS sin datos (8), pesos del QQQ (más de 3 semanas), `^NDX/^RUT/^DJI` «escala incompatible», CL=F; `historiales/universo_close.csv.gz` parado desde el 3-nov.
 - (6-nov) Telegram de la terminal sin activar (decisión de Pe). (30-oct) Incoherencia ACECHO vs DISTRIBUCIÓN en `_op_veredicto`.
 
-## Último repaso (lun 28-dic)
-- SPY 738,58 (−5,2 %; S&P −15 % a −10,0 %), QQQ 678,67 (−10,9 %; −25 % a −15,7 %), VIX 15,4, bono 5,04, MOVE 89, «SALE DE TODO», sin escalón. Recesión 28 % modo NORMAL (artefacto Polymarket). `preparar.py` arreglado (28.º día). Mañana fondeo: velas, F-017 con simulador hora a hora, F-021.
+## Último repaso (mié 30-dic)
+- SPY 729,61 (−6,4 %; S&P −15 % a −8,9 %), QQQ 669,63 (−12,1 %; −25 % a −14,6 %), IWM −13,4 %, VIX 16,8, bono 5,06, MOVE 89, «SALE DE TODO» (6/8, a 1 de VENTA EXTREMA), sin escalón. `preparar.py` arreglado otra vez. Aviso `es_futuro` (1 de 48 ejecuciones).
+- **La sesión FONDEO del mar 29 no trabajó** (1 paso, 0 tokens en `uso.md`): sin informe. Su sombra (`git show a707606:agente/hoy/fondeo_base.md`): −2,07 %, F-021 normal, velas solo hasta el 11-dic. Jue 31: velas, F-017 hora a hora, F-021.
+- **Cesta W53:** Pe debe lanzar la terminal el **DOMINGO 3-ene** (sin parche el sábado NO vale: `_semana_cerrada` exige viernes+2). Comprobar «2026-W53» el lun 4.
 
 ## Trabajo a medias
 - **Ideas:** I-001 cerrada; I-002, I-004, I-005, I-006, I-007, I-010, I-011 DESCARTADAS; **I-012 (25-dic) MEDIDA: cumple lo apuntado, flojo** (−10 x3 gana 32/45, +2,7 pts t 1,5; −15 x3 17/24; −20 x2 no concluyente; 1987 −57; solo informa; `estudios/i012.md`); **I-008** PISTA DÉBIL en B (solo observar; el caso del 5-nov será el 10.º de la caja ≈ 2-feb-2027; vigilar `ch21` ≤ −40: hoy −8,7). **Contador 9.**

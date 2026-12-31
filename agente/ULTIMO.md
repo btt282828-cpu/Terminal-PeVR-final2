@@ -1,41 +1,46 @@
-# Informe del compañero — 2026-12-28 (lunes, repaso corto)
+# Informe del compañero — 2026-12-30 (miércoles, repaso corto)
 
 ## En una frase
-En el Plan de rebajas no hay nada que hacer; **la semana 52 de la cesta semanal no ha quedado grabada**, y el viernes 1 (festivo) puede pasar lo mismo con la siguiente.
+La bolsa ha bajado, pero en el Plan de rebajas **hoy no toca nada**; lo urgente es la cesta semanal: hay que **lanzar la terminal a mano el domingo 3**.
 
 ## 1. ¿Funciona todo? (vigilante)
-- 🟢 La terminal acabó bien y los datos principales son del lunes 28. Las señales de los días ya grabados siguen completas (solo sale el día más antiguo, como siempre).
-- 🟠 **Semana 52 (21-24 dic):** el último registro de `track_record.json` es el del 18-dic. No vi ninguna ejecución el domingo 27. Con la terminal tal como está, ya no la va a grabar.
-- 🔴 Sigue igual desde el 22-nov: el Plan de rebajas **no sigue al Nasdaq** (`agente/parche_nasdaq_plan_rebajas.md`, 1 línea).
+- 🟢 La terminal acabó bien y los datos principales son del miércoles 30.
+- 🟠 **Aviso nuevo:** no llegó el futuro del S&P (el precio que se mueve casi las 24 horas). Solo falta esa referencia en la web de hoy. Es la primera vez en las últimas 48 ejecuciones.
+- 🔴 **Sigue igual desde el 22-nov:** el Plan de rebajas **no sigue al Nasdaq** (arreglo de 1 línea en `agente/parche_nasdaq_plan_rebajas.md`; el fallo está en `rotacion.py`, línea 24900).
+- 🟠 **Ayer (martes) mi sesión no llegó a trabajar:** no hubo informe ni mensaje mío. En el registro de uso consta con 0 de gasto; no sé la causa.
 - 🟠 El programa del marcador (`agente/preparar.py`, línea 237) volvió a venir roto; arreglado para hoy.
-- Las velas de 1 minuto del fondeo estaban paradas el viernes; mañana lo vuelvo a mirar.
 
-## 2. El Plan de rebajas (se actúa con el cierre del día; cierre del lunes 28)
+## 2. El Plan de rebajas (se actúa con el cierre del día; cierre del 30-dic)
 - **S&P −10 %:** comprado el 20-nov en x3, pasado a normal el 23-nov.
-- **S&P −15 %** (664,38): no tocado. Falta −10,0 %.
-- **S&P −20 %** (625,30): no tocado. Falta −15,3 %.
-- **Nasdaq −20 %:** tocado el 20-nov; paso a normal el 1-dic (la terminal no lo avisó).
-- **Nasdaq −25 %** (572,14): falta −15,7 %. **−30 %** (534,00): falta −21,3 %. Cálculo mío; la terminal no lo lleva.
+- **S&P −15 %** (664,38): no tocado. Falta −8,9 % (el lunes faltaba −10,0 %).
+- **S&P −20 %** (625,30): no tocado. Falta −14,3 %.
+- **Nasdaq −20 %:** tocado el 20-nov; paso a normal el 1-dic.
+- **Nasdaq −25 %** (572,14): falta −14,6 %. **−30 %** (534,00): falta −20,3 %. Cálculo mío; la terminal no lo lleva.
+- **Nasdaq −40 % y −50 %:** muy lejos.
 - **Nada que hacer.**
 
 ## 3. Qué dice hoy la terminal
-El S&P está un 5,2 % bajo su máximo, el Nasdaq un 10,9 % y las empresas pequeñas un 11,9 %. El VIX (el «índice del miedo») está en 15,4: sin pánico. El dinero «sale de todo» (5 de 8 sectores sacando). El bono a 10 años está en 5,04 % (a 0,54 puntos de tu línea de 4,5 %) y el MOVE (el miedo de los bonos) sube de 83 a 89, todavía sin llegar a «tensión».
+El S&P está un 6,4 % bajo su máximo, el Nasdaq un 12,1 % y las empresas pequeñas un 13,4 %. El VIX (el «índice del miedo») ha subido a 16,8 y sigue sin haber pánico. El dinero «sale de todo»: 6 de 8 sectores sacando y ninguno metiendo. El bono a 10 años está en 5,06 % (a 0,56 puntos de tu línea de 4,5 %) y el MOVE (el miedo de los bonos) en 89, sin llegar a «tensión».
 
 **Lo que se te puede pasar:**
-1. **La cesta:** falta una semana en tu único registro real, y la siguiente está en riesgo (propuesta 1).
-2. **La recesión en «Caída en curso» ha pasado de VIGILANCIA a NORMAL** (de 30 % a 28 %). No lo leas como mejora: desde el 17-dic ese número mide otra pregunta (recesión antes de fin de 2027).
-3. **Dos termómetros no coinciden:** el Centinela sigue en REENTRADA (favorable) y el dinero sigue saliendo. Ninguno de los dos es una señal de compra.
+1. **Falta un sector para la «venta extrema»** (7 u 8 de 8 sacando). Es solo una pista en observación, no una regla ni un escalón.
+2. **El bitcoin (IBIT) tiene señales opuestas el mismo día:** «GIRO» a la baja y «SUELO» y «0/3» al alza. No hagas caso al GIRO: con toda la historia no acierta más que el azar.
+3. **La tabla de señales del día engaña** (ver punto 4).
 
 ## 4. Marcador (señales con datos nuevos)
-- El resumen de hoy pone GIRO↓ «prometedora» (acierta 7 de cada 10) y GIRO↑ «al revés» (acierta 2 de cada 10). **No te lo creas tal cual:** solo mira los últimos 60 días. Con toda la historia desde agosto y comparando con los mismos fondos sin señal (25-dic), ninguna de las dos tenía señal propia.
-- **SUELO**, la única que asomaba el viernes, ha saltado hoy en IBIT, ARKK, ARKF y SIL. Sigue solo en observación.
-- La fila «MOVE» es una acción que se llama así, no el índice de los bonos: ignórala.
-- Balas y pánico: 1 o 2 casos, no dicen nada. **Cesta semanal:** mejor que el S&P en 6 de 16 semanas.
+- El resumen automático dice que GIRO↓ acierta 7 de cada 10 y que GIRO↑ va «al revés». **No te lo creas:** solo mira los últimos 60 días. Lo he rehecho con toda la historia desde agosto y comparando con los mismos fondos sin señal: ninguna de las dos tiene señal propia.
+- **SUELO** sigue siendo la única que asoma: 27 casos, unos 3 puntos mejor que el azar a 20 días. Son menos de 30 casos, de una sola temporada: **solo orientativo**.
+- Las balas y el pánico tienen 1 o 2 casos: no dicen nada. La fila «MOVE» es una acción con ese nombre, no el índice.
+- **Cesta semanal:** mejor que el S&P en 6 de 16 semanas.
+
+## 5b. Fondeo (recuperado de ayer)
+- Reto en la sombra: **−2,1 %** (peor momento −2,6 %). Ojo: las velas solo llegaban al 11-dic y esa tabla tiene un fallo conocido con los fines de semana, así que es orientativo.
+- Las dos caídas (Nasdaq y S&P) salen «dentro de lo normal» con esos mismos datos. Mañana jueves lo reviso.
 
 ## 6. Propuestas para Pe
-1. **Aplicar el arreglo del viernes festivo antes del viernes 1** (`agente/parche_viernes_festivo.md`), o lanzar la terminal a mano el domingo 3 (GitHub → Actions → «Terminal PeVR» → «Run workflow»). **Por qué:** sin una de las dos, se pierde también la semana 53. **Lo desmentiría:** que `track_record.json` siga sin «2026-W53» después.
+1. **Lanzar la terminal a mano el domingo 3** (GitHub → Actions → «Terminal PeVR» → «Run workflow»). **El sábado no vale** si no has aplicado antes el arreglo (`agente/parche_viernes_festivo.md`). **Por qué:** el viernes 1 es festivo y, sin esto, se pierde otra semana de tu único registro real (la 52 ya se perdió). **Lo desmentiría:** que `track_record.json` siga sin «2026-W53» después.
 2. **Aplicar el arreglo del Nasdaq** (1 línea). **Por qué:** sin él la terminal no te avisará del −25 % ni del paso a normal. **Lo desmentiría:** que `plan_rebajas_estado.json` siga sin «QQQ».
 
 ## 7. Lo que necesito de Pe
-- El arreglo del viernes festivo, o lanzar la terminal el domingo 3.
+- Lanzar la terminal el domingo 3.
 - Mirar en MT5 qué tiene abierto el robot y con qué riesgo.

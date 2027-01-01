@@ -1,8 +1,9 @@
-🤖 Compañero · miércoles 30-dic
-🔴 Sistema: datos al día, pero el Plan sigue sin vigilar el Nasdaq. Ayer mi sesión no llegó a trabajar.
-📊 Terminal: S&P un 6,4 % bajo su máximo, Nasdaq un 12,1 %; sin pánico (VIX 16,8). El dinero sale de 6 de 8 sectores.
-🎯 Plan: hoy nada. Lo más cercano es el S&P −15 %: falta un 8,9 %.
-🧾 Marcador: no te fíes del «GIRO» de la tabla del día; con toda la historia no acierta más que el azar.
-🔬 Hoy he probado: nada (repaso).
-💡 Propuesta: lanza la terminal a mano el DOMINGO 3 (el sábado no vale) o se pierde otra semana de la cesta.
-🙋 Necesito de ti: eso, y mirar en MT5 qué tiene abierto el robot.
+🤖 Compañero · jueves 31-dic
+🟠 Sistema: funciona, pero el plan sigue sin ver el Nasdaq y las velas de fondeo siguen paradas.
+📊 Terminal: S&P −7 % y Nasdaq −13 % desde máximos, sin pánico. El bono a 10 años salta a 5,20 % y el miedo de los bonos casi en «tensión».
+🎯 Plan: hoy nada. Lo más cercano, S&P −15 % (664,38): falta −8,2 %.
+🧾 Marcador: sin novedades de fiar; SUELO con pocos casos.
+🔬 Hoy he probado: qué riesgo usar en el reto, repitiendo si se quema.
+🏁 Fondeo: sombra −2,2 %. Ojo: 3 operaciones abiertas a la vez (aprox.). Las caídas, normales. Al 1 % el reto es lentísimo: 3-4 de cada 10 aprueban en un año; con riesgo según colchón, 4-6 de cada 10 (2003-22).
+💡 Propuesta: antes de pagar cuota, que el robot use «Riesgo según el colchón».
+🙋 Necesito de ti: lanzar la terminal el DOMINGO 3 (si no, se pierde la semana de la cesta) y mirar en MT5 qué hay abierto.

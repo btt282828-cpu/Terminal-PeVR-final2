@@ -315,6 +315,21 @@ Estado: pendiente / en curso / descartada / candidata para demo.
   mayor que los demás días. Tumba: el coste se lo come. Variantes: 1. Pendiente.
 - **Elegida hoy: F-055** (mía, nueva; y de paso F-053, que necesitaba el mismo simulador).
 
+### Sesión del 31-dic-2026 (escritas ANTES de probar)
+- **F-058 · [DESCARTADA 31-dic: el 3 % es más rápido pero falla el tope de cuotas con la marca dura; se queda el colchón; 1 % es lo más lento; ver estudios/F-058.md] Qué riesgo poner en el reto si se reintenta, medido hora a hora (ángulo a; revisa F-017).** F-055 mostró que la
+  tabla diaria era optimista. Aquí: cuenta The5ers hora a hora (F-055.py); si quema, se paga otra cuota y se empieza al día
+  siguiente, hasta aprobar. Se mide % fondeado en ≤ 3 / 6 / 12 meses y cuotas pagadas en el primer año. Variantes (5, fijadas
+  ya): A = colchón actual ((saldo+6)/3, 0,5-4 %) [base]; B = 1 % fijo; C = 2 % fijo; D = 3 % fijo; E = colchón prudente
+  ((saldo+6)/4, 0,5-3 %). Confirma: alguna sube «≤ 3 m» ≥ 5 puntos frente a A en aprender (inicios ≤2018) Y comprobar
+  (2019-22) sin pagar > 0,3 cuotas más por cuenta fondeada. Tumba: ninguna lo cumple (se queda como está). La caja 2023-26
+  solo se abre para la variante que pase.
+- **F-059 · La caída que se dispara en la apertura del domingo (ángulo b).** Entradas de la caída en las 3 primeras horas de la
+  semana (hueco del fin de semana) frente al resto. Confirma: misma diferencia de signo en aprender y comprobar, N ≥ 30. Pendiente.
+- **F-060 · Motor aparte «cierre en lo más bajo del día» (ángulo d/e, publicado = se gasta).** Nasdaq: si el cierre de NY queda
+  en el 20 % inferior del rango del día, comprar y vender al cierre siguiente, stop 1 ATR diario, riesgo 0,5 %. Una variante.
+  Confirma: R neto > 0 en aprender y comprobar y mayor que el azar. Tumba: costes o un solo tramo. Pendiente.
+- **Elegida hoy: F-058** (mía, nueva: es lo único que Pe puede decidir antes de pagar una cuota).
+
 ## Contador
-Ideas probadas: 26 (F-055: 3 variantes + medida hora a hora y 3 de riesgo fijo; F-053: 1; F-052: 2 variantes × 2 índices; F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
+Ideas probadas: 27 (F-058: 4 variantes contra el colchón, 2 formas de marcar; F-055: 3 variantes + medida hora a hora y 3 de riesgo fijo; F-053: 1; F-052: 2 variantes × 2 índices; F-049: 3 variantes + 1.000 sorteos de azar; F-046: 2 variantes; F-045: 3 variantes; F-042: 2 variantes + 3 semillas de azar; F-038: 2 variantes + 3 semillas de azar; F-034: 2 variantes + azar + plan entero; F-033: 3 variantes + 3 semillas de azar + diagnóstico; F-029: 2 variantes + diagnóstico por grupos; F-027: 5 variantes + 2 diagnósticos; F-023: 5 variantes + diagnóstico por grupos; F-008: 12 pruebas; F-009: 15; F-010: 11; F-011: 12 + filtro; F-012: 15; F-014: 75 + 12 de contraste; F-015: 8; F-016: 22; F-017: 8; F-018: 30 (15 reglas × 2 índices); F-019: 6 mezclas de reto; F-020: 6; F-022: 6 variantes × 2 índices)
 Con tantas pruebas, una idea que salga bien por los pelos no significa nada.

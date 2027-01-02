@@ -1,8 +1,12 @@
-# Datos del día — mercado 2026-12-31
-_Generado 2027-01-01 03:04 UTC por agente/preparar.py (sin IA)._
+# Datos del día — mercado 2027-01-01
+_Generado 2027-01-02 02:57 UTC por agente/preparar.py (sin IA)._
 
 ## 1. Vigilante
-- 🟢 Todo grabado y sin avisos nuevos
+- 🟠 semaforo_estado.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo o retraso
+- 🟠 estructura_estado.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo o retraso
+- 🟠 dix_estado.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo o retraso
+- 🟠 amplitud_estado.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo o retraso
+- 🟠 operativa_indices.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo o retraso
 
 ## Señales del plan de compras en caídas (estado de hoy)
 - **S&P 500 −10 %:** comprado el 2026-11-20 en x3; pasado a normal el 2026-11-23

@@ -1,9 +1,8 @@
-🤖 Compañero · jueves 31-dic
-🟠 Sistema: funciona, pero el plan sigue sin ver el Nasdaq y las velas de fondeo siguen paradas.
-📊 Terminal: S&P −7 % y Nasdaq −13 % desde máximos, sin pánico. El bono a 10 años salta a 5,20 % y el miedo de los bonos casi en «tensión».
-🎯 Plan: hoy nada. Lo más cercano, S&P −15 % (664,38): falta −8,2 %.
-🧾 Marcador: sin novedades de fiar; SUELO con pocos casos.
-🔬 Hoy he probado: qué riesgo usar en el reto, repitiendo si se quema.
-🏁 Fondeo: sombra −2,2 %. Ojo: 3 operaciones abiertas a la vez (aprox.). Las caídas, normales. Al 1 % el reto es lentísimo: 3-4 de cada 10 aprueban en un año; con riesgo según colchón, 4-6 de cada 10 (2003-22).
-💡 Propuesta: antes de pagar cuota, que el robot use «Riesgo según el colchón».
-🙋 Necesito de ti: lanzar la terminal el DOMINGO 3 (si no, se pierde la semana de la cesta) y mirar en MT5 qué hay abierto.
+🤖 Compañero · vie 1-ene
+🟠 Sistema: funciona, pero MAÑANA DOMINGO 3 lanza la terminal (GitHub → Actions → «Terminal PeVR» → Run workflow) o se pierde la semana 53 de la cesta (hoy sábado no vale).
+📊 Terminal: festivo; en la semana cayeron bolsa (S&P −2,3 %), bonos y oro. Rectifico: la recesión del 30 % que di por inflada sí mira unos 12 meses (hoy marca 26 %).
+🎯 Plan: nada hoy. Lo más cerca: S&P −15 % (falta −8,2 %) y Nasdaq −25 % (falta −13,6 %; la terminal no lo lleva).
+🧾 Marcador: nada demostrado; SUELO sigue siendo la mejor pista (27 casos).
+🔬 Hoy he probado: escalones del Nasdaq. x3/x2 ganó a comprar normal en 6 de 7 caídas: pocas para fiarse. Ojo: en una como la de 2000, lo metido llegó a valer 27 de cada 100.
+💡 Propuesta: aplicar el arreglo del Nasdaq (1 línea).
+🙋 Necesito de ti: lanzar la terminal el domingo y mirar MT5.

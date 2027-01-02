@@ -1,5 +1,5 @@
-🤖 Compañero (sin IA) · jue 31-12
-🟢 Sistema: todo grabado, sin avisos nuevos
+🤖 Compañero (sin IA) · vie 01-01
+🟠 Sistema: semaforo_estado.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo o  | estructura_estado.json: no tiene el día 2027-01-01 (última 2026-12-31); puede ser festivo 
 📉 Caídas: SPY -7,2 %, RSP -4,5 %, DIA -9,0 %, QQQ -13,0 %, IWM -14,3 %, MAGS -11,8 % · VIX 17,7
 🔢 Nota de los índices (no es una orden): SPY 3, QQQ 5, DIA 1, IWM 1, RSP 3, MAGS 6
 🧩 Dinero: SALE DE TODO (entran 0 sectores, salen 6) · centinela ACECHO
